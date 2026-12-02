@@ -5,7 +5,7 @@
   "schema_name": "Buffalo Municipal Housing Authority",
   "short_name": "BMHA",
   "title_name": "BMHA Buffalo",
-  "meta_description": "BMHA Buffalo: voucher waitlist closed, public housing taking applications by email or drop-off. Phone 716-855-6711, how to apply. Checked Nov 12, 2026.",
+  "meta_description": "BMHA Buffalo: voucher waitlist closed (checked Dec 2, 2026); public housing takes applications. City of Buffalo vouchers: RACB open until 4 pm Dec 18.",
   "status_check_html": "If you have already applied for public housing, check your status with the \"APPLICANT LOGIN\" on the <a href=\"https://bmhaportal.bmhahousing.com/\" target=\"_blank\" rel=\"noopener\">BMHA portal</a>; for portal problems, email portalhelp@bmhahousing.com. Voucher holders and voucher applicants can call the Housing Choice Voucher office at <a href=\"tel:+17168556711\">716-855-6711</a> (press 8). Keep your mailing address, phone and email current with BMHA. If BMHA cannot reach you when your name comes up, you can lose your place.",
   "city": "Buffalo",
   "state": "NY",
@@ -15,7 +15,7 @@
   "apply_url": "https://www.bmhahousing.com/219/Public-Housing-Program",
   "city_slug": "buffalo",
   "state_slug": "new-york",
-  "updated": "November 12, 2026",
+  "updated": "December 2, 2026",
   "intro": "The Buffalo Municipal Housing Authority (BMHA) runs public housing in the City of Buffalo and a Housing Choice Voucher (Section 8) program. HUD's PHA contact report lists it as NY002 (Combined) and its voucher program as NY449, both at 300 Perry Street, Buffalo, NY 14204, (716) 855-6711. BMHA calls itself \"the City of Buffalo's largest landlord and only public housing authority.\" The short version today: BMHA says its voucher waitlist is closed and it expects to reopen it \"sometime in 2026,\" while its public housing application is posted and taken by email, mail or drop-off. BMHA is not the only voucher door in Buffalo: the Rental Assistance Corporation of Buffalo runs the City of Buffalo's Section 8 program, and Belmont Housing Resources runs New York State's vouchers in Erie County. This page covers BMHA's exact words, how to apply, the phone numbers, the other two voucher agencies, and where to turn if you need help with rent now.",
   "programs": [
     "Public housing: family, senior and disabled developments across the city, from studios to 5 bedrooms, applied for with one BMHA housing application",
@@ -27,7 +27,7 @@
     {
       "program": "Housing Choice Voucher (Section 8)",
       "status": "Closed",
-      "note": "Checked November 12, 2026: BMHA's voucher page says \"The Waitlist for the Housing Choice Voucher Program is currently closed. We expect to reopen applications sometime in 2026.\" It also says \"Future wait list openings will be advertised through local media and our social media accounts.\" No opening date is posted. Some listing sites claim BMHA opened its voucher list earlier in 2026; we found nothing on BMHA's own site to back that up."
+      "note": "Checked December 2, 2026: BMHA's voucher page still says \"The Waitlist for the Housing Choice Voucher Program is currently closed. We expect to reopen applications sometime in 2026.\" It also says \"Future wait list openings will be advertised through local media and our social media accounts.\" No opening date is posted. Some listing sites claim BMHA opened its voucher list earlier in 2026; we found nothing on BMHA's own site to back that up."
     },
     {
       "program": "Public housing",
@@ -36,7 +36,7 @@
     }
   ],
   "also_serving": [
-    "<strong>Rental Assistance Corporation of Buffalo (RACB)</strong>: HUD's PHA contact report lists RACB as NY409, \"Section 8 City of Buffalo,\" 470 Franklin Street, Buffalo, NY 14202, (716) 882-0063. RACB says its list takes online applications from 8:00 am Monday, November 30, 2026 until 4:00 pm Friday, December 18, 2026, with spots assigned by lottery after it closes (checked November 12, 2026 at racbny.org/waiting-list). If that window has passed, check racbny.org for the next one.",
+    "<strong>Rental Assistance Corporation of Buffalo (RACB)</strong>: HUD's PHA contact report lists RACB as NY409, \"Section 8 City of Buffalo,\" 470 Franklin Street, Buffalo, NY 14202, (716) 882-0063. RACB's list is open now: its page says it opened at 8:00 am Monday, November 30, 2026 and \"will remain open until 4:00 pm on Friday, December 18, 2026.\" Applications are online only, with first preference for people in a HUD Continuum of Care or Emergency Solutions Grants program, then people who live or work in Erie County, and spots assigned by lottery after it closes (checked December 2, 2026 at racbny.org/waiting-list). After 4:00 pm on December 18 it is closed; check racbny.org for the next opening.",
     "<strong>Belmont Housing Resources for WNY</strong>, 2393 Main Street, Buffalo, NY 14214, (716) 884-7791, runs New York State's (HCR) Housing Choice Vouchers for the Erie County Consortium. On November 12, 2026 its page said: \"Currently the waitlist for Erie County Consortium and the Niagara County program are closed and not accepting application.\" A September 16 to 18, 2026 opening took Family Unification Program referrals only. Its City of North Tonawanda program is taking applications, with a preference for people who live or work in North Tonawanda. Status line: 716-884-2358, ext. 307.",
     "<strong>BMHA does not run shelter.</strong> Its FAQ answers \"Does the BMHA provide emergency housing?\" with \"No.\" If you are homeless or about to be, call Erie County DSS at (716) 858-8000 during business hours, or 211 WNY at 1-888-696-9211 after 5 pm.",
     "<strong>BMHA is not an emergency rent fund.</strong> If you are behind on rent, see our <a href=\"../guides/emergency-rent-help-buffalo\">Buffalo emergency rent help guide</a>: Erie County DSS Emergency Services, Gerard Place, the WNY Eviction Prevention Project, 211 WNY, HEAP and New York's eviction deadlines. If you already live in BMHA housing or have a BMHA voucher and fall behind, call BMHA at 716-855-6711 right away."
@@ -44,7 +44,7 @@
   "faqs": [
     {
       "q": "Is the Buffalo Section 8 waiting list open?",
-      "a": "BMHA's is not. As of November 12, 2026, BMHA says its Housing Choice Voucher waitlist is closed and that it expects to reopen applications sometime in 2026; openings will be advertised in local media and on its social media. Belmont's Erie County Consortium list is closed too. The Rental Assistance Corporation of Buffalo's list takes online applications from 8:00 am November 30 to 4:00 pm December 18, 2026; after that, check racbny.org or call (716) 882-0063."
+      "a": "BMHA's is not. As of December 2, 2026, BMHA says its Housing Choice Voucher waitlist is closed and that it expects to reopen applications sometime in 2026; openings will be advertised in local media and on its social media. Belmont's Erie County Consortium list is closed too. The Rental Assistance Corporation of Buffalo's list is open now: it opened November 30 and takes online applications until 4:00 pm Friday, December 18, 2026 (checked December 2, 2026). After that it is closed; check racbny.org or call (716) 882-0063 for the next opening."
     },
     {
       "q": "How do I apply for BMHA public housing?",
@@ -102,10 +102,10 @@
     }
   ],
   "es": {
-    "meta_description": "BMHA Buffalo: lista de vales cerrada; la vivienda pública recibe solicitudes por correo o en persona. Teléfono 716-855-6711. Verificado nov. 2026.",
+    "meta_description": "BMHA Buffalo: lista de vales cerrada (2 de dic. de 2026); vivienda pública con solicitudes. Vales de la ciudad: RACB abierta hasta el 18 de dic.",
     "status_check_html": "Si ya solicitó vivienda pública, revise su estado con el \"APPLICANT LOGIN\" del <a href=\"https://bmhaportal.bmhahousing.com/\" target=\"_blank\" rel=\"noopener\">portal de BMHA</a>; si tiene problemas con el portal, escriba a portalhelp@bmhahousing.com. Las personas con vale o que solicitaron un vale pueden llamar a la oficina de vales al <a href=\"tel:+17168556711\">716-855-6711</a> (marque 8). Mantenga al día su dirección, teléfono y correo electrónico con BMHA. Si BMHA no puede localizarle cuando le toque su turno, puede perder su lugar.",
     "serves": "La ciudad de Buffalo (vivienda pública); los vales se pueden usar en Buffalo y en todo el condado de Erie",
-    "updated": "12 de noviembre de 2026",
+    "updated": "2 de diciembre de 2026",
     "intro": "La Buffalo Municipal Housing Authority (BMHA) maneja la vivienda pública de la ciudad de Buffalo y un programa de vales de Sección 8 (Housing Choice Voucher). El reporte de contactos de HUD la registra como NY002 (Combined) y a su programa de vales como NY449, ambos en 300 Perry Street, Buffalo, NY 14204, (716) 855-6711. BMHA se describe como el mayor arrendador de la ciudad y la única autoridad de vivienda pública de Buffalo. Hoy BMHA dice que su lista de vales está cerrada y que espera reabrirla \"sometime in 2026\" (en algún momento de 2026), mientras que su solicitud de vivienda pública está publicada y se recibe por correo electrónico, por correo o en persona. BMHA no es la única puerta de vales en Buffalo: la Rental Assistance Corporation of Buffalo maneja el programa de Sección 8 de la ciudad, y Belmont Housing Resources maneja los vales del estado de Nueva York en el condado de Erie. Esta página reúne las palabras exactas de BMHA, cómo solicitar, los teléfonos, las otras dos agencias de vales y adónde acudir si necesita ayuda con la renta ahora.",
     "programs": [
       "Vivienda pública: complejos para familias, personas mayores y personas con discapacidad en toda la ciudad, desde estudios hasta 5 recámaras, con una sola solicitud de BMHA",
@@ -117,7 +117,7 @@
       {
         "program": "Vales de Sección 8 (Housing Choice Voucher)",
         "status": "Cerrada",
-        "note": "Verificado el 12 de noviembre de 2026: la página de vales de BMHA dice \"The Waitlist for the Housing Choice Voucher Program is currently closed. We expect to reopen applications sometime in 2026\" (la lista está cerrada; esperan reabrir las solicitudes en algún momento de 2026). También dice que las próximas aperturas se anunciarán en los medios locales y en sus redes sociales. No hay fecha de apertura publicada. Algunos sitios de listados dicen que BMHA abrió su lista a principios de 2026; no encontramos nada en el sitio de BMHA que lo confirme."
+        "note": "Consultado el 2 de diciembre de 2026: la página de vales de BMHA todavía dice \"The Waitlist for the Housing Choice Voucher Program is currently closed. We expect to reopen applications sometime in 2026\" (la lista está cerrada; esperan reabrir las solicitudes en algún momento de 2026). También dice que las próximas aperturas se anunciarán en los medios locales y en sus redes sociales. No hay fecha de apertura publicada. Algunos sitios de listados dicen que BMHA abrió su lista a principios de 2026; no encontramos nada en el sitio de BMHA que lo confirme."
       },
       {
         "program": "Vivienda pública",
@@ -126,7 +126,7 @@
       }
     ],
     "also_serving": [
-      "<strong>Rental Assistance Corporation of Buffalo (RACB)</strong>: el reporte de contactos de HUD registra a RACB como NY409, \"Section 8 City of Buffalo\" (Sección 8 de la ciudad de Buffalo), 470 Franklin Street, Buffalo, NY 14202, (716) 882-0063. RACB dice que su lista recibe solicitudes en línea desde las 8:00 am del lunes 30 de noviembre de 2026 hasta las 4:00 pm del viernes 18 de diciembre de 2026, y que después asigna los lugares por sorteo (verificado el 12 de noviembre de 2026 en racbny.org/waiting-list). Si esa fecha ya pasó, revise racbny.org para la próxima apertura.",
+      "<strong>Rental Assistance Corporation of Buffalo (RACB)</strong>: el reporte de contactos de HUD registra a RACB como NY409, \"Section 8 City of Buffalo\" (Sección 8 de la ciudad de Buffalo), 470 Franklin Street, Buffalo, NY 14202, (716) 882-0063. La lista de RACB está abierta ahora: su página dice que abrió a las 8:00 am del lunes 30 de noviembre de 2026 y \"will remain open until 4:00 pm on Friday, December 18, 2026\" (seguirá abierta hasta las 4:00 pm del viernes 18 de diciembre de 2026). La solicitud es solo en línea; la primera preferencia es para personas en un programa Continuum of Care o Emergency Solutions Grants de HUD, luego para quienes viven o trabajan en el condado de Erie, y los lugares se asignan por sorteo después del cierre (consultado el 2 de diciembre de 2026 en racbny.org/waiting-list). Después de las 4:00 pm del 18 de diciembre queda cerrada; revise racbny.org para la próxima apertura.",
       "<strong>Belmont Housing Resources for WNY</strong>, 2393 Main Street, Buffalo, NY 14214, (716) 884-7791, maneja los vales del estado de Nueva York (HCR) para el consorcio del condado de Erie. El 12 de noviembre de 2026 su página decía: \"Currently the waitlist for Erie County Consortium and the Niagara County program are closed and not accepting application\" (las listas del consorcio del condado de Erie y del condado de Niagara están cerradas). Una apertura del 16 al 18 de septiembre de 2026 fue solo para referidos del programa de Reunificación Familiar. Su programa de la ciudad de North Tonawanda recibe solicitudes, con preferencia para quienes viven o trabajan en North Tonawanda. Línea de estado: 716-884-2358, ext. 307.",
       "<strong>BMHA no tiene refugios.</strong> Sus preguntas frecuentes responden \"No\" a la pregunta de si ofrece vivienda de emergencia. Si está sin hogar o a punto de estarlo, llame al DSS del condado de Erie al (716) 858-8000 en horario de oficina, o a 211 WNY al 1-888-696-9211 después de las 5 pm.",
       "<strong>BMHA no es un fondo de renta de emergencia.</strong> Si está atrasado con la renta, vea nuestra <a href=\"../guias/asistencia-renta-emergencia-buffalo\">guía de ayuda de emergencia con la renta en Buffalo</a>: los Servicios de Emergencia del DSS del condado de Erie, Gerard Place, el WNY Eviction Prevention Project, 211 WNY, HEAP y los plazos de desalojo de Nueva York. Si ya vive en vivienda de BMHA o tiene un vale de BMHA y se atrasa, llame a BMHA al 716-855-6711 de inmediato."
@@ -134,7 +134,7 @@
     "faqs": [
       {
         "q": "¿Está abierta la lista de espera de la Sección 8 en Buffalo?",
-        "a": "La de BMHA no. Al 12 de noviembre de 2026, BMHA dice que su lista de vales está cerrada y que espera reabrir las solicitudes en algún momento de 2026; las aperturas se anunciarán en los medios locales y en sus redes sociales. La lista del consorcio del condado de Erie de Belmont también está cerrada. La lista de la Rental Assistance Corporation of Buffalo recibe solicitudes en línea desde las 8:00 am del 30 de noviembre hasta las 4:00 pm del 18 de diciembre de 2026; después de esa fecha, revise racbny.org o llame al (716) 882-0063."
+        "a": "La de BMHA no. Al 2 de diciembre de 2026, BMHA dice que su lista de vales está cerrada y que espera reabrir las solicitudes en algún momento de 2026; las aperturas se anunciarán en los medios locales y en sus redes sociales. La lista del consorcio del condado de Erie de Belmont también está cerrada. La lista de la Rental Assistance Corporation of Buffalo está abierta ahora: abrió el 30 de noviembre y recibe solicitudes en línea hasta las 4:00 pm del viernes 18 de diciembre de 2026 (consultado el 2 de diciembre de 2026). Después queda cerrada; revise racbny.org o llame al (716) 882-0063 para la próxima apertura."
       },
       {
         "q": "¿Cómo solicito vivienda pública de BMHA?",
