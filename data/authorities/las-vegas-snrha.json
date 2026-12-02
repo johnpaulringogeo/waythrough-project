@@ -5,8 +5,8 @@
   "schema_name": "Southern Nevada Regional Housing Authority",
   "short_name": "SNRHA",
   "title_name": "SNRHA Las Vegas",
-  "meta_title": "SNRHA Las Vegas Waiting List: Open or Closed? (Nov 2026)",
-  "meta_description": "SNRHA waitlists: Section 8 closed, public housing and RAD/PBV open (checked Oct 28, 2026); the 2026 PBV list closed Nov 16, 2026. How to apply.",
+  "meta_title": "SNRHA Las Vegas Waiting List: Open or Closed? (Dec 2026)",
+  "meta_description": "SNRHA waitlists (checked Dec 2, 2026): Section 8, public housing, RAD/PBV and affordable lists all closed. The 2026 PBV list closed Nov 16.",
   "city": "Las Vegas",
   "state": "NV",
   "serves": "Las Vegas, North Las Vegas, Henderson, Mesquite, Laughlin and the rest of Clark County, Nevada",
@@ -15,8 +15,8 @@
   "apply_url": "https://onlineportal-snvrha.securecafe.com/onlineleasing/snrha-live/guestlogin.aspx",
   "city_slug": "las-vegas",
   "state_slug": "nevada",
-  "updated": "October 28, 2026",
-  "intro": "The Southern Nevada Regional Housing Authority (SNRHA) is the public housing agency for all of Clark County. Its Applicant Overview page says it provides housing \"throughout Clark County, including Las Vegas, North Las Vegas, Henderson, Mesquite, and Laughlin.\" HUD lists it as PHA NV018 with a program type of Combined, at 340 North 11th Street, Las Vegas, NV 89101. SNRHA runs four programs, each with its own waiting list: Housing Choice Vouchers, public housing, RAD/PBV communities and non-aided affordable housing. The short version, checked October 28, 2026: the Section 8 voucher list is closed. SNRHA's 2026 Project Based Voucher waitlist took online entries only from October 26 to November 16, 2026 at 5 p.m., and it is over: SNRHA's homepage now reads \"PBV Waitlist is Closed\" (checked November 18, 2026). Check snvrha.org for the next opening. Its public housing and RAD/PBV pages both said \"Waitlist is Open.\" This page covers each list in SNRHA's own words, the six PBV properties and their bedroom sizes, the preference points, how the RentCafe portal works, and what veterans can do at any time.",
+  "updated": "December 2, 2026",
+  "intro": "The Southern Nevada Regional Housing Authority (SNRHA) is the public housing agency for all of Clark County. Its Applicant Overview page says it provides housing \"throughout Clark County, including Las Vegas, North Las Vegas, Henderson, Mesquite, and Laughlin.\" HUD lists it as PHA NV018 with a program type of Combined, at 340 North 11th Street, Las Vegas, NV 89101. SNRHA runs four programs, each with its own waiting list: Housing Choice Vouchers, public housing, RAD/PBV communities and non-aided affordable housing. The short version, checked December 2, 2026: every SNRHA list is closed. SNRHA's 2026 Project Based Voucher waitlist took online entries only from October 26 to November 16, 2026 at 5 p.m., and it is over: SNRHA's homepage reads \"PBV Waitlist is Closed.\" Its public housing and RAD/PBV pages said \"Waitlist is Open\" on October 28, 2026, but both now read \"Waitlist is Closed,\" and the RentCafe applicant portal reads \"Waiting Lists Are Closed.\" No SNRHA page gives a reopening date, so check snvrha.org for the next opening. This page covers each list in SNRHA's own words, the six PBV properties and their bedroom sizes, the preference points, how the RentCafe portal works, and what veterans can do at any time.",
   "programs": [
     "Housing Choice Voucher (Section 8); SNRHA says it assists \"many thousands of households\"",
     "Public Housing communities owned and managed by SNRHA across Southern Nevada",
@@ -28,27 +28,27 @@
     {
       "program": "Housing Choice Voucher (Section 8)",
       "status": "Closed",
-      "note": "Closed (checked October 28, 2026). The status line on SNRHA's How to Apply for HCV Housing page reads \"Waitlist is Closed,\" and the page says \"SNRHA accepts pre-applications only when a wait list becomes open.\" When it does open, you apply on the RentCafe portal, and \"After the wait list closes, SNRHA will run a lottery to randomly select applicants from the waiting list.\" No SNRHA page gives a reopening date."
+      "note": "Closed (checked December 2, 2026). The status line on SNRHA's How to Apply for HCV Housing page reads \"Waitlist is Closed,\" and the page says \"SNRHA accepts pre-applications only when a wait list becomes open.\" When it does open, you apply on the RentCafe portal, and \"After the wait list closes, SNRHA will run a lottery to randomly select applicants from the waiting list.\" No SNRHA page gives a reopening date."
     },
     {
       "program": "2026 Project Based Voucher (PBV) waitlist",
       "status": "Closed; online entries ran October 26 to November 16, 2026 at 5 p.m.",
-      "note": "Closed (checked November 18, 2026): SNRHA's homepage now reads \"PBV Waitlist is Closed.\" Its public notice said it \"is opening its 2026 PBV Waitlist,\" with online entries accepted \"beginning on Monday October 26, 2026 at 8 a.m. and closing Monday, November 16, 2026 at 5 p.m.\" The notice lists six properties, as of October 28, 2026: Buffalo Cactus Senior (62 and older, 1 bedroom), Hampton Court in Henderson (family, 1, 2 and 3 bedrooms), James Down Towers (seniors 62 and older, 1 and 2 bedrooms), Pearson Pines Senior (62 and older, 1 and 2 bedrooms), Robert Gordon Plaza (62 and older, 1 and 2 bedrooms) and Vera Johnson Manor B (family, 2 and 3 bedrooms). \"All applications submitted successfully will be placed on the waiting list.\" SNRHA did not accept paper applications, and only one entry per family counted. We found no other post-close notice on snvrha.org (checked November 18, 2026). If you applied, keep your contact details current on RentCafe, and check snvrha.org for the next opening."
+      "note": "Closed (checked December 2, 2026): SNRHA's homepage reads \"PBV Waitlist is Closed.\" Its public notice said it \"is opening its 2026 PBV Waitlist,\" with online entries accepted \"beginning on Monday October 26, 2026 at 8 a.m. and closing Monday, November 16, 2026 at 5 p.m.\" The notice lists six properties, as of October 28, 2026: Buffalo Cactus Senior (62 and older, 1 bedroom), Hampton Court in Henderson (family, 1, 2 and 3 bedrooms), James Down Towers (seniors 62 and older, 1 and 2 bedrooms), Pearson Pines Senior (62 and older, 1 and 2 bedrooms), Robert Gordon Plaza (62 and older, 1 and 2 bedrooms) and Vera Johnson Manor B (family, 2 and 3 bedrooms). \"All applications submitted successfully will be placed on the waiting list.\" SNRHA did not accept paper applications, and only one entry per family counted. We found no other post-close notice on snvrha.org (checked December 2, 2026). If you applied, keep your contact details current on RentCafe, and check snvrha.org for the next opening."
     },
     {
       "program": "Public Housing",
-      "status": "\"Waitlist is Open\" (SNRHA's status line)",
-      "note": "The status line on SNRHA's How to Apply for Public Housing page reads \"Waitlist is Open\" (checked October 28, 2026). That page does not name the open properties; it says to go to the RentCafe applicant portal \"and make note of any open wait lists listed in the header above the login form.\" On October 28, 2026 the portal header read \"Waiting Lists Are Now Open!\" and \"We Are Currently Accepting Applications For Available Waiting Lists,\" without naming them, so the property and bedroom choices only appear once you register and start an application."
+      "status": "Closed: \"Waitlist is Closed\" (SNRHA's status line, checked December 2, 2026)",
+      "note": "Closed (checked December 2, 2026). The status line on SNRHA's How to Apply for Public Housing page now reads \"Waitlist is Closed,\" and the header of its RentCafe applicant portal reads \"Waiting Lists Are Closed. We Are Not Accepting Applications For Waiting Lists At The Moment.\" On October 28, 2026, both said lists were open. SNRHA gives no reopening date; its page says it \"accepts pre-applications when a wait list becomes open\" and that you will be notified ahead of time. When a list opens, the portal header shows it, and you register and apply only for properties you are eligible for."
     },
     {
       "program": "RAD/PBV Housing",
-      "status": "\"Waitlist is Open\" (SNRHA's status line)",
-      "note": "The status line on SNRHA's How to Apply for RAD Housing page reads \"Waitlist is Open\" (checked October 28, 2026). SNRHA says that after a list closes it selects \"by time and date which means, a first come first serve basis.\" The 2026 PBV waitlist above, now closed, was the opening SNRHA announced."
+      "status": "Closed: \"Waitlist is Closed\" (SNRHA's status line, checked December 2, 2026)",
+      "note": "Closed (checked December 2, 2026). The status line on SNRHA's How to Apply for RAD Housing page now reads \"Waitlist is Closed\"; it read \"Waitlist is Open\" on October 28, 2026. SNRHA says you may apply \"whenever a wait list opens\" and gives no date. SNRHA says that after a list closes it selects \"by time and date which means, a first come first serve basis.\" The 2026 PBV waitlist above, now closed, was the opening SNRHA announced."
     },
     {
       "program": "Affordable Housing (non-aided)",
       "status": "Closed",
-      "note": "The status line on SNRHA's How to Apply for Affordable Housing page reads \"Waitlist is Closed\" (checked October 28, 2026). When a list opens, you apply through each community's Apply Now button, and SNRHA says it selects applicants \"by date and time.\""
+      "note": "The status line on SNRHA's How to Apply for Affordable Housing page reads \"Waitlist is Closed\" (checked December 2, 2026). When a list opens, you apply through each community's Apply Now button, and SNRHA says it selects applicants \"by date and time.\""
     }
   ],
   "also_serving": [
@@ -58,19 +58,19 @@
   "faqs": [
     {
       "q": "Is the Las Vegas Section 8 waiting list open?",
-      "a": "No. As of October 28, 2026, the status line on SNRHA's How to Apply for HCV Housing page reads \"Waitlist is Closed,\" and SNRHA says it \"accepts pre-applications only when a wait list becomes open.\" Other lists are different: SNRHA's 2026 Project Based Voucher waitlist took online entries only from 8 a.m. on Monday, October 26 to 5 p.m. on Monday, November 16, 2026, and SNRHA's homepage now reads \"PBV Waitlist is Closed\" (checked November 18, 2026); its public housing and RAD/PBV pages said \"Waitlist is Open\" on October 28, 2026. A project-based voucher stays with the apartment, so you live at that property rather than renting anywhere."
+      "a": "No. As of December 2, 2026, the status line on SNRHA's How to Apply for HCV Housing page reads \"Waitlist is Closed,\" and SNRHA says it \"accepts pre-applications only when a wait list becomes open.\" Its other lists are closed too: the public housing, RAD/PBV and affordable housing pages all read \"Waitlist is Closed,\" and the RentCafe portal reads \"Waiting Lists Are Closed.\" SNRHA's 2026 Project Based Voucher waitlist took online entries only from 8 a.m. on Monday, October 26 to 5 p.m. on Monday, November 16, 2026, and SNRHA's homepage reads \"PBV Waitlist is Closed.\" A project-based voucher stays with the apartment, so you live at that property rather than renting anywhere."
     },
     {
       "q": "Can I still apply for the 2026 PBV waitlist?",
-      "a": "No. It was online only, on SNRHA's RentCafe portal at onlineportal.snvrha.org, from 8 a.m. on October 26 to 5 p.m. on November 16, 2026, and SNRHA's homepage now reads \"PBV Waitlist is Closed\" (checked November 18, 2026). Check snvrha.org for the next opening. SNRHA's notice says you must be 18 or older or legally emancipated, a U.S. citizen or eligible immigrant, and have an email address. You enter the Social Security number of the head of household and co-head or spouse, and only one entry per family counts; multiple entries are voided. Free computer help is at 340 N. 11th Street, 8 a.m. to 4 p.m., Monday through Thursday. For a reasonable accommodation, the notice gives 702-477-3206."
+      "a": "No. It was online only, on SNRHA's RentCafe portal at onlineportal.snvrha.org, from 8 a.m. on October 26 to 5 p.m. on November 16, 2026, and SNRHA's homepage reads \"PBV Waitlist is Closed\" (checked December 2, 2026). Check snvrha.org for the next opening. SNRHA's notice says you must be 18 or older or legally emancipated, a U.S. citizen or eligible immigrant, and have an email address. You enter the Social Security number of the head of household and co-head or spouse, and only one entry per family counts; multiple entries are voided. Free computer help is at 340 N. 11th Street, 8 a.m. to 4 p.m., Monday through Thursday. For a reasonable accommodation, the notice gives 702-477-3206."
     },
     {
       "q": "What preference points are on the PBV list?",
       "a": "SNRHA's 2026 PBV notice lists these possible preference points: working 20 or more hours a week; full-time students 18 and older in an accredited school or training program; receiving SSI or SSD, or proof of inability to work; age 62 or older; families who live or work in Clark County; veterans or spouses of veterans; disabled veterans with a service-connected disability; and spouses of veterans whose death was service-connected. Claim every one you qualify for."
     },
     {
-      "q": "Which public housing lists are open?",
-      "a": "SNRHA's public housing page says \"Waitlist is Open,\" but it does not name the properties. SNRHA tells you to check the header of its RentCafe applicant portal, and on October 28, 2026 that header only said \"We Are Currently Accepting Applications For Available Waiting Lists.\" You see the open properties after you register and start an application, and SNRHA asks you to apply only for properties you are eligible for. If you are unsure, call (702) 477-3100."
+      "q": "Are any SNRHA public housing lists open?",
+      "a": "No, not as of December 2, 2026. SNRHA's public housing page now reads \"Waitlist is Closed,\" and the header of its RentCafe applicant portal reads \"Waiting Lists Are Closed. We Are Not Accepting Applications For Waiting Lists At The Moment.\" Both said lists were open on October 28, 2026. When a list opens again, the portal header will show it; register, apply only for properties you are eligible for, and call (702) 477-3100 if you are unsure."
     },
     {
       "q": "Can veterans apply when a list is closed?",
@@ -103,11 +103,11 @@
       "url": "https://www.snvrha.org/applicants/housing-choice-voucher/how-to-apply-for-hcv-housing"
     },
     {
-      "label": "SNRHA - How to Apply for Public Housing (Waitlist is Open, check the portal header)",
+      "label": "SNRHA - How to Apply for Public Housing (Waitlist is Closed, checked December 2, 2026)",
       "url": "https://www.snvrha.org/applicants/public-housing/how-to-apply-for-public-housing"
     },
     {
-      "label": "SNRHA - How to Apply for RAD Housing (Waitlist is Open, first come first serve)",
+      "label": "SNRHA - How to Apply for RAD Housing (Waitlist is Closed, checked December 2, 2026; first come first serve)",
       "url": "https://www.snvrha.org/applicants/rad-housing/how-to-apply-for-rad-housing"
     },
     {
@@ -123,7 +123,7 @@
       "url": "https://www.snvrha.org/contact"
     },
     {
-      "label": "SNRHA - RentCafe applicant portal (Waiting Lists Are Now Open, office hours)",
+      "label": "SNRHA - RentCafe applicant portal (Waiting Lists Are Closed, checked December 2, 2026)",
       "url": "https://onlineportal-snvrha.securecafe.com/onlineleasing/snrha-live/guestlogin.aspx"
     },
     {
@@ -133,10 +133,10 @@
   ],
   "es": {
     "serves": "Las Vegas, North Las Vegas, Henderson, Mesquite, Laughlin y el resto del condado de Clark, Nevada",
-    "meta_title": "SNRHA Las Vegas: ¿lista de espera abierta? (nov. 2026)",
-    "meta_description": "Listas de SNRHA: Sección 8 cerrada; vivienda pública y RAD/PBV abiertas (verificado el 28 de octubre de 2026); la lista PBV de 2026 cerró el 16 de noviembre.",
-    "updated": "28 de octubre de 2026",
-    "intro": "La Southern Nevada Regional Housing Authority (SNRHA) es la agencia de vivienda pública de todo el condado de Clark. Su página Applicant Overview dice que ofrece vivienda \"throughout Clark County, including Las Vegas, North Las Vegas, Henderson, Mesquite, and Laughlin\" (en todo el condado de Clark, incluidos Las Vegas, North Las Vegas, Henderson, Mesquite y Laughlin). HUD la registra como la PHA NV018 con un tipo de programa \"Combined\", en 340 North 11th Street, Las Vegas, NV 89101. SNRHA administra cuatro programas, cada uno con su propia lista de espera: los vales de la Sección 8, la vivienda pública, las comunidades RAD/PBV y la vivienda asequible sin ayuda federal. En resumen, al 28 de octubre de 2026: la lista de vales de la Sección 8 está cerrada. La lista de Project Based Voucher (vales basados en el proyecto) de 2026 de SNRHA recibió inscripciones en línea solo del 26 de octubre al 16 de noviembre de 2026 a las 5 p.m., y ya terminó: la página principal de SNRHA ahora dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada) (revisado el 18 de noviembre de 2026). Revise snvrha.org para la próxima apertura. Sus páginas de vivienda pública y de RAD/PBV decían \"Waitlist is Open\" (la lista de espera está abierta). Esta página explica cada lista con las palabras de SNRHA, las seis propiedades de PBV y sus tamaños, los puntos de preferencia, cómo funciona el portal RentCafe y lo que los veteranos pueden hacer en cualquier momento.",
+    "meta_title": "SNRHA Las Vegas: ¿lista de espera abierta? (dic. 2026)",
+    "meta_description": "Listas de SNRHA (consultado el 2 de diciembre de 2026): Sección 8, vivienda pública, RAD/PBV y vivienda asequible, todas cerradas. Cómo solicitar.",
+    "updated": "2 de diciembre de 2026",
+    "intro": "La Southern Nevada Regional Housing Authority (SNRHA) es la agencia de vivienda pública de todo el condado de Clark. Su página Applicant Overview dice que ofrece vivienda \"throughout Clark County, including Las Vegas, North Las Vegas, Henderson, Mesquite, and Laughlin\" (en todo el condado de Clark, incluidos Las Vegas, North Las Vegas, Henderson, Mesquite y Laughlin). HUD la registra como la PHA NV018 con un tipo de programa \"Combined\", en 340 North 11th Street, Las Vegas, NV 89101. SNRHA administra cuatro programas, cada uno con su propia lista de espera: los vales de la Sección 8, la vivienda pública, las comunidades RAD/PBV y la vivienda asequible sin ayuda federal. En resumen, al 2 de diciembre de 2026: todas las listas de SNRHA están cerradas. La lista de Project Based Voucher (vales basados en el proyecto) de 2026 de SNRHA recibió inscripciones en línea solo del 26 de octubre al 16 de noviembre de 2026 a las 5 p.m., y ya terminó: la página principal de SNRHA dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada). Sus páginas de vivienda pública y de RAD/PBV decían \"Waitlist is Open\" (la lista de espera está abierta) el 28 de octubre de 2026, pero ahora las dos dicen \"Waitlist is Closed\" (la lista de espera está cerrada), y el portal de solicitantes de RentCafe dice \"Waiting Lists Are Closed\" (las listas de espera están cerradas). Ninguna página de SNRHA da una fecha de reapertura, así que revise snvrha.org para la próxima apertura. Esta página explica cada lista con las palabras de SNRHA, las seis propiedades de PBV y sus tamaños, los puntos de preferencia, cómo funciona el portal RentCafe y lo que los veteranos pueden hacer en cualquier momento.",
     "programs": [
       "Housing Choice Voucher (Sección 8); SNRHA dice que ayuda a \"many thousands of households\" (muchos miles de hogares)",
       "Comunidades de vivienda pública que SNRHA posee y administra en el sur de Nevada",
@@ -148,27 +148,27 @@
       {
         "program": "Housing Choice Voucher (Sección 8)",
         "status": "Cerrada",
-        "note": "Cerrada (verificado el 28 de octubre de 2026). La línea de estado de la página How to Apply for HCV Housing de SNRHA dice \"Waitlist is Closed\" (la lista de espera está cerrada), y la página dice \"SNRHA accepts pre-applications only when a wait list becomes open\" (SNRHA solo acepta presolicitudes cuando abre una lista). Cuando abra, se solicita en el portal RentCafe, y \"After the wait list closes, SNRHA will run a lottery to randomly select applicants from the waiting list\" (cuando la lista cierra, SNRHA hace un sorteo para elegir solicitantes al azar). Ninguna página de SNRHA da una fecha de reapertura."
+        "note": "Cerrada (consultado el 2 de diciembre de 2026). La línea de estado de la página How to Apply for HCV Housing de SNRHA dice \"Waitlist is Closed\" (la lista de espera está cerrada), y la página dice \"SNRHA accepts pre-applications only when a wait list becomes open\" (SNRHA solo acepta presolicitudes cuando abre una lista). Cuando abra, se solicita en el portal RentCafe, y \"After the wait list closes, SNRHA will run a lottery to randomly select applicants from the waiting list\" (cuando la lista cierra, SNRHA hace un sorteo para elegir solicitantes al azar). Ninguna página de SNRHA da una fecha de reapertura."
       },
       {
         "program": "Lista de Project Based Voucher (PBV) de 2026",
         "status": "Cerrada; las inscripciones en línea fueron del 26 de octubre al 16 de noviembre de 2026 a las 5 p.m.",
-        "note": "Cerrada (revisado el 18 de noviembre de 2026): la página principal de SNRHA ahora dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada). Su aviso público decía que \"is opening its 2026 PBV Waitlist\" (abre su lista de PBV de 2026), con inscripciones en línea \"beginning on Monday October 26, 2026 at 8 a.m. and closing Monday, November 16, 2026 at 5 p.m.\" (desde el lunes 26 de octubre de 2026 a las 8 a.m. hasta el lunes 16 de noviembre de 2026 a las 5 p.m.). El aviso menciona seis propiedades, al 28 de octubre de 2026: Buffalo Cactus Senior (62 años o más, 1 recámara), Hampton Court en Henderson (familias, 1, 2 y 3 recámaras), James Down Towers (personas mayores de 62 años o más, 1 y 2 recámaras), Pearson Pines Senior (62 años o más, 1 y 2 recámaras), Robert Gordon Plaza (62 años o más, 1 y 2 recámaras) y Vera Johnson Manor B (familias, 2 y 3 recámaras). \"All applications submitted successfully will be placed on the waiting list\" (todas las solicitudes enviadas correctamente entran a la lista). SNRHA no aceptó solicitudes en papel, y solo contaba una inscripción por familia. No encontramos otro aviso posterior al cierre en snvrha.org (revisado el 18 de noviembre de 2026). Si usted solicitó, mantenga al día sus datos de contacto en RentCafe y revise snvrha.org para la próxima apertura."
+        "note": "Cerrada (consultado el 2 de diciembre de 2026): la página principal de SNRHA dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada). Su aviso público decía que \"is opening its 2026 PBV Waitlist\" (abre su lista de PBV de 2026), con inscripciones en línea \"beginning on Monday October 26, 2026 at 8 a.m. and closing Monday, November 16, 2026 at 5 p.m.\" (desde el lunes 26 de octubre de 2026 a las 8 a.m. hasta el lunes 16 de noviembre de 2026 a las 5 p.m.). El aviso menciona seis propiedades, al 28 de octubre de 2026: Buffalo Cactus Senior (62 años o más, 1 recámara), Hampton Court en Henderson (familias, 1, 2 y 3 recámaras), James Down Towers (personas mayores de 62 años o más, 1 y 2 recámaras), Pearson Pines Senior (62 años o más, 1 y 2 recámaras), Robert Gordon Plaza (62 años o más, 1 y 2 recámaras) y Vera Johnson Manor B (familias, 2 y 3 recámaras). \"All applications submitted successfully will be placed on the waiting list\" (todas las solicitudes enviadas correctamente entran a la lista). SNRHA no aceptó solicitudes en papel, y solo contaba una inscripción por familia. No encontramos otro aviso posterior al cierre en snvrha.org (consultado el 2 de diciembre de 2026). Si usted solicitó, mantenga al día sus datos de contacto en RentCafe y revise snvrha.org para la próxima apertura."
       },
       {
         "program": "Vivienda pública",
-        "status": "\"Waitlist is Open\" (línea de estado de SNRHA)",
-        "note": "La línea de estado de la página How to Apply for Public Housing de SNRHA dice \"Waitlist is Open\" (verificado el 28 de octubre de 2026). Esa página no nombra las propiedades abiertas; indica ir al portal de solicitantes de RentCafe \"and make note of any open wait lists listed in the header above the login form\" (y fijarse en las listas abiertas que aparecen en el encabezado, arriba del formulario de entrada). El 28 de octubre de 2026 el encabezado del portal decía \"Waiting Lists Are Now Open!\" y \"We Are Currently Accepting Applications For Available Waiting Lists\" (estamos aceptando solicitudes para las listas disponibles), sin nombrarlas, así que las propiedades y los tamaños solo aparecen después de registrarse y empezar una solicitud."
+        "status": "Cerrada: \"Waitlist is Closed\" (línea de estado de SNRHA, consultado el 2 de diciembre de 2026)",
+        "note": "Cerrada (consultado el 2 de diciembre de 2026). La línea de estado de la página How to Apply for Public Housing de SNRHA ahora dice \"Waitlist is Closed\" (la lista de espera está cerrada), y el encabezado de su portal de solicitantes de RentCafe dice \"Waiting Lists Are Closed. We Are Not Accepting Applications For Waiting Lists At The Moment.\" (las listas de espera están cerradas; por ahora no aceptamos solicitudes). El 28 de octubre de 2026, los dos decían que había listas abiertas. SNRHA no da una fecha de reapertura; su página dice que \"accepts pre-applications when a wait list becomes open\" (acepta presolicitudes cuando abre una lista) y que avisará con anticipación. Cuando abra una lista, el encabezado del portal lo mostrará; regístrese y solicite solo las propiedades para las que es elegible."
       },
       {
         "program": "Vivienda RAD/PBV",
-        "status": "\"Waitlist is Open\" (línea de estado de SNRHA)",
-        "note": "La línea de estado de la página How to Apply for RAD Housing de SNRHA dice \"Waitlist is Open\" (verificado el 28 de octubre de 2026). SNRHA dice que, cuando cierra una lista, elige \"by time and date which means, a first come first serve basis\" (por fecha y hora, es decir, por orden de llegada). La lista de PBV de 2026 de arriba, ya cerrada, fue la apertura que SNRHA anunció."
+        "status": "Cerrada: \"Waitlist is Closed\" (línea de estado de SNRHA, consultado el 2 de diciembre de 2026)",
+        "note": "Cerrada (consultado el 2 de diciembre de 2026). La línea de estado de la página How to Apply for RAD Housing de SNRHA ahora dice \"Waitlist is Closed\" (la lista de espera está cerrada); el 28 de octubre de 2026 decía \"Waitlist is Open\". SNRHA dice que se puede solicitar \"whenever a wait list opens\" (cuando abra una lista) y no da fecha. SNRHA dice que, cuando cierra una lista, elige \"by time and date which means, a first come first serve basis\" (por fecha y hora, es decir, por orden de llegada). La lista de PBV de 2026 de arriba, ya cerrada, fue la apertura que SNRHA anunció."
       },
       {
         "program": "Vivienda asequible (sin ayuda federal)",
         "status": "Cerrada",
-        "note": "La línea de estado de la página How to Apply for Affordable Housing de SNRHA dice \"Waitlist is Closed\" (verificado el 28 de octubre de 2026). Cuando abra una lista, se solicita con el botón Apply Now de cada comunidad, y SNRHA dice que elige a los solicitantes \"by date and time\" (por fecha y hora)."
+        "note": "La línea de estado de la página How to Apply for Affordable Housing de SNRHA dice \"Waitlist is Closed\" (consultado el 2 de diciembre de 2026). Cuando abra una lista, se solicita con el botón Apply Now de cada comunidad, y SNRHA dice que elige a los solicitantes \"by date and time\" (por fecha y hora)."
       }
     ],
     "also_serving": [
@@ -178,19 +178,19 @@
     "faqs": [
       {
         "q": "¿Está abierta la lista de espera de la Sección 8 en Las Vegas?",
-        "a": "No. Al 28 de octubre de 2026, la línea de estado de la página How to Apply for HCV Housing de SNRHA dice \"Waitlist is Closed\" (la lista de espera está cerrada), y SNRHA dice que \"accepts pre-applications only when a wait list becomes open\" (solo acepta presolicitudes cuando abre una lista). Otras listas son distintas: la lista de Project Based Voucher de 2026 recibió inscripciones en línea solo desde las 8 a.m. del lunes 26 de octubre hasta las 5 p.m. del lunes 16 de noviembre de 2026, y la página principal de SNRHA ahora dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada) (revisado el 18 de noviembre de 2026); sus páginas de vivienda pública y de RAD/PBV decían \"Waitlist is Open\" el 28 de octubre de 2026. Un vale basado en el proyecto se queda con el apartamento, así que usted vive en esa propiedad en lugar de rentar donde quiera."
+        "a": "No. Al 2 de diciembre de 2026, la línea de estado de la página How to Apply for HCV Housing de SNRHA dice \"Waitlist is Closed\" (la lista de espera está cerrada), y SNRHA dice que \"accepts pre-applications only when a wait list becomes open\" (solo acepta presolicitudes cuando abre una lista). Sus otras listas también están cerradas: las páginas de vivienda pública, RAD/PBV y vivienda asequible dicen \"Waitlist is Closed\", y el portal RentCafe dice \"Waiting Lists Are Closed\" (las listas de espera están cerradas). La lista de Project Based Voucher de 2026 recibió inscripciones en línea solo desde las 8 a.m. del lunes 26 de octubre hasta las 5 p.m. del lunes 16 de noviembre de 2026, y la página principal de SNRHA dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada). Un vale basado en el proyecto se queda con el apartamento, así que usted vive en esa propiedad en lugar de rentar donde quiera."
       },
       {
         "q": "¿Todavía puedo inscribirme en la lista de PBV de 2026?",
-        "a": "No. Era solo en línea, en el portal RentCafe de SNRHA en onlineportal.snvrha.org, desde las 8 a.m. del 26 de octubre hasta las 5 p.m. del 16 de noviembre de 2026, y la página principal de SNRHA ahora dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada) (revisado el 18 de noviembre de 2026). Revise snvrha.org para la próxima apertura. El aviso de SNRHA dice que debe tener 18 años o más o estar emancipado legalmente, ser ciudadano de EE. UU. o inmigrante elegible y tener un correo electrónico. Se ingresa el número de Seguro Social del jefe de hogar y del cojefe o cónyuge, y solo cuenta una inscripción por familia; las inscripciones repetidas se anulan. Hay ayuda gratis con computadoras en 340 N. 11th Street, de 8 a.m. a 4 p.m., de lunes a jueves. Para un ajuste razonable, el aviso da el 702-477-3206."
+        "a": "No. Era solo en línea, en el portal RentCafe de SNRHA en onlineportal.snvrha.org, desde las 8 a.m. del 26 de octubre hasta las 5 p.m. del 16 de noviembre de 2026, y la página principal de SNRHA dice \"PBV Waitlist is Closed\" (la lista de PBV está cerrada) (consultado el 2 de diciembre de 2026). Revise snvrha.org para la próxima apertura. El aviso de SNRHA dice que debe tener 18 años o más o estar emancipado legalmente, ser ciudadano de EE. UU. o inmigrante elegible y tener un correo electrónico. Se ingresa el número de Seguro Social del jefe de hogar y del cojefe o cónyuge, y solo cuenta una inscripción por familia; las inscripciones repetidas se anulan. Hay ayuda gratis con computadoras en 340 N. 11th Street, de 8 a.m. a 4 p.m., de lunes a jueves. Para un ajuste razonable, el aviso da el 702-477-3206."
       },
       {
         "q": "¿Qué puntos de preferencia tiene la lista de PBV?",
         "a": "El aviso de PBV de 2026 de SNRHA menciona estos posibles puntos de preferencia: trabajar 20 horas o más por semana; ser estudiante de tiempo completo de 18 años o más en una escuela o programa de capacitación acreditado; recibir SSI o SSD, o tener prueba de que no puede trabajar; tener 62 años o más; vivir o trabajar en el condado de Clark; ser veterano o cónyuge de veterano; ser veterano con una discapacidad relacionada con el servicio; y ser cónyuge de un veterano cuya muerte estuvo relacionada con el servicio. Pida todos los que le correspondan."
       },
       {
-        "q": "¿Qué listas de vivienda pública están abiertas?",
-        "a": "La página de vivienda pública de SNRHA dice \"Waitlist is Open\", pero no nombra las propiedades. SNRHA indica revisar el encabezado de su portal de solicitantes de RentCafe, y el 28 de octubre de 2026 ese encabezado solo decía \"We Are Currently Accepting Applications For Available Waiting Lists\" (estamos aceptando solicitudes para las listas disponibles). Las propiedades abiertas se ven después de registrarse y empezar una solicitud, y SNRHA pide solicitar solo las propiedades para las que usted es elegible. Si tiene dudas, llame al (702) 477-3100."
+        "q": "¿Hay alguna lista de vivienda pública de SNRHA abierta?",
+        "a": "No, al 2 de diciembre de 2026. La página de vivienda pública de SNRHA ahora dice \"Waitlist is Closed\" (la lista de espera está cerrada), y el encabezado de su portal de solicitantes de RentCafe dice \"Waiting Lists Are Closed. We Are Not Accepting Applications For Waiting Lists At The Moment.\" (las listas de espera están cerradas; por ahora no aceptamos solicitudes). Los dos decían que había listas abiertas el 28 de octubre de 2026. Cuando vuelva a abrir una lista, el encabezado del portal lo mostrará; regístrese, solicite solo las propiedades para las que es elegible y, si tiene dudas, llame al (702) 477-3100."
       },
       {
         "q": "¿Los veteranos pueden solicitar cuando una lista está cerrada?",
@@ -223,11 +223,11 @@
         "url": "https://www.snvrha.org/applicants/housing-choice-voucher/how-to-apply-for-hcv-housing"
       },
       {
-        "label": "SNRHA - How to Apply for Public Housing: lista abierta, revisar el encabezado del portal (en inglés)",
+        "label": "SNRHA - How to Apply for Public Housing: lista cerrada, consultado el 2 de diciembre de 2026 (en inglés)",
         "url": "https://www.snvrha.org/applicants/public-housing/how-to-apply-for-public-housing"
       },
       {
-        "label": "SNRHA - How to Apply for RAD Housing: lista abierta, por orden de llegada (en inglés)",
+        "label": "SNRHA - How to Apply for RAD Housing: lista cerrada, consultado el 2 de diciembre de 2026; por orden de llegada (en inglés)",
         "url": "https://www.snvrha.org/applicants/rad-housing/how-to-apply-for-rad-housing"
       },
       {
@@ -243,7 +243,7 @@
         "url": "https://www.snvrha.org/contact"
       },
       {
-        "label": "SNRHA - Portal de solicitantes de RentCafe: listas abiertas, horario (en inglés)",
+        "label": "SNRHA - Portal de solicitantes de RentCafe: listas cerradas, consultado el 2 de diciembre de 2026 (en inglés)",
         "url": "https://onlineportal-snvrha.securecafe.com/onlineleasing/snrha-live/guestlogin.aspx"
       },
       {

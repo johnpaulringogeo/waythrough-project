@@ -5,8 +5,8 @@
   "schema_name": "Sacramento Housing and Redevelopment Agency",
   "short_name": "SHRA",
   "title_name": "SHRA Sacramento",
-  "meta_title": "SHRA Sacramento Waiting List: Open or Closed? (Nov 2026)",
-  "meta_description": "SHRA Sacramento waitlists (checked Oct 28, 2026): Section 8 voucher list closed; some public housing and project-based bedroom sizes open on sacwaitlist.com.",
+  "meta_title": "SHRA Sacramento Waiting List: Open or Closed? (Dec 2026)",
+  "meta_description": "SHRA Sacramento waitlists (checked Dec 2, 2026): Section 8 list closed; some public housing and project-based bedroom sizes open on sacwaitlist.com.",
   "city": "Sacramento",
   "state": "CA",
   "serves": "The City and County of Sacramento, California, including all incorporated cities in the County",
@@ -16,8 +16,8 @@
   "apply_url": "https://www.sacwaitlist.com/waitingList",
   "city_slug": "sacramento",
   "state_slug": "california",
-  "updated": "October 28, 2026",
-  "intro": "The Sacramento Housing and Redevelopment Agency (SHRA) is the housing authority for both the City and the County of Sacramento. Its mission statement says it serves \"as the Housing Authority for the City and County of Sacramento,\" and HUD lists two housing authorities under it: the City of Sacramento Housing Authority (CA005) and the County of Sacramento Housing Authority (CA007), both with a program type of Combined. SHRA says the voucher program is operated by SHRA \"acting as the Housing Authority of the County of Sacramento\" for the city and county, \"including all incorporated cities in the County,\" and it also runs public housing. The short version today: the tenant-based Section 8 list is closed, but on sacwaitlist.com, the only place SHRA posts its waiting lists, several project-based voucher and public housing lists show \"Bedroom(s) Open,\" almost all of them for 3, 4 or 5 bedrooms. This page lists each one as of October 28, 2026, how SHRA's preference points work, the scam warning SHRA has posted, and how to reach SHRA, which sees people by appointment only.",
+  "updated": "December 2, 2026",
+  "intro": "The Sacramento Housing and Redevelopment Agency (SHRA) is the housing authority for both the City and the County of Sacramento. Its mission statement says it serves \"as the Housing Authority for the City and County of Sacramento,\" and HUD lists two housing authorities under it: the City of Sacramento Housing Authority (CA005) and the County of Sacramento Housing Authority (CA007), both with a program type of Combined. SHRA says the voucher program is operated by SHRA \"acting as the Housing Authority of the County of Sacramento\" for the city and county, \"including all incorporated cities in the County,\" and it also runs public housing. The short version today: the tenant-based Section 8 list is closed, but on sacwaitlist.com, the only place SHRA posts its waiting lists, several project-based voucher and public housing lists show \"Bedroom(s) Open,\" almost all of them for 3, 4 or 5 bedrooms. This page lists each one as of December 2, 2026, how SHRA's preference points work, the scam warning SHRA has posted, and how to reach SHRA, which sees people by appointment only.",
   "programs": [
     "Housing Choice Voucher (Section 8): Tenant Based Vouchers, and Project Based Vouchers at specific privately owned affordable communities",
     "Public Housing: apartments, duplexes and single-family homes in the City and County",
@@ -28,22 +28,22 @@
     {
       "program": "Housing Choice Voucher (Section 8), tenant-based",
       "status": "Closed",
-      "note": "Closed (checked October 28, 2026). SHRA's waiting list site, sacwaitlist.com, reads: \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed.\" No SHRA page gives a reopening date. SHRA says openings are posted on its website, Facebook and Twitter and in local media."
+      "note": "Closed (checked December 2, 2026). SHRA's waiting list site, sacwaitlist.com, reads: \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed.\" No SHRA page gives a reopening date. SHRA says openings are posted on its website, Facebook and Twitter and in local media."
     },
     {
       "program": "Project-based voucher lists",
-      "status": "Some bedroom sizes open, as of October 28, 2026",
-      "note": "On sacwaitlist.com, checked October 28, 2026, these project-based lists show \"Bedroom(s) Open\": Project-Based County, 3, 4 and 5 bedrooms (preferences: Residency, Veteran); Project-Based City, 3, 4 and 5 bedrooms (Homeless, Residency, Veteran); Phoenix Park, 4400 Shining Star Drive, 4 bedrooms; and Mirasol Village, 3, 4 and 5 bedrooms. Phoenix Park and Mirasol Village list the preferences Rent Burdened or Homeless, Residency, Disabled, Veteran, and Displaced by Government. A project-based voucher stays with the unit, so you live at that property."
+      "status": "Some bedroom sizes open, as of December 2, 2026",
+      "note": "On sacwaitlist.com, checked December 2, 2026, these project-based lists show \"Bedroom(s) Open\": Project-Based County, 3, 4 and 5 bedrooms (preferences: Residency, Veteran); Project-Based City, 3, 4 and 5 bedrooms (Homeless, Residency, Veteran); Phoenix Park, 4400 Shining Star Drive, 4 bedrooms; and Mirasol Village, 3, 4 and 5 bedrooms. Phoenix Park and Mirasol Village list the preferences Rent Burdened or Homeless, Residency, Disabled, Veteran, and Displaced by Government. A project-based voucher stays with the unit, so you live at that property."
     },
     {
       "program": "Foster Youth to Independence (FYI) vouchers",
       "status": "\"Open for Referral Only\"",
-      "note": "sacwaitlist.com lists a tenant-based \"HOUSING CHOICE VOUCHER - FYI REFERRAL\" list as \"Open for Referral Only\" (checked October 28, 2026), for young people 18 to 24 who left foster care, or will within 90 days, and are homeless or at risk of homelessness. You cannot sign up for it on your own; a referring agency has to send you."
+      "note": "sacwaitlist.com lists a tenant-based \"HOUSING CHOICE VOUCHER - FYI REFERRAL\" list as \"Open for Referral Only\" (checked December 2, 2026), for young people 18 to 24 who left foster care, or will within 90 days, and are homeless or at risk of homelessness. You cannot sign up for it on your own; a referring agency has to send you."
     },
     {
       "program": "Public Housing",
-      "status": "Some sites and bedroom sizes open, as of October 28, 2026",
-      "note": "SHRA's public housing page says \"Applications for public housing are being accepted for selected sites and bedroom sizes.\" On sacwaitlist.com, checked October 28, 2026, these lists show \"Bedroom(s) Open\": Walnut Grove, 14215 Grove Street, Walnut Grove, 3 bedrooms (you must get an access code from a sign posted at the site, facing Grove Street); County Housing, 4 and 5 bedrooms; and City Housing, 4 bedrooms. All three list the preferences Veteran, Homeless, Homeless with Services, and Involuntary Displaced. SHRA says public housing applicants are added \"on a first come, first served basis.\""
+      "status": "Some sites and bedroom sizes open, as of December 2, 2026",
+      "note": "SHRA's public housing page says \"Applications for public housing are being accepted for selected sites and bedroom sizes.\" On sacwaitlist.com, checked December 2, 2026, these lists show \"Bedroom(s) Open\": Walnut Grove, 14215 Grove Street, Walnut Grove, 3 bedrooms (you must get an access code from a sign posted at the site, facing Grove Street); County Housing, 4 and 5 bedrooms; and City Housing, 4 bedrooms. All three list the preferences Veteran, Homeless, Homeless with Services, and Involuntary Displaced. SHRA says public housing applicants are added \"on a first come, first served basis.\""
     }
   ],
   "also_serving": [
@@ -55,11 +55,11 @@
   "faqs": [
     {
       "q": "Is the SHRA Section 8 waiting list open?",
-      "a": "No. As of October 28, 2026, sacwaitlist.com says the \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed.\" SHRA gives no reopening date. Some project-based voucher and public housing lists are open, mostly for 3 to 5 bedrooms, so if your household fits one of those sizes, look at those lists now rather than waiting for the tenant-based list."
+      "a": "No. As of December 2, 2026, sacwaitlist.com says the \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed.\" SHRA gives no reopening date. Some project-based voucher and public housing lists are open, mostly for 3 to 5 bedrooms, so if your household fits one of those sizes, look at those lists now rather than waiting for the tenant-based list."
     },
     {
       "q": "Which SHRA lists are open right now?",
-      "a": "On October 28, 2026, sacwaitlist.com showed \"Bedroom(s) Open\" for: Project-Based County, 3, 4 and 5 bedrooms; Project-Based City, 3, 4 and 5 bedrooms; Phoenix Park, 4 bedrooms; Mirasol Village, 3, 4 and 5 bedrooms; and public housing at Walnut Grove, 3 bedrooms, County Housing, 4 and 5 bedrooms, and City Housing, 4 bedrooms. The FYI voucher list is open for referral only. SHRA says it manages 12 different wait lists that open and close at different times, so check sacwaitlist.com before you apply."
+      "a": "On December 2, 2026, sacwaitlist.com showed \"Bedroom(s) Open\" for: Project-Based County, 3, 4 and 5 bedrooms; Project-Based City, 3, 4 and 5 bedrooms; Phoenix Park, 4 bedrooms; Mirasol Village, 3, 4 and 5 bedrooms; and public housing at Walnut Grove, 3 bedrooms, County Housing, 4 and 5 bedrooms, and City Housing, 4 bedrooms. The FYI voucher list is open for referral only. SHRA says it manages 12 different wait lists that open and close at different times, so check sacwaitlist.com before you apply."
     },
     {
       "q": "How do SHRA's preference points work?",
@@ -127,10 +127,10 @@
   "es": {
     "status_check_html": "Si ya presentó su solicitud, SHRA dice que no puede darle su posición exacta en una lista; avise a SHRA por escrito dentro de 30 días de cualquier cambio de dirección, teléfono, correo electrónico, hogar o ingresos (puede actualizar sus datos en <a href=\"https://www.sacwaitlist.com/waitingList\" target=\"_blank\" rel=\"noopener\">sacwaitlist.com</a>), porque pueden retirarle si no responde.",
     "serves": "La ciudad y el condado de Sacramento, California, incluidas todas las ciudades incorporadas del condado",
-    "meta_title": "SHRA Sacramento: ¿lista de espera abierta? (nov. 2026)",
-    "meta_description": "Listas de SHRA (verificado el 28 de octubre de 2026): Sección 8 cerrada; algunos tamaños de vivienda pública y vales por proyecto abiertos en sacwaitlist.com.",
-    "updated": "28 de octubre de 2026",
-    "intro": "La Sacramento Housing and Redevelopment Agency (SHRA) es la autoridad de vivienda de la ciudad y del condado de Sacramento. Su misión dice que sirve \"as the Housing Authority for the City and County of Sacramento\" (como la autoridad de vivienda de la ciudad y el condado de Sacramento), y HUD registra dos autoridades de vivienda a su cargo: la City of Sacramento Housing Authority (CA005) y la County of Sacramento Housing Authority (CA007), ambas con tipo de programa \"Combined\". SHRA dice que administra el programa de vales \"acting as the Housing Authority of the County of Sacramento\" (como la autoridad de vivienda del condado de Sacramento) para la ciudad y el condado, \"including all incorporated cities in the County\" (incluidas todas las ciudades incorporadas del condado), y también administra la vivienda pública. En resumen, hoy: la lista de la Sección 8 basada en el inquilino está cerrada, pero en sacwaitlist.com, el único lugar donde SHRA publica sus listas de espera, varias listas de vales basados en el proyecto y de vivienda pública muestran \"Bedroom(s) Open\" (recámaras abiertas), casi todas para 3, 4 o 5 recámaras. Esta página detalla cada una al 28 de octubre de 2026, cómo funcionan los puntos de preferencia de SHRA, el aviso de estafa que SHRA ha publicado y cómo comunicarse con SHRA, que atiende solo con cita.",
+    "meta_title": "SHRA Sacramento: ¿lista de espera abierta? (dic. 2026)",
+    "meta_description": "Listas de SHRA al 2 de diciembre de 2026: Sección 8 cerrada; algunos tamaños de vivienda pública y vales por proyecto abiertos en sacwaitlist.com.",
+    "updated": "2 de diciembre de 2026",
+    "intro": "La Sacramento Housing and Redevelopment Agency (SHRA) es la autoridad de vivienda de la ciudad y del condado de Sacramento. Su misión dice que sirve \"as the Housing Authority for the City and County of Sacramento\" (como la autoridad de vivienda de la ciudad y el condado de Sacramento), y HUD registra dos autoridades de vivienda a su cargo: la City of Sacramento Housing Authority (CA005) y la County of Sacramento Housing Authority (CA007), ambas con tipo de programa \"Combined\". SHRA dice que administra el programa de vales \"acting as the Housing Authority of the County of Sacramento\" (como la autoridad de vivienda del condado de Sacramento) para la ciudad y el condado, \"including all incorporated cities in the County\" (incluidas todas las ciudades incorporadas del condado), y también administra la vivienda pública. En resumen, hoy: la lista de la Sección 8 basada en el inquilino está cerrada, pero en sacwaitlist.com, el único lugar donde SHRA publica sus listas de espera, varias listas de vales basados en el proyecto y de vivienda pública muestran \"Bedroom(s) Open\" (recámaras abiertas), casi todas para 3, 4 o 5 recámaras. Esta página detalla cada una al 2 de diciembre de 2026, cómo funcionan los puntos de preferencia de SHRA, el aviso de estafa que SHRA ha publicado y cómo comunicarse con SHRA, que atiende solo con cita.",
     "programs": [
       "Housing Choice Voucher (Sección 8): vales basados en el inquilino, y vales basados en el proyecto en comunidades asequibles privadas específicas",
       "Vivienda pública: apartamentos, dúplex y casas unifamiliares en la ciudad y el condado",
@@ -141,22 +141,22 @@
       {
         "program": "Housing Choice Voucher (Sección 8), basada en el inquilino",
         "status": "Cerrada",
-        "note": "Cerrada (verificado el 28 de octubre de 2026). El sitio de listas de espera de SHRA, sacwaitlist.com, dice: \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed\" (la lista de espera de vales basados en el inquilino, antes llamada Sección 8, está cerrada actualmente). Ninguna página de SHRA da una fecha de reapertura. SHRA dice que las aperturas se anuncian en su sitio web, en Facebook y Twitter y en los medios locales."
+        "note": "Cerrada (consultado el 2 de diciembre de 2026). El sitio de listas de espera de SHRA, sacwaitlist.com, dice: \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed\" (la lista de espera de vales basados en el inquilino, antes llamada Sección 8, está cerrada actualmente). Ninguna página de SHRA da una fecha de reapertura. SHRA dice que las aperturas se anuncian en su sitio web, en Facebook y Twitter y en los medios locales."
       },
       {
         "program": "Listas de vales basados en el proyecto",
-        "status": "Algunos tamaños abiertos, al 28 de octubre de 2026",
-        "note": "En sacwaitlist.com, verificado el 28 de octubre de 2026, estas listas basadas en el proyecto muestran \"Bedroom(s) Open\": Project-Based County, 3, 4 y 5 recámaras (preferencias: Residency, Veteran); Project-Based City, 3, 4 y 5 recámaras (Homeless, Residency, Veteran); Phoenix Park, 4400 Shining Star Drive, 4 recámaras; y Mirasol Village, 3, 4 y 5 recámaras. Phoenix Park y Mirasol Village tienen las preferencias Rent Burdened or Homeless, Residency, Disabled, Veteran y Displaced by Government (carga de renta alta o sin hogar, residencia, discapacidad, veterano y desplazado por el gobierno). Un vale basado en el proyecto se queda con la unidad, así que usted vive en esa propiedad."
+        "status": "Algunos tamaños abiertos, al 2 de diciembre de 2026",
+        "note": "En sacwaitlist.com, consultado el 2 de diciembre de 2026, estas listas basadas en el proyecto muestran \"Bedroom(s) Open\": Project-Based County, 3, 4 y 5 recámaras (preferencias: Residency, Veteran); Project-Based City, 3, 4 y 5 recámaras (Homeless, Residency, Veteran); Phoenix Park, 4400 Shining Star Drive, 4 recámaras; y Mirasol Village, 3, 4 y 5 recámaras. Phoenix Park y Mirasol Village tienen las preferencias Rent Burdened or Homeless, Residency, Disabled, Veteran y Displaced by Government (carga de renta alta o sin hogar, residencia, discapacidad, veterano y desplazado por el gobierno). Un vale basado en el proyecto se queda con la unidad, así que usted vive en esa propiedad."
       },
       {
         "program": "Vales Foster Youth to Independence (FYI)",
         "status": "\"Open for Referral Only\" (abierta solo por referencia)",
-        "note": "sacwaitlist.com muestra una lista basada en el inquilino \"HOUSING CHOICE VOUCHER - FYI REFERRAL\" como \"Open for Referral Only\" (verificado el 28 de octubre de 2026), para jóvenes de 18 a 24 años que salieron del sistema de crianza temporal, o saldrán dentro de 90 días, y que están sin hogar o en riesgo de quedarse sin hogar. No se puede inscribir por su cuenta; una agencia tiene que referirlo."
+        "note": "sacwaitlist.com muestra una lista basada en el inquilino \"HOUSING CHOICE VOUCHER - FYI REFERRAL\" como \"Open for Referral Only\" (consultado el 2 de diciembre de 2026), para jóvenes de 18 a 24 años que salieron del sistema de crianza temporal, o saldrán dentro de 90 días, y que están sin hogar o en riesgo de quedarse sin hogar. No se puede inscribir por su cuenta; una agencia tiene que referirlo."
       },
       {
         "program": "Vivienda pública",
-        "status": "Algunos sitios y tamaños abiertos, al 28 de octubre de 2026",
-        "note": "La página de vivienda pública de SHRA dice \"Applications for public housing are being accepted for selected sites and bedroom sizes\" (se aceptan solicitudes de vivienda pública para algunos sitios y tamaños). En sacwaitlist.com, verificado el 28 de octubre de 2026, estas listas muestran \"Bedroom(s) Open\": Walnut Grove, 14215 Grove Street, Walnut Grove, 3 recámaras (debe obtener un código de acceso en un letrero colocado en el sitio, frente a Grove Street); County Housing, 4 y 5 recámaras; y City Housing, 4 recámaras. Las tres tienen las preferencias Veteran, Homeless, Homeless with Services e Involuntary Displaced (veterano, sin hogar, sin hogar con servicios y desplazado involuntariamente). SHRA dice que los solicitantes de vivienda pública entran a la lista \"on a first come, first served basis\" (por orden de llegada)."
+        "status": "Algunos sitios y tamaños abiertos, al 2 de diciembre de 2026",
+        "note": "La página de vivienda pública de SHRA dice \"Applications for public housing are being accepted for selected sites and bedroom sizes\" (se aceptan solicitudes de vivienda pública para algunos sitios y tamaños). En sacwaitlist.com, consultado el 2 de diciembre de 2026, estas listas muestran \"Bedroom(s) Open\": Walnut Grove, 14215 Grove Street, Walnut Grove, 3 recámaras (debe obtener un código de acceso en un letrero colocado en el sitio, frente a Grove Street); County Housing, 4 y 5 recámaras; y City Housing, 4 recámaras. Las tres tienen las preferencias Veteran, Homeless, Homeless with Services e Involuntary Displaced (veterano, sin hogar, sin hogar con servicios y desplazado involuntariamente). SHRA dice que los solicitantes de vivienda pública entran a la lista \"on a first come, first served basis\" (por orden de llegada)."
       }
     ],
     "also_serving": [
@@ -168,11 +168,11 @@
     "faqs": [
       {
         "q": "¿Está abierta la lista de espera de la Sección 8 de SHRA?",
-        "a": "No. Al 28 de octubre de 2026, sacwaitlist.com dice que la \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed\" (la lista de vales basados en el inquilino, antes llamada Sección 8, está cerrada actualmente). SHRA no da fecha de reapertura. Algunas listas de vales basados en el proyecto y de vivienda pública están abiertas, casi todas para 3 a 5 recámaras, así que si su hogar cabe en uno de esos tamaños, revise esas listas ahora en vez de esperar la lista basada en el inquilino."
+        "a": "No. Al 2 de diciembre de 2026, sacwaitlist.com dice que la \"Tenant-Based Housing Choice Voucher Program waiting list (formerly known as the Section 8 program) is currently closed\" (la lista de vales basados en el inquilino, antes llamada Sección 8, está cerrada actualmente). SHRA no da fecha de reapertura. Algunas listas de vales basados en el proyecto y de vivienda pública están abiertas, casi todas para 3 a 5 recámaras, así que si su hogar cabe en uno de esos tamaños, revise esas listas ahora en vez de esperar la lista basada en el inquilino."
       },
       {
         "q": "¿Qué listas de SHRA están abiertas ahora?",
-        "a": "El 28 de octubre de 2026, sacwaitlist.com mostraba \"Bedroom(s) Open\" para: Project-Based County, 3, 4 y 5 recámaras; Project-Based City, 3, 4 y 5 recámaras; Phoenix Park, 4 recámaras; Mirasol Village, 3, 4 y 5 recámaras; y vivienda pública en Walnut Grove, 3 recámaras, County Housing, 4 y 5 recámaras, y City Housing, 4 recámaras. La lista de vales FYI está abierta solo por referencia. SHRA dice que maneja 12 listas de espera distintas que abren y cierran en momentos diferentes, así que revise sacwaitlist.com antes de solicitar."
+        "a": "El 2 de diciembre de 2026, sacwaitlist.com mostraba \"Bedroom(s) Open\" para: Project-Based County, 3, 4 y 5 recámaras; Project-Based City, 3, 4 y 5 recámaras; Phoenix Park, 4 recámaras; Mirasol Village, 3, 4 y 5 recámaras; y vivienda pública en Walnut Grove, 3 recámaras, County Housing, 4 y 5 recámaras, y City Housing, 4 recámaras. La lista de vales FYI está abierta solo por referencia. SHRA dice que maneja 12 listas de espera distintas que abren y cierran en momentos diferentes, así que revise sacwaitlist.com antes de solicitar."
       },
       {
         "q": "¿Cómo funcionan los puntos de preferencia de SHRA?",
