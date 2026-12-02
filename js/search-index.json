@@ -987,6 +987,20 @@
     "body": "Wichita, KS Section 8 & Rent Help 2026 | Waythrough Home / Resources / Wichita Housing City Resources Affordable Housing in Wichita, KS Waythrough Project · Updated November 2026 This page lists the programs, agencies, phone numbers and rules that apply in Wichita and Sedgwick County. Three things t"
   },
   {
+    "title": "Hartford, CT Section 8 & Rent Help 2026 | Waythrough",
+    "description": "Hartford CT 2026: HACH's Section 8 list is closed. 2-1-1 option 3, free eviction lawyers through Right to Counsel, CEAP energy help and the 9-day grace.",
+    "url": "/resources/cities/hartford",
+    "category": "City",
+    "body": "Hartford, CT Section 8 & Rent Help 2026 | Waythrough Home / Resources / Hartford Housing City Resources Affordable Housing in Hartford, CT Waythrough Project · Updated December 2026 This page lists the programs, agencies, phone numbers and rules that apply in Hartford. Three things to know first: ev"
+  },
+  {
+    "title": "Providence, RI Section 8 & Rent Help 2026 | Waythrough",
+    "description": "Providence RI 2026: the Section 8 list is open through RIHousing, and public housing is taking applications. Free legal aid, LIHEAP and the 5-day demand.",
+    "url": "/resources/cities/providence",
+    "category": "City",
+    "body": "Providence, RI Section 8 & Rent Help 2026 | Waythrough Home / Resources / Providence Housing City Resources Affordable Housing in Providence, RI Waythrough Project · Updated December 2026 This page lists the programs, agencies, phone numbers and rules that apply in Providence. Three things to know f"
+  },
+  {
     "title": "Housing Questions, Real Answers: Community Q&A | Waythrough",
     "description": "Real questions from readers about affordable housing, answered with practical experience-based advice. Learn what people are actually asking about Section 8.",
     "url": "/resources/community-answers",
@@ -3143,6 +3157,20 @@
     "body": "Esta página reúne los programas, agencias, teléfonos y reglas que se aplican en Wichita y el condado de Sedgwick. Tres cosas para saber primero: la Wichita Housing Authority (WHA) está recibiendo presolicitudes de Sección 8 en línea ahora mismo, y su portal muestra la lista de vales abierta desde ju"
   },
   {
+    "title": "Sección 8 y ayuda con renta en Hartford, CT | Waythrough",
+    "description": "Hartford CT 2026: la lista de Sección 8 de HACH está cerrada. El 2-1-1 opción 3, abogados gratis para desalojos, ayuda con la energía y el plazo de 9 días.",
+    "url": "/es/recursos/ciudades/hartford",
+    "category": "Recursos de Ciudades",
+    "body": "Esta página reúne los programas, agencias, teléfonos y reglas que se aplican en Hartford. Tres cosas para saber primero: todas las listas de la Housing Authority of the City of Hartford (HACH) están cerradas ahora mismo, y las listas estatales de Sección 8 y RAP también; el fondo de renta de la pand"
+  },
+  {
+    "title": "Sección 8 y ayuda con renta en Providence, RI | Waythrough",
+    "description": "Providence RI 2026: la lista de Sección 8 está abierta por RIHousing y la vivienda pública recibe solicitudes. Ayuda legal, LIHEAP y la carta de 5 días.",
+    "url": "/es/recursos/ciudades/providence",
+    "category": "Recursos de Ciudades",
+    "body": "Esta página reúne los programas, agencias, teléfonos y reglas que se aplican en Providence. Tres cosas para saber primero: la lista de Sección 8 de la Providence Housing Authority está abierta por la Lista de Espera Centralizada de RIHousing, y sus listas de vivienda pública y de vales por proyecto "
+  },
+  {
     "title": "Derechos de inquilinos y ayuda de vivienda en Alabama | Waythrough",
     "description": "Guía gratuita de derechos de inquilinos en Alabama, reglas de desalojo, asistencia legal y programas de vivienda.",
     "url": "/es/recursos/estados/alabama",
@@ -5215,6 +5243,34 @@
     "body": "Wichita Housing Authority Section 8 Waitlist & How to Apply Home / Resources / Housing Authorities / WHA Housing Authority Wichita Housing Authority (WHA) Serves Sedgwick, Butler and Harvey Counties (except the City of Newton) · Last checked November 25, 2026 Waythrough is an independent resource, n"
   },
   {
+    "title": "Emergency Rent & Eviction Help in Hartford, CT | Waythrough",
+    "description": "Hartford rent and eviction help, door by door: 2-1-1 option 3, free Right to Counsel lawyers, court mediators, CEAP and Connecticut's 9-day grace period.",
+    "url": "/resources/guides/emergency-rent-help-hartford",
+    "category": "Guide",
+    "body": "Emergency Rent & Eviction Help in Hartford, CT | Waythrough Home / Resources / Emergency Rent Help in Hartford How-To Guide Emergency Rent Help in Hartford, CT: 2-1-1, Free Eviction Lawyers, and Connecticut's Deadlines Matt · Updated December 2026 If you rent in Hartford and you are behind, the pand"
+  },
+  {
+    "title": "Emergency Rent Help in Providence, RI | Waythrough",
+    "description": "Providence rent and eviction help, door by door: the Crossroads access point, free legal aid, eviction defense, LIHEAP and Rhode Island's 5-day demand.",
+    "url": "/resources/guides/emergency-rent-help-providence",
+    "category": "Guide",
+    "body": "Emergency Rent Help in Providence, RI | Waythrough Home / Resources / Emergency Rent Help in Providence How-To Guide Emergency Rent Help in Providence, RI: Crossroads, Free Legal Aid, and Rhode Island's 5-Day Demand Matt · Updated December 2026 If you rent in Providence and you are behind, there is "
+  },
+  {
+    "title": "Hartford Housing Authority Section 8 Waitlist & How to Apply",
+    "description": "Hartford Housing Authority (HACH): Section 8, project-based and public housing lists all closed. Phone 860-723-8400. Checked Dec 2, 2026.",
+    "url": "/resources/housing-authorities/hartford-hach",
+    "category": "Guide",
+    "body": "Hartford Housing Authority Section 8 Waitlist & How to Apply Home / Resources / Housing Authorities / HACH Housing Authority Housing Authority of the City of Hartford (HACH) Serves The City of Hartford · Last checked December 2, 2026 Waythrough is an independent resource, not HACH. This is a summary"
+  },
+  {
+    "title": "Providence Housing Authority Section 8 Waitlist",
+    "description": "Providence Housing Authority: Section 8 list open via the RI Centralized Wait List; public housing and PBV open online. 401-751-6400. Checked Dec 2, 2026.",
+    "url": "/resources/housing-authorities/providence-pha",
+    "category": "Guide",
+    "body": "Providence Housing Authority Section 8 Waitlist Home / Resources / Housing Authorities / PHA Housing Authority Providence Housing Authority (PHA) Serves The City of Providence · Last checked December 2, 2026 Waythrough is an independent resource, not PHA. This is a summary of public information. To "
+  },
+  {
     "title": "Boston Housing Authority: lista de espera Sección 8",
     "description": "Boston Housing Authority en Boston, MA: lista de espera de Sección 8 (verificada el 30 de julio de 2026), teléfono (617) 988-4000, programas y cómo solicitar.",
     "url": "/es/recursos/autoridades-de-vivienda/boston-bha",
@@ -6466,5 +6522,33 @@
     "url": "/es/recursos/guias/asistencia-renta-emergencia-wichita",
     "category": "Guías",
     "body": "Si usted alquila en Wichita y se atrasó con la renta, el dinero de la pandemia para la renta se acabó y la Ciudad no tiene un fondo de renta al que se pueda solicitar directamente. La puerta principal para la renta atrasada es Center of Hope , una organización sin fines de lucro que paga renta y ser"
+  },
+  {
+    "title": "Hartford Housing Authority: lista de espera Sección 8",
+    "description": "Hartford Housing Authority (HACH): listas de Sección 8, vales por proyecto y vivienda pública cerradas. Tel. 860-723-8400. Revisado 2/12/2026.",
+    "url": "/es/recursos/autoridades-de-vivienda/hartford-hach",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Autoridades de Vivienda / HACH Autoridad de Vivienda Housing Authority of the City of Hartford (HACH) Sirve a La ciudad de Hartford · Última verificación: 2 de diciembre de 2026 Waythrough es un recurso independiente, no es HACH. Esto es un resumen de información pública. Para pr"
+  },
+  {
+    "title": "Providence Housing Authority: lista de espera Sección 8",
+    "description": "Providence Housing Authority: Sección 8 abierta por la Lista Centralizada de RI; vivienda pública y PBV abiertas. Tel. 401-751-6400. Revisado 2/12/2026.",
+    "url": "/es/recursos/autoridades-de-vivienda/providence-pha",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Autoridades de Vivienda / PHA Autoridad de Vivienda Providence Housing Authority (PHA) Sirve a La ciudad de Providence · Última verificación: 2 de diciembre de 2026 Waythrough es un recurso independiente, no es PHA. Esto es un resumen de información pública. Para presentar una so"
+  },
+  {
+    "title": "Ayuda con renta y desalojo en Hartford, CT | Waythrough",
+    "description": "Renta y desalojo en Hartford, puerta por puerta: el 2-1-1 opción 3, abogados gratis de Right to Counsel, mediadores, CEAP y el plazo de gracia de 9 días.",
+    "url": "/es/recursos/guias/asistencia-renta-emergencia-hartford",
+    "category": "Guías",
+    "body": "Si usted alquila en Hartford y se atrasó con la renta, el dinero de la pandemia para la renta se acabó. La página del Eviction Prevention Fund de Connecticut ya no existe, y el Departamento de Vivienda del estado ahora envía a quienes corren el riesgo de perder su vivienda al 2-1-1, opción 3 . Lo qu"
+  },
+  {
+    "title": "Ayuda con renta y desalojo en Providence, RI | Waythrough",
+    "description": "Renta y desalojo en Providence, puerta por puerta: Crossroads, ayuda legal gratis, defensa contra desalojos, LIHEAP y la carta de cobro de 5 días.",
+    "url": "/es/recursos/guias/asistencia-renta-emergencia-providence",
+    "category": "Guías",
+    "body": "Si usted alquila en Providence y se atrasó con la renta, no hay un fondo estatal de renta abierto: RentReliefRI dejó de recibir solicitudes el 1 de junio de 2022, y el RENT Fund propuesto por la Ciudad no ha empezado. Las puertas abiertas son el Punto de Acceso Regional de Crossroads en Broad Street"
   }
 ]
