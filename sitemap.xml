@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/blog/posts/how-section-8-inspections-work</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -921,7 +921,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/resources/guides/how-to-apply-ssi-ssdi</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1065,7 +1065,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/resources/guides/va-benefits</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1473,7 +1473,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/resources/guides/emergency-rent-help-newark</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2433,7 +2433,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/who-we-help/seniors</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2452,7 +2452,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/a-quienes-ayudamos/personas-mayores</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2470,7 +2470,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/blog/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2512,7 +2512,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/blog/posts/como-funcionan-inspecciones-section-8</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3490,7 +3490,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/recursos/guias/beneficios-va</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3598,7 +3598,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/recursos/guias/como-solicitar-ssi-ssdi</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3640,7 +3640,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/recursos/guias/estandares-pago-seccion-8</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4126,7 +4126,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/recursos/guias/asistencia-renta-emergencia-newark</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4478,6 +4478,12 @@
   <url>
     <loc>https://waythroughproject.com/es/blog/posts/seccion-8-y-vida-asistida</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://waythroughproject.com/es/blog/posts/cambios-section-8-2027-hotma</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
