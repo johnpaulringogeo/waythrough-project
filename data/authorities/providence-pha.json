@@ -1,0 +1,181 @@
+{
+  "slug": "providence-pha",
+  "kind": "authority",
+  "name": "Providence Housing Authority (PHA)",
+  "schema_name": "Providence Housing Authority",
+  "short_name": "PHA",
+  "title_name": "Providence Housing Authority",
+  "meta_description": "Providence Housing Authority: Section 8 list open via the RI Centralized Wait List; public housing and PBV open online. 401-751-6400. Checked Dec 2, 2026.",
+  "status_check_html": "If you have already applied, check or update a voucher application by logging in to the <a href=\"https://www.waitlist-centralri.com/\" target=\"_blank\" rel=\"noopener\">RI Centralized Wait List</a>; the PHA says to \"Update contact info to remain active on the list.\" For help with your login, call RIHousing at <a href=\"tel:+18444593600\">844-459-3600</a>, or 401-457-1288 if you forgot your portal credentials. For public housing or project-based vouchers, check your place on the PHA's <a href=\"https://www.pha-web.com/portals/waitingListStatus/2023\" target=\"_blank\" rel=\"noopener\">waiting list status portal</a>, or call the PHA at <a href=\"tel:+14017516400\">401-751-6400</a>.",
+  "city": "Providence",
+  "state": "RI",
+  "serves": "The City of Providence",
+  "phone": "401-751-6400",
+  "official_url": "https://www.provhousing.org/",
+  "apply_url": "https://www.waitlist-centralri.com/",
+  "city_slug": "providence",
+  "state_slug": "rhode-island",
+  "updated": "December 2, 2026",
+  "intro": "The Providence Housing Authority (PHA) is Rhode Island's largest local housing authority. It runs public housing and, it says, provides rental assistance to over 2,700 households through Housing Choice Vouchers, VASH, project-based vouchers, Mainstream vouchers and Mod-Rehab. Its office is at 100 Broad Street, Providence, RI 02903; the main line is 401-751-6400, Monday through Friday, 8:30 a.m. to 4:30 p.m. The short version today: the Section 8 list is open, but you do not apply to the PHA directly. You apply through RIHousing's RI Centralized Wait List and choose Providence. The PHA's public housing list has been taking online applications since January 1, 2026, for studios through seven bedrooms, and its project-based voucher list was open on its portal on December 2, 2026. This page covers the PHA's exact words, each list, the phone numbers, and where to turn if you need rent help now.",
+  "programs": [
+    "Housing Choice Voucher (Section 8): applications go through the RI Centralized Wait List run by RIHousing. The list is open",
+    "Public housing: studios for single people 18 and older with a disability or 50 and older, one-bedroom apartments for elderly or disabled households, and two- to seven-bedroom family apartments. Online applications are open",
+    "Project-based vouchers (PBV): assistance tied to a unit for up to 20 years through a contract with the landlord. The PHA keeps its own PBV list, open on its portal",
+    "VASH, Mainstream vouchers and Mod-Rehab, plus Family Self-Sufficiency (401-709-6406 or 401-709-6402)"
+  ],
+  "waitlists": [
+    {
+      "program": "Housing Choice Voucher (Section 8)",
+      "status": "Open",
+      "note": "Checked December 2, 2026: the PHA's public housing page says \"Our Section 8 voucher waitlist remains open at waitlistcentralri.com.\" Its voucher page says \"Apply via RI Housing\" and \"Select Providence to be added to the Providence Housing Authority (PHA) waitlist.\" The link that works is waitlist-centralri.com (with a hyphen); the address without the hyphen fails a security check. RIHousing says one application covers RIHousing and the participating housing authorities, and that not all Rhode Island housing authorities take part."
+    },
+    {
+      "program": "Public housing",
+      "status": "Open",
+      "note": "The PHA says: \"As of January 1st, 2026, the PHA is accepting applications online\" for studio apartments (single person households ages 18+ with disability and ages 50 and older), one-bedroom apartments (elderly and/or disabled) and two- to seven-bedroom family units. On December 2, 2026, the PHA's online pre-application portal listed \"Public Housing (Online)\" as Open, for 0 to 7 bedrooms. After you apply you get a confirmation email with the date received, bedroom size and an estimated wait time."
+    },
+    {
+      "program": "Project-based vouchers (PBV)",
+      "status": "Open",
+      "note": "On December 2, 2026, the PHA's online pre-application portal listed \"PBV Vouchers (Online)\" as Open. The PHA says families who apply for PBV are placed on its PBV wait list, and to email waitlist@provhousing.org for PBV list updates."
+    }
+  ],
+  "also_serving": [
+    "<strong>The PHA is not an emergency rent fund.</strong> Rhode Island has no statewide rent fund open. If you are behind on rent in Providence, go to the Crossroads Regional Access Point at 160 Broad Street (weekdays 8:30 a.m. to 4:30 p.m.) and call Rhode Island Legal Services at 401-274-2652. See our <a href=\"../guides/emergency-rent-help-providence\">Providence emergency rent help guide</a>.",
+    "<strong>Already have PHA housing or a voucher and fell behind?</strong> Call the PHA at 401-751-6400 right away and call Rhode Island Legal Services. An eviction can cost you your assistance.",
+    "<strong>Apply to more than one list.</strong> The same Centralized Wait List account can add other participating Rhode Island housing authorities. RIHousing also runs vouchers in towns that have no housing authority of their own.",
+    "<strong>Two web addresses look alike.</strong> The PHA's own page shows waitlistcentralri.com, but that address fails a security certificate check. Use waitlist-centralri.com, which is RIHousing's portal."
+  ],
+  "faqs": [
+    {
+      "q": "Is the Providence Section 8 waiting list open?",
+      "a": "Yes. On December 2, 2026, the Providence Housing Authority said its Section 8 voucher waitlist remains open through the RI Centralized Wait List. Create an account at waitlist-centralri.com and choose Providence. For login help, call RIHousing at 844-459-3600."
+    },
+    {
+      "q": "Is Providence public housing taking applications?",
+      "a": "Yes. Since January 1, 2026, the PHA has taken online applications for studios (single people 18 and older with a disability, or 50 and older), one-bedroom apartments for elderly or disabled households, and two- to seven-bedroom family units. Its portal showed the public housing list open on December 2, 2026."
+    },
+    {
+      "q": "How do I check my place on a Providence Housing Authority list?",
+      "a": "For a voucher, log in to the RI Centralized Wait List and keep your contact information current, which the PHA says you must do to stay active. For public housing or project-based vouchers, use the PHA's waiting list status portal or call 401-751-6400, Monday through Friday, 8:30 a.m. to 4:30 p.m."
+    },
+    {
+      "q": "Does the PHA have a project-based voucher list?",
+      "a": "Yes. Project-based vouchers stay with a specific unit for up to 20 years under a contract with the landlord. The PHA keeps its own PBV list, which its portal showed as open on December 2, 2026. Email waitlist@provhousing.org for PBV list updates."
+    },
+    {
+      "q": "Can a Providence landlord refuse my voucher?",
+      "a": "No. Rhode Island has protected source of income since April 15, 2021, so a landlord cannot refuse you because you will pay with a voucher or other assistance. File a complaint with the Rhode Island Commission for Human Rights at 401-222-2661."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Providence Housing Authority - Public Housing (accepting online applications since January 1, 2026; Section 8 list remains open)",
+      "url": "https://www.provhousing.org/public.aspx"
+    },
+    {
+      "label": "Providence Housing Authority - Housing Choice Voucher (apply via RI Housing, over 2,700 households, PBV, phone numbers)",
+      "url": "https://www.provhousing.org/hcv.aspx"
+    },
+    {
+      "label": "Providence Housing Authority - Online pre-application portal (Public Housing and PBV lists open)",
+      "url": "https://pha-web.com/portals/onlineApplication/2023"
+    },
+    {
+      "label": "Providence Housing Authority - Home (address, phone, hours)",
+      "url": "https://www.provhousing.org/"
+    },
+    {
+      "label": "RIHousing - RI Housing Choice Voucher Centralized Wait List portal",
+      "url": "https://www.waitlist-centralri.com/"
+    },
+    {
+      "label": "RIHousing - Housing Choice Voucher programs (one application, not all PHAs participate)",
+      "url": "https://www.rihousing.com/renters/voucher-programs/"
+    }
+  ],
+  "es": {
+    "meta_description": "Providence Housing Authority: Sección 8 abierta por la Lista Centralizada de RI; vivienda pública y PBV abiertas. Tel. 401-751-6400. Revisado 2/12/2026.",
+    "status_check_html": "Si ya presentó su solicitud, revise o actualice una solicitud de vale entrando a la <a href=\"https://www.waitlist-centralri.com/\" target=\"_blank\" rel=\"noopener\">Lista de Espera Centralizada de RI</a>; la PHA dice que actualice sus datos de contacto para seguir activo en la lista. Para ayuda con su cuenta, llame a RIHousing al <a href=\"tel:+18444593600\">844-459-3600</a>, o al 401-457-1288 si olvidó sus datos de acceso. Para vivienda pública o vales por proyecto, revise su lugar en el <a href=\"https://www.pha-web.com/portals/waitingListStatus/2023\" target=\"_blank\" rel=\"noopener\">portal de estado de la lista</a> de la PHA, o llame a la PHA al <a href=\"tel:+14017516400\">401-751-6400</a>.",
+    "serves": "La ciudad de Providence",
+    "updated": "2 de diciembre de 2026",
+    "intro": "La Providence Housing Authority (PHA) es la autoridad de vivienda local más grande de Rhode Island. Administra la vivienda pública y, según dice, da ayuda con la renta a más de 2,700 hogares por medio de vales de Sección 8, VASH, vales por proyecto, vales Mainstream y Mod-Rehab. Su oficina está en 100 Broad Street, Providence, RI 02903; la línea principal es el 401-751-6400, de lunes a viernes, de 8:30 a.m. a 4:30 p.m. Lo principal hoy: la lista de Sección 8 está abierta, pero no se solicita directamente con la PHA. Se solicita por la Lista de Espera Centralizada de RIHousing y se elige Providence. La lista de vivienda pública de la PHA recibe solicitudes en línea desde el 1 de enero de 2026, de estudio a siete recámaras, y su lista de vales por proyecto estaba abierta en su portal el 2 de diciembre de 2026. Esta página reúne las palabras exactas de la PHA, cada lista, los teléfonos y adónde acudir si necesita ayuda con la renta ahora.",
+    "programs": [
+      "Vales de Sección 8 (Housing Choice Voucher): las solicitudes se hacen por la Lista de Espera Centralizada de RIHousing. La lista está abierta",
+      "Vivienda pública: estudios para personas solas de 18 años o más con discapacidad o de 50 años o más, apartamentos de una recámara para hogares de personas mayores o con discapacidad, y apartamentos familiares de dos a siete recámaras. Las solicitudes en línea están abiertas",
+      "Vales por proyecto (PBV): asistencia ligada a una vivienda por hasta 20 años mediante un contrato con el arrendador. La PHA tiene su propia lista de PBV, abierta en su portal",
+      "VASH, vales Mainstream y Mod-Rehab, además de Autosuficiencia Familiar (401-709-6406 o 401-709-6402)"
+    ],
+    "waitlists": [
+      {
+        "program": "Vales de Sección 8 (Housing Choice Voucher)",
+        "status": "Abierta",
+        "note": "Verificado el 2 de diciembre de 2026: la página de vivienda pública de la PHA dice \"Our Section 8 voucher waitlist remains open at waitlistcentralri.com\" (nuestra lista de vales de Sección 8 sigue abierta en waitlistcentralri.com). Su página de vales dice \"Apply via RI Housing\" (solicite por RI Housing) y que elija Providence para entrar en la lista de la PHA. El enlace que funciona es waitlist-centralri.com (con guion); la dirección sin guion falla una revisión de seguridad. RIHousing dice que una sola solicitud cubre a RIHousing y a las autoridades de vivienda participantes, y que no todas las autoridades de Rhode Island participan."
+      },
+      {
+        "program": "Vivienda pública",
+        "status": "Abierta",
+        "note": "La PHA dice: \"As of January 1st, 2026, the PHA is accepting applications online\" (desde el 1 de enero de 2026, la PHA acepta solicitudes en línea) para estudios (personas solas de 18 años o más con discapacidad y de 50 años o más), apartamentos de una recámara (personas mayores o con discapacidad) y apartamentos familiares de dos a siete recámaras. El 2 de diciembre de 2026, el portal de presolicitudes de la PHA mostraba \"Public Housing (Online)\" como abierta, para 0 a 7 recámaras. Después de solicitar, recibe un correo de confirmación con la fecha de recibo, el tamaño de vivienda y una espera estimada."
+      },
+      {
+        "program": "Vales por proyecto (PBV)",
+        "status": "Abierta",
+        "note": "El 2 de diciembre de 2026, el portal de presolicitudes de la PHA mostraba \"PBV Vouchers (Online)\" como abierta. La PHA dice que las familias que solicitan PBV entran en su lista de PBV, y que escriba a waitlist@provhousing.org para novedades de esa lista."
+      }
+    ],
+    "also_serving": [
+      "<strong>La PHA no es un fondo de renta de emergencia.</strong> Rhode Island no tiene un fondo estatal de renta abierto. Si está atrasado con la renta en Providence, vaya al Punto de Acceso Regional de Crossroads en 160 Broad Street (días hábiles de 8:30 a.m. a 4:30 p.m.) y llame a Rhode Island Legal Services al 401-274-2652. Vea nuestra <a href=\"../guias/asistencia-renta-emergencia-providence\">guía de ayuda con la renta en Providence</a>.",
+      "<strong>¿Ya tiene vivienda o un vale de la PHA y se atrasó?</strong> Llame enseguida a la PHA al 401-751-6400 y a Rhode Island Legal Services. Un desalojo le puede costar su asistencia.",
+      "<strong>Solicite en más de una lista.</strong> La misma cuenta de la Lista de Espera Centralizada le permite agregar otras autoridades de vivienda participantes de Rhode Island. RIHousing también administra vales en los municipios que no tienen su propia autoridad de vivienda.",
+      "<strong>Dos direcciones parecidas.</strong> La página de la PHA muestra waitlistcentralri.com, pero esa dirección falla la revisión del certificado de seguridad. Use waitlist-centralri.com, que es el portal de RIHousing."
+    ],
+    "faqs": [
+      {
+        "q": "¿Está abierta la lista de Sección 8 en Providence?",
+        "a": "Sí. El 2 de diciembre de 2026, la Providence Housing Authority decía que su lista de vales de Sección 8 sigue abierta por la Lista de Espera Centralizada de RI. Cree una cuenta en waitlist-centralri.com y elija Providence. Para ayuda con la cuenta, llame a RIHousing al 844-459-3600."
+      },
+      {
+        "q": "¿La vivienda pública de Providence está recibiendo solicitudes?",
+        "a": "Sí. Desde el 1 de enero de 2026, la PHA recibe solicitudes en línea para estudios (personas solas de 18 años o más con discapacidad, o de 50 años o más), apartamentos de una recámara para hogares de personas mayores o con discapacidad, y apartamentos familiares de dos a siete recámaras. Su portal mostraba abierta la lista de vivienda pública el 2 de diciembre de 2026."
+      },
+      {
+        "q": "¿Cómo reviso mi lugar en una lista de la Providence Housing Authority?",
+        "a": "Para un vale, entre a la Lista de Espera Centralizada de RI y mantenga al día sus datos de contacto, que según la PHA es necesario para seguir activo. Para vivienda pública o vales por proyecto, use el portal de estado de la lista de la PHA o llame al 401-751-6400, de lunes a viernes, de 8:30 a.m. a 4:30 p.m."
+      },
+      {
+        "q": "¿Tiene la PHA una lista de vales por proyecto?",
+        "a": "Sí. Los vales por proyecto se quedan con una vivienda específica por hasta 20 años bajo un contrato con el arrendador. La PHA tiene su propia lista de PBV, que su portal mostraba abierta el 2 de diciembre de 2026. Escriba a waitlist@provhousing.org para novedades de esa lista."
+      },
+      {
+        "q": "¿Puede un arrendador de Providence rechazar mi vale?",
+        "a": "No. Rhode Island protege la fuente de ingresos desde el 15 de abril de 2021, así que un arrendador no puede rechazarle porque pagará con un vale u otra asistencia. Presente una queja ante la Rhode Island Commission for Human Rights al 401-222-2661."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Providence Housing Authority - Public Housing (acepta solicitudes en línea desde el 1 de enero de 2026; la lista de Sección 8 sigue abierta), en inglés",
+        "url": "https://www.provhousing.org/public.aspx"
+      },
+      {
+        "label": "Providence Housing Authority - Housing Choice Voucher (solicitar por RI Housing, más de 2,700 hogares, PBV, teléfonos), en inglés",
+        "url": "https://www.provhousing.org/hcv.aspx"
+      },
+      {
+        "label": "Providence Housing Authority - Portal de presolicitudes (listas de vivienda pública y PBV abiertas), en inglés",
+        "url": "https://pha-web.com/portals/onlineApplication/2023"
+      },
+      {
+        "label": "Providence Housing Authority - Inicio (dirección, teléfono, horario), en inglés",
+        "url": "https://www.provhousing.org/"
+      },
+      {
+        "label": "RIHousing - Portal de la Lista de Espera Centralizada de RI, en inglés",
+        "url": "https://www.waitlist-centralri.com/"
+      },
+      {
+        "label": "RIHousing - Programas de vales (una solicitud, no todas las PHA participan), en inglés",
+        "url": "https://www.rihousing.com/renters/voucher-programs/"
+      }
+    ]
+  }
+}
