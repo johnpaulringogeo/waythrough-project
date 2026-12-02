@@ -303,6 +303,7 @@ FAQ_LINK_TARGETS = {
     "ebrpha.org": "https://www.ebrpha.org",  # fetched live 2026-11-12 (Baton Rouge); East Baton Rouge Parish Housing Authority, both lists closed
     "encapnebraska.org": "https://www.encapnebraska.org",
     "erap.dhs.dc.gov": "https://erap.dhs.dc.gov",
+    "evictionhelpct.org": "https://www.evictionhelpct.org",  # fetched live 2026-12-02 (Hartford) in a browser; Connecticut Right to Counsel screener, administered by the Connecticut Bar Foundation
     "freeevictionhelp.org": "https://freeevictionhelp.org",
     "fwhs.org": "https://fwhs.org",
     "hano.myhousing.com": "https://hano.myhousing.com",  # fetched live 2026-11-05 (New Orleans set); HANO's applicant portal, says no lists are open
@@ -315,6 +316,7 @@ FAQ_LINK_TARGETS = {
     "hacm.org/subsidized": "https://www.hacm.org/subsidized",  # fetched live 2026-10-15 (SEO2); HACM's short link to its open waiting lists page; bot-blocked to scripts, live for people
     "hakc.org": "https://www.hakc.org",
     "cvlas.org": "https://cvlas.org/get-help/",  # fetched live 2026-11-05 (Richmond pages); Central Virginia Legal Aid Society intake page
+    "hartfordhousing.org": "https://www.hartfordhousing.org",  # fetched live 2026-12-02 (Hartford); Housing Authority of the City of Hartford, Section 8 and PBV lists closed
     "haslcutah.org": "https://haslcutah.org",  # fetched live 2026-11-05 (Salt Lake City pages); haslc.com now redirects to an unrelated St. Louis County site
     "housingconnect.org": "https://housingconnect.org",  # fetched live 2026-11-05 (Salt Lake City pages); Housing Connect, Salt Lake County
     "rrha.com": "https://www.rrha.com",  # fetched live 2026-11-05 (Richmond pages); Richmond Redevelopment and Housing Authority
@@ -368,6 +370,7 @@ FAQ_LINK_TARGETS = {
     "phxhousing.myhousing.com": "https://phxhousing.myhousing.com",
     "planninghcd.cityofomaha.org/for-renters": "https://planninghcd.cityofomaha.org/for-renters",  # bot-blocked to scripts, live for people
     "portal.mphaonline.org": "https://portal.mphaonline.org/",  # fetched live 2026-11-03 (AUTH7) in a browser: MPHA's RentCafe applicant portal; scripted fetches get 403
+    "provhousing.org": "https://www.provhousing.org",  # fetched live 2026-12-02 (Providence); Providence Housing Authority, HCV via RI Centralized Wait List, public housing applications online
     "publichousingapplication.ocd.state.ma.us": "https://publichousingapplication.ocd.state.ma.us",
     "rent-assist.phila.gov": "https://rent-assist.phila.gov",
     "rentful614.com": "https://www.rentful614.com",
@@ -391,6 +394,7 @@ FAQ_LINK_TARGETS = {
     "trla.org/atc": "https://www.trla.org/atc",  # fetched live 2026-09-21 (W-2/3 + X2); Austin Tenants Council, a TRLA project
     "trla.org/offices": "https://www.trla.org/offices",  # fetched live 2026-09-21 (W-2/3 + X2); TRLA's phone intake lines
     "uwkc.org/renthelp": "https://www.uwkc.org/renthelp/",  # fetched live 2026-09-21 (W-2/3 + X2); Keep King County Housed applications
+    "waitlist-centralri.com": "https://www.waitlist-centralri.com",  # fetched live 2026-12-02 (Providence) in a browser; RIHousing Centralized Wait List portal (the hyphenated host works; waitlistcentralri.com fails TLS)
     "waitlistcheck.com": "https://www.waitlistcheck.com",
     "wichita.gov": "https://www.wichita.gov",
     "wichita.myhousing.com": "https://wichita.myhousing.com",

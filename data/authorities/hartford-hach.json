@@ -1,0 +1,199 @@
+{
+  "slug": "hartford-hach",
+  "kind": "authority",
+  "name": "Housing Authority of the City of Hartford (HACH)",
+  "schema_name": "Housing Authority of the City of Hartford",
+  "short_name": "HACH",
+  "title_name": "Hartford Housing Authority",
+  "meta_description": "Hartford Housing Authority (HACH): Section 8, project-based and public housing lists all closed. Phone 860-723-8400. Checked Dec 2, 2026.",
+  "status_check_html": "If you are already on a HACH list, keep your mailing address, phone and email current with HACH, because that is how it will reach you when your name comes up. HACH's online portal for public housing applicants is at <a href=\"https://hartfordhousing.myhousing.com/\" target=\"_blank\" rel=\"noopener\">hartfordhousing.myhousing.com</a>. For a voucher or public housing question, call <a href=\"tel:+18607238400\">860-723-8400</a>. HACH is changing its name to Capital City Communities; it says the phone numbers stay the same.",
+  "city": "Hartford",
+  "state": "CT",
+  "serves": "The City of Hartford",
+  "phone": "860-723-8400",
+  "official_url": "https://www.hartfordhousing.org/",
+  "apply_url": "https://hartfordhousing.myhousing.com/",
+  "city_slug": "hartford",
+  "state_slug": "connecticut",
+  "updated": "December 2, 2026",
+  "intro": "The Housing Authority of the City of Hartford (HACH) runs public housing, Section 8 Housing Choice Vouchers and project-based vouchers in Hartford. Its office is at 180 John D. Wardlaw Way, Hartford, CT 06106, and the main line is 860-723-8400. On November 4, 2026, HACH announced it is changing its name to Capital City Communities; it says housing assistance and programs continue without interruption and phone numbers stay the same. The short version today: HACH's Section 8 list is closed, it is not taking project-based voucher applications, and its public housing list, which last took applications September 10 to 17, 2026, is closed. Two other voucher programs serve Hartford: the City of Hartford's own Housing Choice Voucher program, open only to chronically homeless households, and the state Department of Housing's Section 8 and RAP lists, both closed. This page covers HACH's exact words, each list, the phone numbers, and where to turn if you need rent help now.",
+  "programs": [
+    "Housing Choice Voucher (Section 8): rental help in the private market. The waiting list is closed",
+    "Project-based vouchers (PBV): assistance tied to specific apartments. HACH says it is not accepting PBV applications",
+    "Low Income Public Housing (LIPH): HACH-owned apartments from studios to four bedrooms. The list last opened September 10 to 17, 2026 and is now closed",
+    "RAD properties: HACH's site has an \"Apply For RAD\" link to the same applicant portal, which showed no open lists on December 2, 2026"
+  ],
+  "waitlists": [
+    {
+      "program": "Housing Choice Voucher (Section 8)",
+      "status": "Closed",
+      "note": "Checked December 2, 2026: HACH's waiting list page says \"Unfortunately, our Housing Choice Voucher Program (Section 8) waitlist is closed.\" It points people to cthcvp.org for other Connecticut agencies that open their lists; on December 2, 2026 that page showed one open Section 8 list in the state, the Enfield Housing Authority's, closing February 1, 2027."
+    },
+    {
+      "program": "Project-based vouchers (PBV)",
+      "status": "Closed",
+      "note": "HACH's waiting list page says \"HACH is not currently accepting applications for our PBV program\" (checked December 2, 2026)."
+    },
+    {
+      "program": "Low Income Public Housing (LIPH)",
+      "status": "Closed",
+      "note": "HACH announced on August 27, 2026 that it was closing its public housing list on September 4, 2026, then posted a notice opening it from Thursday, September 10, 2026 at 9 a.m. to Thursday, September 17, 2026 at 4 p.m., for low-income families who qualify for a studio, one-, two-, three- or four-bedroom apartment. On December 2, 2026, HACH's applicant portal said \"There are currently no waiting lists open.\""
+    }
+  ],
+  "also_serving": [
+    "<strong>HACH is not an emergency rent fund.</strong> If you are behind on rent in Hartford, dial 2-1-1 and press 3 for a Housing Crisis Specialist (Monday to Friday, 8:30 a.m. to 4 p.m.), and see our <a href=\"../guides/emergency-rent-help-hartford\">Hartford emergency rent help guide</a> for Right to Counsel, Statewide Legal Services, the Hartford Housing Session and energy help.",
+    "<strong>Already have HACH housing or a voucher and fell behind?</strong> Call HACH at 860-723-8400 right away and call Right to Counsel at 1-800-559-1565. Connecticut's program covers tenants facing the loss of a housing subsidy as well as eviction.",
+    "<strong>The City of Hartford's own voucher list</strong> is separate from HACH. The City says it is \"currently open for households who meet the Chronically Homeless Preference,\" by referral from Journey Home for the Greater Hartford Coordinated Access Network, or for tenants leaving a Greater Hartford permanent supportive housing program. Imagineers, LLC runs the program for the City; see the <a href=\"https://www.hartfordct.gov/Government/Departments/DDS/DDS-Divisions/Housing-Division\" target=\"_blank\" rel=\"noopener\">City's Housing Division page</a>.",
+    "<strong>The state's lists:</strong> the Connecticut Department of Housing says its Section 8 list and its Rental Assistance Program (RAP) list are closed, with some RAP lists open by referral only. See <a href=\"https://portal.ct.gov/doh/rental-support\" target=\"_blank\" rel=\"noopener\">DOH Rental Support</a>.",
+    "<strong>Ignore hhawl.org.</strong> Some links on HACH's site point to hhawl.org, which now redirects to an unrelated page. Use hartfordhousing.myhousing.com instead."
+  ],
+  "faqs": [
+    {
+      "q": "Is the Hartford Housing Authority Section 8 waiting list open?",
+      "a": "No. On December 2, 2026, HACH's waiting list page said its Housing Choice Voucher (Section 8) waitlist is closed. HACH suggests checking cthcvp.org for other Connecticut lists; that day it showed only the Enfield Housing Authority's list open, closing February 1, 2027."
+    },
+    {
+      "q": "Is the HACH public housing list open?",
+      "a": "No. HACH last took public housing applications from September 10, 2026 at 9 a.m. to September 17, 2026 at 4 p.m., for studios through four-bedroom apartments. On December 2, 2026, its applicant portal said there are no waiting lists open."
+    },
+    {
+      "q": "Is the City of Hartford voucher list the same as HACH?",
+      "a": "No. The City of Hartford runs its own Housing Choice Voucher program, administered by Imagineers. Its list is open only to households that meet the City's chronically homeless preference, usually by referral from Journey Home through 2-1-1 and the Greater Hartford Coordinated Access Network."
+    },
+    {
+      "q": "What is Capital City Communities?",
+      "a": "It is HACH's new name. HACH announced on November 4, 2026 that it is becoming Capital City Communities. It says housing assistance and programs continue without interruption, the phone numbers stay the same, and checks should still be made out to the Housing Authority of the City of Hartford."
+    },
+    {
+      "q": "Can a Hartford landlord refuse my voucher?",
+      "a": "No. Source of income is protected in Connecticut under C.G.S. 46a-64c, so a landlord cannot turn you down because you will pay with a Section 8 voucher or other housing assistance. You can file a complaint with the Commission on Human Rights and Opportunities at 1-800-477-5737."
+    }
+  ],
+  "sources": [
+    {
+      "label": "HACH - Housing Choice Voucher waiting list page (Section 8 and PBV closed, cthcvp.org referral)",
+      "url": "https://www.hartfordhousing.org/residents/housing/housing_choice_voucher/waiting_list.php"
+    },
+    {
+      "label": "HACH - Notice: waiting list opening, Low Income Public Housing, September 10 to 17, 2026",
+      "url": "https://www.hartfordhousing.org/news_detail_T8_R102.php"
+    },
+    {
+      "label": "HACH - Notice of LIPH list closing on September 4, 2026",
+      "url": "https://www.hartfordhousing.org/news_detail_T8_R96.php"
+    },
+    {
+      "label": "HACH - Applicant portal (no waiting lists open)",
+      "url": "https://hartfordhousing.myhousing.com/"
+    },
+    {
+      "label": "HACH - \"HACH is transitioning to Capital City Communities!\" (November 4, 2026)",
+      "url": "https://www.hartfordhousing.org/news_detail_T8_R108.php"
+    },
+    {
+      "label": "City of Hartford - Housing Division (City voucher list, chronically homeless preference, Imagineers)",
+      "url": "https://www.hartfordct.gov/Government/Departments/DDS/DDS-Divisions/Housing-Division"
+    },
+    {
+      "label": "Connecticut Department of Housing - Rental Support (state Section 8 and RAP lists closed, 2-1-1 option 3)",
+      "url": "https://portal.ct.gov/doh/rental-support"
+    },
+    {
+      "label": "CT Housing Choice Voucher Program - open Section 8 lists in Connecticut",
+      "url": "https://www.cthcvp.org/"
+    }
+  ],
+  "es": {
+    "meta_description": "Hartford Housing Authority (HACH): listas de Sección 8, vales por proyecto y vivienda pública cerradas. Tel. 860-723-8400. Revisado 2/12/2026.",
+    "status_check_html": "Si ya está en una lista de HACH, mantenga al día su dirección, teléfono y correo electrónico con HACH, porque así le avisará cuando le toque. El portal en línea de HACH para solicitantes de vivienda pública está en <a href=\"https://hartfordhousing.myhousing.com/\" target=\"_blank\" rel=\"noopener\">hartfordhousing.myhousing.com</a>. Para preguntas sobre vales o vivienda pública, llame al <a href=\"tel:+18607238400\">860-723-8400</a>. HACH está cambiando su nombre a Capital City Communities; dice que los teléfonos siguen iguales.",
+    "serves": "La ciudad de Hartford",
+    "updated": "2 de diciembre de 2026",
+    "intro": "La Housing Authority of the City of Hartford (HACH) administra la vivienda pública, los vales de Sección 8 (Housing Choice Voucher) y los vales por proyecto en Hartford. Su oficina está en 180 John D. Wardlaw Way, Hartford, CT 06106, y la línea principal es el 860-723-8400. El 4 de noviembre de 2026, HACH anunció que cambiará su nombre a Capital City Communities; dice que la asistencia y los programas continúan sin interrupción y que los teléfonos siguen iguales. Lo principal hoy: la lista de Sección 8 de HACH está cerrada, no acepta solicitudes de vales por proyecto, y su lista de vivienda pública, que recibió solicitudes por última vez del 10 al 17 de septiembre de 2026, está cerrada. Otros dos programas de vales sirven a Hartford: el programa propio de la Ciudad de Hartford, abierto solo para hogares crónicamente sin hogar, y las listas de Sección 8 y RAP del Departamento de Vivienda del estado, ambas cerradas. Esta página reúne las palabras exactas de HACH, cada lista, los teléfonos y adónde acudir si necesita ayuda con la renta ahora.",
+    "programs": [
+      "Vales de Sección 8 (Housing Choice Voucher): ayuda con la renta en el mercado privado. La lista de espera está cerrada",
+      "Vales por proyecto (PBV): asistencia ligada a apartamentos específicos. HACH dice que no acepta solicitudes de PBV",
+      "Vivienda pública (Low Income Public Housing, LIPH): apartamentos de HACH de estudio a cuatro recámaras. La lista abrió por última vez del 10 al 17 de septiembre de 2026 y ahora está cerrada",
+      "Propiedades RAD: el sitio de HACH tiene un enlace \"Apply For RAD\" al mismo portal de solicitantes, que no mostraba listas abiertas el 2 de diciembre de 2026"
+    ],
+    "waitlists": [
+      {
+        "program": "Vales de Sección 8 (Housing Choice Voucher)",
+        "status": "Cerrada",
+        "note": "Verificado el 2 de diciembre de 2026: la página de la lista de HACH dice \"Unfortunately, our Housing Choice Voucher Program (Section 8) waitlist is closed\" (lamentablemente, nuestra lista de Sección 8 está cerrada). Recomienda cthcvp.org para ver otras agencias de Connecticut que abren sus listas; el 2 de diciembre de 2026 esa página mostraba una sola lista de Sección 8 abierta en el estado, la de la Enfield Housing Authority, que cierra el 1 de febrero de 2027."
+      },
+      {
+        "program": "Vales por proyecto (PBV)",
+        "status": "Cerrada",
+        "note": "La página de la lista de HACH dice \"HACH is not currently accepting applications for our PBV program\" (HACH no está aceptando solicitudes para su programa de vales por proyecto) (verificado el 2 de diciembre de 2026)."
+      },
+      {
+        "program": "Vivienda pública (LIPH)",
+        "status": "Cerrada",
+        "note": "HACH anunció el 27 de agosto de 2026 que cerraba su lista de vivienda pública el 4 de septiembre de 2026, y luego publicó un aviso que la abría del jueves 10 de septiembre de 2026 a las 9 a.m. al jueves 17 de septiembre de 2026 a las 4 p.m., para familias de bajos ingresos que califican para un apartamento de estudio, una, dos, tres o cuatro recámaras. El 2 de diciembre de 2026, el portal de solicitantes de HACH decía \"There are currently no waiting lists open\" (no hay listas de espera abiertas)."
+      }
+    ],
+    "also_serving": [
+      "<strong>HACH no es un fondo de renta de emergencia.</strong> Si está atrasado con la renta en Hartford, marque el 2-1-1 y luego el 3 para hablar con un especialista en crisis de vivienda (de lunes a viernes, de 8:30 a.m. a 4 p.m.), y vea nuestra <a href=\"../guias/asistencia-renta-emergencia-hartford\">guía de ayuda con la renta en Hartford</a> para Right to Counsel, Statewide Legal Services, la sala de vivienda de Hartford y la ayuda con la energía.",
+      "<strong>¿Ya tiene vivienda o un vale de HACH y se atrasó?</strong> Llame enseguida a HACH al 860-723-8400 y a Right to Counsel al 1-800-559-1565. El programa de Connecticut cubre a inquilinos que enfrentan la pérdida de un subsidio de vivienda, además del desalojo.",
+      "<strong>La lista de vales propia de la Ciudad de Hartford</strong> es aparte de HACH. La Ciudad dice que está abierta para hogares que cumplen la preferencia de personas crónicamente sin hogar, con referido de Journey Home para la red de acceso coordinado de Greater Hartford, o para inquilinos que salen de un programa de vivienda de apoyo permanente de Greater Hartford. Imagineers, LLC administra el programa para la Ciudad; vea la <a href=\"https://www.hartfordct.gov/Government/Departments/DDS/DDS-Divisions/Housing-Division\" target=\"_blank\" rel=\"noopener\">página de la División de Vivienda de la Ciudad</a>.",
+      "<strong>Las listas del estado:</strong> el Departamento de Vivienda de Connecticut dice que su lista de Sección 8 y la de su Programa de Asistencia con la Renta (RAP) están cerradas, con algunas listas de RAP abiertas solo por referido. Vea <a href=\"https://portal.ct.gov/doh/rental-support\" target=\"_blank\" rel=\"noopener\">DOH Rental Support</a>.",
+      "<strong>No use hhawl.org.</strong> Algunos enlaces del sitio de HACH llevan a hhawl.org, que ahora redirige a una página ajena. Use hartfordhousing.myhousing.com."
+    ],
+    "faqs": [
+      {
+        "q": "¿Está abierta la lista de Sección 8 de la Hartford Housing Authority?",
+        "a": "No. El 2 de diciembre de 2026, la página de la lista de HACH decía que su lista de vales de Sección 8 está cerrada. HACH sugiere revisar cthcvp.org para otras listas de Connecticut; ese día solo mostraba abierta la lista de la Enfield Housing Authority, que cierra el 1 de febrero de 2027."
+      },
+      {
+        "q": "¿Está abierta la lista de vivienda pública de HACH?",
+        "a": "No. HACH recibió solicitudes de vivienda pública por última vez del 10 de septiembre de 2026 a las 9 a.m. al 17 de septiembre de 2026 a las 4 p.m., para apartamentos de estudio a cuatro recámaras. El 2 de diciembre de 2026, su portal de solicitantes decía que no hay listas de espera abiertas."
+      },
+      {
+        "q": "¿La lista de vales de la Ciudad de Hartford es la misma que la de HACH?",
+        "a": "No. La Ciudad de Hartford tiene su propio programa de vales, administrado por Imagineers. Su lista está abierta solo para hogares que cumplen la preferencia de la Ciudad para personas crónicamente sin hogar, por lo general con referido de Journey Home por medio del 2-1-1 y la red de acceso coordinado de Greater Hartford."
+      },
+      {
+        "q": "¿Qué es Capital City Communities?",
+        "a": "Es el nuevo nombre de HACH. HACH anunció el 4 de noviembre de 2026 que se convierte en Capital City Communities. Dice que la asistencia y los programas continúan sin interrupción, que los teléfonos siguen iguales y que los cheques todavía se hacen a nombre de la Housing Authority of the City of Hartford."
+      },
+      {
+        "q": "¿Puede un arrendador de Hartford rechazar mi vale?",
+        "a": "No. La fuente de ingresos está protegida en Connecticut por la ley C.G.S. 46a-64c, así que un arrendador no puede rechazarle porque pagará con un vale de Sección 8 u otra asistencia de vivienda. Puede presentar una queja ante la Commission on Human Rights and Opportunities al 1-800-477-5737."
+      }
+    ],
+    "sources": [
+      {
+        "label": "HACH - Página de la lista de Housing Choice Voucher (Sección 8 y PBV cerradas, referencia a cthcvp.org), en inglés",
+        "url": "https://www.hartfordhousing.org/residents/housing/housing_choice_voucher/waiting_list.php"
+      },
+      {
+        "label": "HACH - Aviso de apertura de la lista de vivienda pública, del 10 al 17 de septiembre de 2026, en inglés",
+        "url": "https://www.hartfordhousing.org/news_detail_T8_R102.php"
+      },
+      {
+        "label": "HACH - Aviso de cierre de la lista LIPH el 4 de septiembre de 2026, en inglés",
+        "url": "https://www.hartfordhousing.org/news_detail_T8_R96.php"
+      },
+      {
+        "label": "HACH - Portal de solicitantes (no hay listas abiertas), en inglés",
+        "url": "https://hartfordhousing.myhousing.com/"
+      },
+      {
+        "label": "HACH - Cambio de nombre a Capital City Communities (4 de noviembre de 2026), en inglés",
+        "url": "https://www.hartfordhousing.org/news_detail_T8_R108.php"
+      },
+      {
+        "label": "Ciudad de Hartford - Housing Division (lista de vales de la Ciudad, preferencia para personas crónicamente sin hogar, Imagineers), en inglés",
+        "url": "https://www.hartfordct.gov/Government/Departments/DDS/DDS-Divisions/Housing-Division"
+      },
+      {
+        "label": "Departamento de Vivienda de Connecticut - Rental Support (listas estatales de Sección 8 y RAP cerradas, 2-1-1 opción 3), en inglés",
+        "url": "https://portal.ct.gov/doh/rental-support"
+      },
+      {
+        "label": "CT Housing Choice Voucher Program - listas de Sección 8 abiertas en Connecticut, en inglés",
+        "url": "https://www.cthcvp.org/"
+      }
+    ]
+  }
+}
