@@ -17,8 +17,12 @@ fail:
   * No em dashes (—, &mdash;, &#8212;, \u2014) outside HTML comments in any .html
     (drafts included), data/**/*.json, templates/*.j2, blog/feed.xml, blog/posts.json
     or js/search-index.json. Owner's style rule since Nov 2026.
-  * Every .html (drafts included): <meta name="description"> at most 160
-    characters, so Google shows it whole.
+  * Every .html (drafts included): <meta name="description"> at most 160
+    characters, so Google shows it whole.
+  * Every .html (drafts included): each <script type="application/ld+json">
+    block must be valid JSON. Google reports "Unparsable structured data" and
+    drops the rich result otherwise (Dec 2026: an unescaped quote in the DC
+    guides' FAQ markup).
 
 blog/drafts/ is exempt (work-in-progress posts). The empty / NUL checks are
 scoped to these text files on purpose, so tracked binary assets (images,
@@ -95,6 +99,12 @@ def style_problems(data, rel=""):
             length = len(html.unescape(m.group(1).decode("utf-8", "replace")))
             if length > META_DESC_MAX:
                 out.append("meta description is %d characters (max %d)" % (length, META_DESC_MAX))
+        import json
+        for i, blk in enumerate(re.findall(rb'(?is)<script[^>]*application/ld\+json[^>]*>(.*?)</script>', text), 1):
+            try:
+                json.loads(blk.decode("utf-8", "replace"))
+            except ValueError as e:
+                out.append("JSON-LD block %d is not valid JSON (%s); escape quotes inside strings as \\\"" % (i, str(e)[:80]))
     return out
 
 
