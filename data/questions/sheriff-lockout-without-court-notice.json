@@ -6,7 +6,9 @@
   "related": [
     "locked-out-not-on-lease",
     "locked-out-landlord-kept-voucher-payments",
-    "eviction-on-record-after-moving-out"
+    "eviction-on-record-after-moving-out",
+    "missed-eviction-court-date",
+    "how-long-to-move-out-after-eviction-court"
   ],
   "en": {
     "question": "How can the sheriff come and lock me out of my home when I never got anything from the court saying I was being evicted?",

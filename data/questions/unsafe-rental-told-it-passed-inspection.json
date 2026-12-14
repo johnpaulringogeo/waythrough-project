@@ -1,0 +1,167 @@
+{
+  "slug": "unsafe-rental-told-it-passed-inspection",
+  "es_slug": "vivienda-insegura-dijeron-que-paso-la-inspeccion",
+  "topic": "repairs",
+  "order": 15,
+  "related": [
+    "no-heat-no-outdoor-lighting",
+    "leaky-roof-mold-repairs-ignored",
+    "broken-appliances-not-repaired"
+  ],
+  "en": {
+    "question": "I'm disabled, and I rented a mobile home after being told it was inspected and passed. The floors are rotted, with plywood over the holes. The walls are loose, there's no heat, and a strong ammonia smell from the last tenant's cats makes it hard to breathe. What can I do?",
+    "title": "Unsafe Rental They Said Passed Inspection",
+    "description": "Told your rental passed inspection, but it has rotted floors, no heat or a strong ammonia smell? Who can inspect it, what to ask for and how to get repairs.",
+    "h1": "They told me my rental passed inspection, but it's unsafe. What can I do?",
+    "crumb": "Unsafe but \"passed\"",
+    "asked": "December 2026",
+    "updated": "December 13, 2026",
+    "short_answer": "Ask for a new inspection and get the old one in writing. With a voucher, ask your housing authority for the inspection report and a special inspection today. Without one, call your city or county code office or health department. No heat and floors you could fall through are safety hazards. If it's hard to breathe, get out and get medical care first.",
+    "body_html": "<h2>Your health comes first</h2>\n<p>Ammonia can irritate your eyes, throat and lungs, and people with asthma may be more sensitive to it. If you're struggling to breathe, leave and call 911. Otherwise see a doctor soon, describe the smell, and keep the visit notes. Don't heat the home with the oven or with a gas or kerosene heater that has no vent.</p>\n<h2>If you have a voucher</h2>\n<p>The housing authority normally has to inspect a unit before your lease starts. Ask for a copy of that report and the date. Then ask in writing for a special inspection.</p>\n<ul>\n<li><strong>Life-threatening problems:</strong> Once you report one, the housing authority must inspect within 24 hours. If it's confirmed, the owner has 24 hours to fix it (24 CFR 982.405(d)).</li>\n<li><strong>Other problems:</strong> It must inspect within 15 days, and the owner then has 30 days, unless the housing authority gives more time.</li>\n</ul>\n<p>Under HUD's newer NSPIRE standards, heat that doesn't work between October 1 and March 31 is life-threatening. So is a structure that shows signs of serious failure. A floor that can't safely be walked on, including from wood rot, gets 30 days. Some housing authorities will use an older checklist until February 1, 2027. It also covers floors, heat and indoor air. Ask them what counts as an emergency.</p>\n<p>If the owner doesn't fix it in time, the housing authority has to stop paying the owner. If it still isn't fixed, it must give you a voucher to move.</p>\n<h2>If you don't have a voucher</h2>\n<p>Ask the landlord who inspected the home, when, and for a copy. Then call your city or county code enforcement office and the health department. Ask for an inspection and for any past inspection on record.</p>\n<h2>What to do now</h2>\n<ol>\n<li><strong>Take photos and video</strong> of the plywood, the holes, the walls and a thermometer in each room. Keep dated notes about the smell.</li>\n<li><strong>Save every message</strong> or ad that says the home was inspected or passed. If they said it out loud, write down who and when.</li>\n<li><strong>Put the repairs in writing</strong> to the landlord with a date, and keep a copy.</li>\n<li><strong>Call legal aid</strong> before you stop paying rent or move out. Almost every state requires a rental to be livable. If someone told you it passed and it didn't, ask if you have a claim for misrepresentation, and if you can end the lease or get money back. That depends on your state.</li>\n</ol>\n<h2>What to write</h2>\n<blockquote><p>\"I was told on [date] that this home was inspected and passed. It has rotted floors, loose walls, no heat and a strong ammonia smell. Please send me the inspection report and make these repairs by [date]. I have a disability, and these conditions are a danger to me.\"</p></blockquote>\n<h2>Your rights as a disabled tenant</h2>\n<p>Fair housing rules say a landlord can't refuse a reasonable accommodation, meaning a change in a rule or policy you need because of your disability. You could ask to end the lease early, for example, or to move to another unit they own. They also have to let you make reasonable changes to the home, like grab bars, usually at your own cost (24 CFR 100.203 and 100.204). For discrimination complaints, call HUD at 1-800-669-9777.</p>\n<h2>Two more things</h2>\n<ul>\n<li><strong>Mobile homes:</strong> The rules can depend on whether you rent the home, the lot or both. Arizona, for example, has a separate law for mobile home park lots. Tell legal aid which one you rent.</li>\n<li><strong>Veterans:</strong> If the home isn't safe to stay in and you could end up homeless, call the National Call Center for Homeless Veterans at 1-877-424-3838, any time.</li>\n</ul>",
+    "links": [
+      {
+        "href": "/resources/templates/repair-request",
+        "label": "Repair Request Letter",
+        "note": "A fill-in letter that puts your repair request in writing."
+      },
+      {
+        "href": "/blog/posts/landlord-not-making-repairs",
+        "label": "Landlord Won't Fix Things? Who to Call",
+        "note": "Code enforcement, the housing authority and other offices that can push repairs."
+      },
+      {
+        "href": "/resources/guides/how-to-request-reasonable-accommodation",
+        "label": "How to Request a Reasonable Accommodation",
+        "note": "How to ask for a change because of a disability, and what to do if they say no."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.405",
+        "label": "24 CFR 982.405: Voucher inspections and deadlines (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.404",
+        "label": "24 CFR 982.404: Owner repairs and what the housing authority must do (eCFR)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-HVAC_20230811.pdf",
+        "label": "HUD NSPIRE Standard: Heating, Ventilation, and Air Conditioning (v3.0)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Floor_20230811.pdf",
+        "label": "HUD NSPIRE Standard: Floor (v3.0)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Structural-System_20230620.pdf",
+        "label": "HUD NSPIRE Standard: Structural System"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/PIH/documents/PIH-2026-18.pdf",
+        "label": "HUD Notice PIH 2026-18: Voucher programs must use NSPIRE by February 1, 2027"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/52580.PDF",
+        "label": "HUD-52580: The older HQS inspection checklist"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-100.203",
+        "label": "24 CFR 100.203: Reasonable modifications (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-100.204",
+        "label": "24 CFR 100.204: Reasonable accommodations (eCFR)"
+      },
+      {
+        "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=10&toxid=2",
+        "label": "ATSDR (CDC): ToxFAQs for ammonia"
+      },
+      {
+        "url": "https://www.azleg.gov/ars/33/01407.htm",
+        "label": "Arizona Revised Statutes 33-1407: What the mobile home park law covers"
+      },
+      {
+        "url": "https://www.va.gov/homeless/nationalcallcenter.asp",
+        "label": "VA: National Call Center for Homeless Veterans"
+      }
+    ]
+  },
+  "es": {
+    "question": "Tengo una discapacidad y renté una casa móvil después de que me dijeron que la inspeccionaron y que pasó. Los pisos están podridos, con madera contrachapada sobre los hoyos. Las paredes están flojas, no hay calefacción y un olor fuerte a amoníaco de los gatos del inquilino anterior no me deja respirar bien. ¿Qué puedo hacer?",
+    "title": "Vivienda insegura que \"pasó\" la inspección",
+    "description": "¿Le dijeron que su vivienda pasó la inspección, pero tiene pisos podridos, no hay calefacción o huele a amoníaco? Quién puede revisarla y qué pedir.",
+    "h1": "Me dijeron que mi vivienda pasó la inspección, pero es insegura. ¿Qué puedo hacer?",
+    "crumb": "Insegura, pero \"pasó\"",
+    "asked": "diciembre de 2026",
+    "updated": "13 de diciembre de 2026",
+    "short_answer": "Pida una inspección nueva y una copia de la anterior. Si tiene cupón, pida hoy a su autoridad de vivienda el informe y una inspección especial. Si no tiene, llame a la oficina de códigos de su ciudad o condado o al departamento de salud. La falta de calefacción y un piso que se puede hundir son peligros. Si le cuesta respirar, salga y busque atención médica primero.",
+    "body_html": "<h2>Primero, su salud</h2>\n<p>El amoníaco puede irritar los ojos, la garganta y los pulmones, y las personas con asma pueden ser más sensibles. Si le cuesta mucho respirar, salga y llame al 911. Si no es una emergencia, vaya pronto al médico, descríbale el olor y guarde los papeles de la consulta. No caliente la casa con el horno ni con un calentador de gas o queroseno sin ventilación.</p>\n<h2>Si tiene un cupón</h2>\n<p>Por lo general, la autoridad de vivienda tiene que inspeccionar la unidad antes de que empiece su contrato. Pida una copia de ese informe y la fecha. Luego pida por escrito una inspección especial.</p>\n<ul>\n<li><strong>Problemas que ponen en peligro la vida:</strong> Cuando usted reporta uno, la autoridad de vivienda debe inspeccionar dentro de 24 horas. Si lo confirma, el dueño tiene 24 horas para arreglarlo (24 CFR 982.405(d)).</li>\n<li><strong>Otros problemas:</strong> Debe inspeccionar dentro de 15 días, y el dueño tiene después 30 días, a menos que la autoridad de vivienda le dé más tiempo.</li>\n</ul>\n<p>Según las normas más nuevas de HUD, llamadas NSPIRE, la calefacción que no funciona entre el 1 de octubre y el 31 de marzo es un peligro para la vida. También lo es una estructura con señales de falla grave. Un piso en el que no se puede caminar con seguridad, por ejemplo por madera podrida, tiene un plazo de 30 días. Algunas autoridades de vivienda van a usar una lista anterior hasta el 1 de febrero de 2027. Esa lista también cubre los pisos, la calefacción y el aire de adentro. Pregúnteles qué cuenta como emergencia.</p>\n<p>Si el dueño no arregla a tiempo, la autoridad de vivienda tiene que dejar de pagarle. Si sigue sin arreglar, debe darle a usted un cupón para mudarse.</p>\n<h2>Si no tiene un cupón</h2>\n<p>Pregunte al dueño quién inspeccionó la casa y cuándo, y pida una copia. Después llame a la oficina de cumplimiento de códigos de su ciudad o condado y al departamento de salud. Pida una inspección y pregunte si hay alguna anterior en el archivo.</p>\n<h2>Qué hacer ahora</h2>\n<ol>\n<li><strong>Tome fotos y videos</strong> de las tablas, los hoyos, las paredes y un termómetro en cada cuarto. Lleve notas con fecha sobre el olor.</li>\n<li><strong>Guarde todos los mensajes</strong> o anuncios que digan que la casa fue inspeccionada o que pasó. Si se lo dijeron de palabra, anote quién y cuándo.</li>\n<li><strong>Pida las reparaciones por escrito</strong> al dueño, con una fecha, y guarde una copia.</li>\n<li><strong>Llame a ayuda legal</strong> antes de dejar de pagar la renta o de mudarse. Casi todos los estados exigen que una vivienda en renta sea habitable. Si le dijeron que pasó y no era cierto, pregunte si puede reclamar por información falsa, y si puede terminar el contrato o recuperar dinero. Eso depende de su estado.</li>\n</ol>\n<h2>Qué escribir</h2>\n<blockquote><p>\"El [fecha] me dijeron que esta casa fue inspeccionada y que pasó. Tiene pisos podridos, paredes flojas, no tiene calefacción y hay un olor fuerte a amoníaco. Por favor envíeme el informe de la inspección y haga estas reparaciones antes del [fecha]. Tengo una discapacidad y estas condiciones son un peligro para mí.\"</p></blockquote>\n<h2>Sus derechos como inquilino con discapacidad</h2>\n<p>Las reglas de vivienda justa dicen que el dueño no puede negarle una adaptación razonable, es decir, un cambio en una regla o política que usted necesita por su discapacidad. Puede pedir, por ejemplo, terminar el contrato antes de tiempo o mudarse a otra unidad del mismo dueño. También tiene que permitirle hacer cambios razonables en la casa, como barras de apoyo, por lo general pagados por usted (24 CFR 100.203 y 100.204). Para quejas por discriminación, llame a HUD al 1-800-669-9777.</p>\n<h2>Dos cosas más</h2>\n<ul>\n<li><strong>Casas móviles:</strong> Las reglas pueden depender de si usted renta la casa, el lote o las dos cosas. Arizona, por ejemplo, tiene una ley aparte para los lotes en parques de casas móviles. Dígale a ayuda legal qué es lo que renta.</li>\n<li><strong>Veteranos:</strong> Si no es seguro quedarse en la casa y podría terminar sin hogar, llame a cualquier hora al Centro Nacional de Llamadas para Veteranos sin Hogar: 1-877-424-3838.</li>\n</ul>",
+    "links": [
+      {
+        "href": "/es/recursos/plantillas/solicitud-reparacion",
+        "label": "Carta de solicitud de reparación",
+        "note": "Una carta para llenar que deja su pedido de reparación por escrito."
+      },
+      {
+        "href": "/es/blog/posts/propietario-no-hace-reparaciones",
+        "label": "¿Su propietario no hace reparaciones?",
+        "note": "Inspección de códigos, la autoridad de vivienda y otras oficinas que pueden exigir reparaciones."
+      },
+      {
+        "href": "/es/recursos/guias/como-solicitar-acomodacion-razonable",
+        "label": "Cómo solicitar una acomodación razonable",
+        "note": "Cómo pedir un cambio por una discapacidad y qué hacer si le dicen que no."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.405",
+        "label": "24 CFR 982.405: inspecciones de unidades con cupón y plazos (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.404",
+        "label": "24 CFR 982.404: reparaciones del dueño y qué debe hacer la autoridad de vivienda (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-HVAC_20230811.pdf",
+        "label": "Norma NSPIRE de HUD: calefacción, ventilación y aire acondicionado (v3.0, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Floor_20230811.pdf",
+        "label": "Norma NSPIRE de HUD: pisos (v3.0, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Structural-System_20230620.pdf",
+        "label": "Norma NSPIRE de HUD: sistema estructural (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/PIH/documents/PIH-2026-18.pdf",
+        "label": "Aviso PIH 2026-18 de HUD: los programas de cupones deben usar NSPIRE desde el 1 de febrero de 2027 (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/52580.PDF",
+        "label": "HUD-52580: la lista de inspección anterior, HQS (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-100.203",
+        "label": "24 CFR 100.203: modificaciones razonables (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-100.204",
+        "label": "24 CFR 100.204: adaptaciones razonables (eCFR, en inglés)"
+      },
+      {
+        "url": "https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=10&toxid=2",
+        "label": "ATSDR (CDC): preguntas frecuentes sobre el amoníaco (en inglés)"
+      },
+      {
+        "url": "https://www.azleg.gov/ars/33/01407.htm",
+        "label": "Estatutos de Arizona 33-1407: qué cubre la ley de parques de casas móviles (en inglés)"
+      },
+      {
+        "url": "https://www.va.gov/homeless/nationalcallcenter.asp",
+        "label": "VA: Centro Nacional de Llamadas para Veteranos sin Hogar (en inglés)"
+      }
+    ]
+  }
+}

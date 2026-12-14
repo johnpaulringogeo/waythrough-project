@@ -6,7 +6,8 @@
   "related": [
     "no-heat-no-outdoor-lighting",
     "broken-appliances-not-repaired",
-    "locked-out-after-reporting-mold"
+    "locked-out-after-reporting-mold",
+    "unsafe-rental-told-it-passed-inspection"
   ],
   "en": {
     "question": "My roof has leaked for more than three years. I've asked for repairs over and over, and now there's heavy mold and mildew and a strong musty smell, and it's making me sick. What can I do?",

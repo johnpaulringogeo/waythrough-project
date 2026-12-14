@@ -1,0 +1,159 @@
+{
+  "slug": "income-dropped-but-rent-went-up",
+  "es_slug": "bajaron-mis-ingresos-y-subio-la-renta",
+  "topic": "rent",
+  "order": 25,
+  "related": [
+    "rent-overcharged-at-recertification",
+    "disability-and-dependent-deduction-together",
+    "trust-distributions-subsidized-housing"
+  ],
+  "en": {
+    "question": "I told my landlord my income dropped about 10% two months in a row. At my recertification they ignored it, raised my rent and won't show me how they figured it. What can I do?",
+    "title": "Income Dropped but Your Rent Went Up?",
+    "description": "Your income fell but your rent went up at recertification? How to see the math, ask for an interim review and dispute it in HUD housing or with a voucher.",
+    "h1": "My income dropped, but my rent went up at recertification. What can I do?",
+    "crumb": "Income down, rent up",
+    "asked": "December 2026",
+    "updated": "December 13, 2026",
+    "short_answer": "Ask in writing for the calculation and for an interim recertification, and attach your pay stubs. If your rent is based on your income, you have a right to see how it was figured and to dispute it. Who you ask depends on your program. A landlord who does your recertification usually means a HUD building or a tax credit building.",
+    "body_html": "<h2>First, find out which program you're in</h2>\n<ul>\n<li><strong>HUD apartment building (project-based Section 8 and similar):</strong> The owner or manager does your recertification and figures your rent. You sign a form called the HUD-50059.</li>\n<li><strong>Section 8 voucher:</strong> The housing authority figures your share, not the landlord. It uses a form called the HUD-50058.</li>\n<li><strong>Public housing:</strong> The housing authority is your landlord and does the math.</li>\n<li><strong>Tax credit (LIHTC) building:</strong> You may still recertify every year, but the rent limit is set by area income, not by your paycheck. A drop in your income usually won't lower the rent unless you also have a voucher or other rent help.</li>\n</ul>\n<h2>Your right to see the math</h2>\n<ul>\n<li><strong>HUD building:</strong> The owner must give you a copy of the signed HUD-50059. It has to show everything used to figure your rent (HUD Handbook 4350.3, paragraph 5-31).</li>\n<li><strong>Voucher:</strong> You can ask for an explanation and an informal hearing on how your income and rent share were figured. Before the hearing, you can look at the documents (24 CFR 982.555).</li>\n<li><strong>Public housing:</strong> You can ask for the specific reasons for your rent and for a grievance hearing (24 CFR 966.4(c)(4)).</li>\n</ul>\n<h2>When a drop in income has to count</h2>\n<p>You can ask for an interim recertification any time your income changes. It should generally be done within about 30 days of your report.</p>\n<ul>\n<li><strong>HUD buildings:</strong> HUD's handbook says owners must process most decreases. They can refuse if the drop will last less than a month, or if you cut your income on purpose to avoid rent. If you reported on time, the lower rent starts the first of the month after your income dropped (paragraphs 7-11 and 7-13).</li>\n<li><strong>The newer 10% rule (HOTMA):</strong> The owner or housing authority may say no if your adjusted income, which is income after deductions, will drop by less than 10% for the year. They can also set a lower cutoff. HUD will enforce this at most housing authorities starting January 1, 2027. Owners of HUD buildings have until January 1, 2028, though some may already use it. Ask which rule applies to you.</li>\n</ul>\n<p>Two 10% drops add up. If you made $2,000 a month and it fell 10% twice, you're at $1,620, which is 19% less. Ask them to count both drops together.</p>\n<h2>What to do now</h2>\n<ol>\n<li><strong>Send a dated letter or email</strong> asking for the calculation, the form and an interim recertification.</li>\n<li><strong>Attach proof:</strong> pay stubs from before and after, a letter about cut hours, and a copy of your first report if you have one.</li>\n<li><strong>Check the income they used.</strong> If it comes from an old wage report, say in writing that you dispute it.</li>\n<li><strong>Look for a notice.</strong> HUD building owners generally must give 30 days' notice before a rent increase.</li>\n<li><strong>Keep paying</strong> while you dispute it, or talk to legal aid before you pay less. Unpaid rent can turn into an eviction case.</li>\n</ol>\n<h2>What to write</h2>\n<blockquote><p>\"My income dropped on [date] and again on [date]. I reported it on [date]. My rent went up to $[amount] anyway. Please send me a copy of my [HUD-50059 / HUD-50058] showing the income and deductions you used, and process an interim recertification. My pay stubs are attached. If you deny this, please tell me why in writing and how to appeal.\"</p></blockquote>\n<h2>If they still won't answer</h2>\n<ul>\n<li><strong>HUD building:</strong> Call HUD's Multifamily Housing Complaint Line at 1-800-685-8470, weekdays from 9 a.m. to 5 p.m. Eastern.</li>\n<li><strong>Voucher or public housing:</strong> Ask for the hearing in writing, and ask for the deadline.</li>\n</ul>\n<p>Once the rent is corrected, see <a href=\"/resources/questions/rent-overcharged-at-recertification\">how to get back what you overpaid</a>.</p>",
+    "links": [
+      {
+        "href": "/resources/guides/understanding-rent-calculation",
+        "label": "How Your Rent Is Calculated in Section 8",
+        "note": "The full formula with examples, so you can check their numbers."
+      },
+      {
+        "href": "/resources/guides/how-recertification-works",
+        "label": "How Recertification Works and How to Prepare",
+        "note": "What gets reviewed each year and which papers to bring."
+      },
+      {
+        "href": "/resources/guides/how-to-talk-to-your-pha",
+        "label": "How to Deal With Your Housing Authority",
+        "note": "How to put requests in writing and get a supervisor to respond."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.657",
+        "label": "24 CFR 5.657: Recertification in project-based Section 8 (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.516",
+        "label": "24 CFR 982.516: Recertification with a voucher (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: Informal hearing for voucher families (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-960.257",
+        "label": "24 CFR 960.257: Recertification in public housing (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-966.4",
+        "label": "24 CFR 966.4: Public housing lease, including your right to an explanation (eCFR)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c5hsgh.pdf",
+        "label": "HUD Handbook 4350.3, Chapter 5 (paragraph 5-31: how rent is figured and the HUD-50059)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c7hsgh.pdf",
+        "label": "HUD Handbook 4350.3, Chapter 7 (interim recertification, paragraphs 7-11 and 7-13)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/hudclips/documents/Hsng-N-26-07.pdf",
+        "label": "HUD Notice H 2026-07: HOTMA date for HUD building owners moved to January 1, 2028"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/hudclips/documents/PIH-2026-15.pdf",
+        "label": "HUD Notice PIH 2026-15: HOTMA enforcement at housing authorities from January 1, 2027"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapA-partIV-subpartD-sec42.htm",
+        "label": "26 U.S.C. 42(g)(2): Rent limits in tax credit units"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/multifamily-housing-complaint",
+        "label": "HUD Multifamily Housing Complaint Line"
+      }
+    ]
+  },
+  "es": {
+    "question": "Le avisé a mi dueño que mis ingresos bajaron como un 10% dos meses seguidos. En la recertificación no lo tomaron en cuenta, me subieron la renta y no quieren mostrarme cómo la calcularon. ¿Qué puedo hacer?",
+    "title": "¿Bajó su ingreso y le subieron la renta?",
+    "description": "¿Bajaron sus ingresos, pero le subieron la renta en la recertificación? Cómo ver el cálculo, pedir una revisión interina y reclamar en vivienda de HUD.",
+    "h1": "Mis ingresos bajaron, pero me subieron la renta en la recertificación. ¿Qué puedo hacer?",
+    "crumb": "Menos ingreso, más renta",
+    "asked": "diciembre de 2026",
+    "updated": "13 de diciembre de 2026",
+    "short_answer": "Pida por escrito el cálculo y una recertificación interina, y adjunte sus talones de pago. Si su renta depende de sus ingresos, tiene derecho a ver cómo la calcularon y a reclamar. A quién se lo pide depende de su programa. Si el dueño hace su recertificación, lo más probable es que viva en un edificio de HUD o de crédito fiscal.",
+    "body_html": "<h2>Primero, averigüe en qué programa está</h2>\n<ul>\n<li><strong>Edificio de apartamentos de HUD (Sección 8 basada en proyectos y similares):</strong> El dueño o la administración hace su recertificación y calcula su renta. Usted firma un formulario llamado HUD-50059.</li>\n<li><strong>Cupón de Sección 8:</strong> La autoridad de vivienda calcula su parte, no el dueño. Usa un formulario llamado HUD-50058.</li>\n<li><strong>Vivienda pública:</strong> La autoridad de vivienda es su arrendador y hace el cálculo.</li>\n<li><strong>Edificio de crédito fiscal (LIHTC):</strong> Quizá también recertifique cada año, pero el límite de la renta depende del ingreso del área, no de su sueldo. Si bajan sus ingresos, la renta por lo general no baja, a menos que también tenga un cupón u otra ayuda de renta.</li>\n</ul>\n<h2>Su derecho a ver el cálculo</h2>\n<ul>\n<li><strong>Edificio de HUD:</strong> El dueño debe darle una copia del HUD-50059 firmado. Tiene que mostrar todo lo que usaron para calcular su renta (Manual de HUD 4350.3, párrafo 5-31).</li>\n<li><strong>Cupón:</strong> Puede pedir una explicación y una audiencia informal sobre cómo calcularon sus ingresos y su parte de la renta. Antes de la audiencia puede revisar los documentos (24 CFR 982.555).</li>\n<li><strong>Vivienda pública:</strong> Puede pedir las razones específicas de su renta y una audiencia de quejas (24 CFR 966.4(c)(4)).</li>\n</ul>\n<h2>Cuándo tienen que contar una baja de ingresos</h2>\n<p>Puede pedir una recertificación interina cada vez que cambien sus ingresos. Por lo general deben terminarla dentro de unos 30 días después de su aviso.</p>\n<ul>\n<li><strong>Edificios de HUD:</strong> El manual de HUD dice que el dueño debe procesar la mayoría de las bajas. Puede negarse si la baja va a durar menos de un mes o si usted redujo sus ingresos a propósito para no pagar renta. Si avisó a tiempo, la renta más baja empieza el primer día del mes siguiente a la baja (párrafos 7-11 y 7-13).</li>\n<li><strong>La regla nueva del 10% (HOTMA):</strong> El dueño o la autoridad de vivienda puede decir que no si su ingreso ajustado, que es el ingreso después de las deducciones, va a bajar menos del 10% en el año. También puede fijar un porcentaje menor. HUD la hará cumplir en la mayoría de las autoridades de vivienda desde el 1 de enero de 2027. Los dueños de edificios de HUD tienen hasta el 1 de enero de 2028, aunque algunos quizá ya la usen. Pregunte qué regla le toca a usted.</li>\n</ul>\n<p>Dos bajas del 10% se suman. Si ganaba $2,000 al mes y bajó 10% dos veces, ahora gana $1,620, es decir, 19% menos. Pida que cuenten las dos bajas juntas.</p>\n<h2>Qué hacer ahora</h2>\n<ol>\n<li><strong>Mande una carta o un correo electrónico con fecha</strong> y pida el cálculo, el formulario y una recertificación interina.</li>\n<li><strong>Adjunte pruebas:</strong> talones de pago de antes y después, una carta sobre la reducción de horas y una copia de su primer aviso, si la tiene.</li>\n<li><strong>Revise el ingreso que usaron.</strong> Si viene de un reporte viejo de sueldos, diga por escrito que no está de acuerdo.</li>\n<li><strong>Busque el aviso.</strong> Los dueños de edificios de HUD por lo general deben avisar con 30 días antes de subir la renta.</li>\n<li><strong>Siga pagando</strong> mientras reclama, o hable con ayuda legal antes de pagar menos. La renta sin pagar puede terminar en un caso de desalojo.</li>\n</ol>\n<h2>Qué escribir</h2>\n<blockquote><p>\"Mis ingresos bajaron el [fecha] y otra vez el [fecha]. Lo reporté el [fecha]. Aun así, mi renta subió a $[cantidad]. Por favor envíenme una copia de mi [HUD-50059 / HUD-50058] con los ingresos y las deducciones que usaron, y procesen una recertificación interina. Adjunto mis talones de pago. Si me la niegan, díganme por escrito la razón y cómo apelar.\"</p></blockquote>\n<h2>Si todavía no le responden</h2>\n<ul>\n<li><strong>Edificio de HUD:</strong> Llame a la Línea de Quejas de Vivienda Multifamiliar de HUD al 1-800-685-8470, de lunes a viernes de 9 a.m. a 5 p.m., hora del Este.</li>\n<li><strong>Cupón o vivienda pública:</strong> Pida la audiencia por escrito y pregunte cuál es el plazo.</li>\n</ul>\n<p>Cuando corrijan la renta, vea <a href=\"/es/recursos/preguntas/renta-cobrada-de-mas-en-recertificacion\">cómo recuperar lo que pagó de más</a>.</p>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/como-se-calcula-la-renta",
+        "label": "Cómo se calcula su renta en la Sección 8",
+        "note": "La fórmula completa con ejemplos, para revisar los números."
+      },
+      {
+        "href": "/es/recursos/guias/como-funciona-recertificacion",
+        "label": "Cómo funciona la recertificación de vivienda",
+        "note": "Qué revisan cada año y qué papeles llevar."
+      },
+      {
+        "href": "/es/recursos/guias/como-comunicarte-con-tu-pha",
+        "label": "Cómo comunicarse con su autoridad de vivienda",
+        "note": "Cómo hacer pedidos por escrito y lograr que un supervisor responda."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.657",
+        "label": "24 CFR 5.657: recertificación en la Sección 8 basada en proyectos (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.516",
+        "label": "24 CFR 982.516: recertificación con cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: audiencia informal para familias con cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-960.257",
+        "label": "24 CFR 960.257: recertificación en vivienda pública (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-966.4",
+        "label": "24 CFR 966.4: contrato de vivienda pública, incluido su derecho a una explicación (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c5hsgh.pdf",
+        "label": "Manual de HUD 4350.3, capítulo 5 (párrafo 5-31: cómo se calcula la renta y el HUD-50059; en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c7hsgh.pdf",
+        "label": "Manual de HUD 4350.3, capítulo 7 (recertificación interina, párrafos 7-11 y 7-13; en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/hudclips/documents/Hsng-N-26-07.pdf",
+        "label": "Aviso H 2026-07 de HUD: la fecha de HOTMA para dueños de edificios de HUD pasó al 1 de enero de 2028 (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/hudclips/documents/PIH-2026-15.pdf",
+        "label": "Aviso PIH 2026-15 de HUD: HOTMA en las autoridades de vivienda desde el 1 de enero de 2027 (en inglés)"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapA-partIV-subpartD-sec42.htm",
+        "label": "26 U.S.C. 42(g)(2): límites de renta en unidades de crédito fiscal (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/multifamily-housing-complaint",
+        "label": "Línea de Quejas de Vivienda Multifamiliar de HUD (en inglés)"
+      }
+    ]
+  }
+}
