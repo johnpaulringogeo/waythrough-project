@@ -70,6 +70,14 @@ async function rateLimited(kv, ip) {
     return false;
 }
 
+// Each subject carries the start of the question, so Gmail doesn't thread different
+// people's questions together (a reply could otherwise go to the wrong person).
+function subjectFor(q) {
+    const words = q.message.replace(/\s+/g, ' ').trim();
+    const start = words.length > 60 ? `${words.slice(0, 57).trim()}...` : words;
+    return `${SUBJECT}${q.lang === 'es' ? ' (ES)' : ''}: ${start}`;
+}
+
 async function sendEmail(env, q) {
     const token = env.EMAIL_API_TOKEN;
     if (!token) return { ok: false, error: 'EMAIL_API_TOKEN not set' };
@@ -89,7 +97,7 @@ async function sendEmail(env, q) {
     const body = {
         to: TO,
         from: FROM,
-        subject: q.lang === 'es' ? `${SUBJECT} (ES)` : SUBJECT,
+        subject: subjectFor(q),
         text: lines.join('\n'),
     };
     if (q.email) body.reply_to = q.email;
