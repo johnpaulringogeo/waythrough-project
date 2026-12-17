@@ -2506,7 +2506,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/blog/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4544,6 +4544,12 @@
   <url>
     <loc>https://waythroughproject.com/es/blog/posts/cambios-section-8-2027-hotma</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://waythroughproject.com/es/blog/posts/programa-de-desviacion-de-desalojos</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
