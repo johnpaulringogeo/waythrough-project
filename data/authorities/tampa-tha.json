@@ -6,7 +6,7 @@
   "short_name": "THA",
   "title_name": "Tampa Housing Authority",
   "meta_title": "Tampa Housing Authority Waiting List Open? (Dec 2026)",
-  "meta_description": "Tampa Housing Authority waitlists (checked Dec 2, 2026): Section 8 closed until further notice; other lists closed except what THA's portal shows.",
+  "meta_description": "Tampa Housing Authority waitlists (checked Dec 23, 2026): Section 8 closed until further notice; JL Young senior efficiencies (62+) open. How to apply.",
   "city": "Tampa",
   "state": "FL",
   "serves": "the City of Tampa and Hillsborough County, Florida",
@@ -15,8 +15,8 @@
   "apply_url": "https://www.tampaha.org/apply-online",
   "city_slug": "tampa",
   "state_slug": "florida",
-  "updated": "December 2, 2026",
-  "intro": "If you are searching for the \"Housing Authority of Hillsborough County,\" here is the key thing to know: HUD's Florida list does not contain one. The only two public housing agencies in the county are the Housing Authority of the City of Tampa, HUD code FL003, and the much smaller Plant City Housing Authority, FL034. And Tampa Housing Authority's own About page states that it \"offers housing opportunities to serve residents of the City of Tampa and Hillsborough County.\" So if you live in unincorporated Hillsborough County, Tampa Housing Authority is very likely your agency, and this page is about how it works: what its own pages say is closed, the one place it says to look for whatever is open, and the three visiting rules that will waste your trip if you do not know them.",
+  "updated": "December 23, 2026",
+  "intro": "Tampa Housing Authority's Section 8 voucher list is closed, with no reopening date. One THA list was open when we checked on December 23, 2026: project-based efficiency apartments at JL Young, for single people 62 and older, which closes when THA has enough applicants. If you are searching for the \"Housing Authority of Hillsborough County,\" HUD's Florida list does not contain one. The only two public housing agencies in the county are the Housing Authority of the City of Tampa, HUD code FL003, and the much smaller Plant City Housing Authority, FL034. And Tampa Housing Authority's own About page states that it \"offers housing opportunities to serve residents of the City of Tampa and Hillsborough County.\" So if you live in unincorporated Hillsborough County, Tampa Housing Authority is very likely your agency, and this page is about how it works: what its own pages say is closed, the one place it says to look for whatever is open, and the three visiting rules that will waste your trip if you do not know them.",
   "programs": [
     "Housing Choice Voucher (Section 8)",
     "Public Housing, about 271 remaining units",
@@ -25,14 +25,19 @@
   ],
   "waitlists": [
     {
+      "program": "JL Young efficiency apartments, project-based (single adults 62 and older)",
+      "status": "Open (posted December 1, 2026; no closing date set)",
+      "note": "THA's public notice, posted December 1, 2026, says the project-based waitlist for efficiency (zero bedroom) apartments at JL Young, 8220 North Florida Avenue, Tampa, FL 33604 \"(ELDERLY ONLY) IS NOW OPEN,\" and it was still on THA's homepage on December 23, 2026. The apartments are \"for single persons, 62 years of age and older,\" with income \"capped at the very low income of $40,150.\" Rent is 30% of adjusted income, and the help stays with the apartment if you move. Apply online at <a href=\"https://bob.ai/pha/FL003/apply\" target=\"_blank\" rel=\"noopener\">bob.ai/pha/FL003/apply</a> and pick the \"Project Based/RAD program application.\" THA gives no closing date: \"Once the waitlist receives enough applicants, it will be closed with notice.\" So check <a href=\"https://www.tampaha.org/agency-news/the-project-based-waitlist-for-efficiency-zero-bedroom-apartments-located-at-jl-young-8220-north-florida-avenue-tampafl-33604-elderly-only-is-now-open-2026\" target=\"_blank\" rel=\"noopener\">THA's notice</a> or call 813.341.9101 before you count on it. If a disability keeps you from applying online, write to THA's Assisted Housing Department at 5301 West Cypress Street, Tampa, FL 33607."
+    },
+    {
       "program": "Housing Choice Voucher (Section 8)",
       "status": "Closed",
-      "note": "Closed with no reopening date. THA's dedicated page states, verbatim (checked December 2, 2026): \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice.\" The same page adds a warning worth repeating: \"Be extremely cautious of scams.\" Nobody legitimate charges a fee to put you on a THA list."
+      "note": "Closed with no reopening date. THA's dedicated page states, verbatim (checked December 23, 2026): \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice.\" The same page adds a warning worth repeating: \"Be extremely cautious of scams.\" Nobody legitimate charges a fee to put you on a THA list."
     },
     {
       "program": "All other THA waiting lists",
-      "status": "Closed, with the portal as the only current source",
-      "note": "THA's Apply Online page says: \"Waitlists: Please go to this site and select the open application. At this time all other Tampa Housing Waitlists are closed.\" That wording implies there may be something selectable inside the portal, but THA does not name it and it is only visible after you create an account, which we have not done. So we will not tell you a list is open and we will not tell you none is. THA points applicants at its portal for whatever is open, and its FAQ says: \"We regularly update this link, so if no waitlists are visible, it means none are currently available.\" Check tampaha.org/wait-list-information and the portal yourself, and call 813.341.9101 if it is unclear."
+      "status": "Closed",
+      "note": "THA's Apply Online page says: \"Waitlists: Please go to this site and select the open application. At this time all other Tampa Housing Waitlists are closed.\" The page does not name the open application; the only open list THA has announced on its news page is JL Young, above (checked December 23, 2026). The portal shows its applications only after you create an account, which we have not done. THA's FAQ says: \"We regularly update this link, so if no waitlists are visible, it means none are currently available.\" Check tampaha.org/wait-list-information and the portal yourself, and call 813.341.9101 if it is unclear."
     },
     {
       "program": "Public Housing and subsidized properties",
@@ -54,7 +59,7 @@
     },
     {
       "q": "Is the Tampa Section 8 waiting list open?",
-      "a": "No. THA's dedicated page says: \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice\" (checked December 2, 2026). No reopening date is published. For everything else, THA's Apply Online page says \"Waitlists: Please go to this site and select the open application. At this time all other Tampa Housing Waitlists are closed,\" which hints that something may be selectable inside the portal without naming it. We are not going to claim a list is open on that basis, and we are not going to claim none is. THA's FAQ tells you how to read the absence: \"if no waitlists are visible, it means none are currently available.\" Check for yourself and call 813.341.9101."
+      "a": "No. THA's dedicated page says: \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice\" (checked December 23, 2026). No reopening date is published. One other list was open when we checked: project-based efficiency apartments at JL Young, 8220 North Florida Avenue, for single people 62 and older with income up to $40,150. THA posted that opening on December 1, 2026 and says it \"will be closed with notice\" once it has enough applicants, so confirm at 813.341.9101 before you apply. THA's Apply Online page says \"At this time all other Tampa Housing Waitlists are closed.\""
     },
     {
       "q": "Does applying the moment a list opens help?",
@@ -93,6 +98,10 @@
     {
       "label": "THA - Apply Online (all other waitlists closed; links the Bob.ai portal)",
       "url": "https://www.tampaha.org/apply-online"
+    },
+    {
+      "label": "THA - Public notice: JL Young project-based efficiency waitlist open (December 1, 2026)",
+      "url": "https://www.tampaha.org/agency-news/the-project-based-waitlist-for-efficiency-zero-bedroom-apartments-located-at-jl-young-8220-north-florida-avenue-tampafl-33604-elderly-only-is-now-open-2026"
     },
     {
       "label": "THA - Wait List Information (coordinated entry, chronically homeless and literally homeless elderly)",
@@ -162,9 +171,9 @@
   "es": {
     "serves": "la ciudad de Tampa y el condado de Hillsborough, Florida",
     "meta_title": "Tampa Housing Authority: ¿lista abierta? (dic. 2026)",
-    "meta_description": "Tampa Housing Authority (consultado el 2 de diciembre de 2026): Sección 8 cerrada hasta nuevo aviso; las demás, cerradas salvo lo que muestre su portal.",
-    "updated": "2 de diciembre de 2026",
-    "intro": "Si usted está buscando la \"Housing Authority of Hillsborough County\", lo más importante que debe saber es esto: la lista de HUD para Florida no incluye ninguna. Las únicas dos agencias de vivienda pública del condado son la Housing Authority of the City of Tampa, código FL003 de HUD, y la mucho más pequeña Plant City Housing Authority, FL034. Y la propia página About de Tampa Housing Authority dice que \"offers housing opportunities to serve residents of the City of Tampa and Hillsborough County\" (ofrece oportunidades de vivienda para residentes de la ciudad de Tampa y del condado de Hillsborough). Así que si usted vive en la zona no incorporada del condado de Hillsborough, es muy probable que Tampa Housing Authority sea su agencia, y esta página explica cómo funciona: qué dicen sus propias páginas que está cerrado, el único lugar donde indica buscar lo que esté abierto, y las tres reglas de visita que le harán perder el viaje si no las conoce.",
+    "meta_description": "Tampa Housing Authority (consultado el 23 de diciembre de 2026): Sección 8 cerrada; abierta la lista de JL Young (62 años o más).",
+    "updated": "23 de diciembre de 2026",
+    "intro": "La lista de vales de la Sección 8 de Tampa Housing Authority está cerrada, sin fecha de reapertura. El 23 de diciembre de 2026 había una lista de THA abierta: los apartamentos tipo estudio basados en proyecto de JL Young, para personas solas de 62 años o más, que cierra cuando THA tenga suficientes solicitantes. Si usted está buscando la \"Housing Authority of Hillsborough County\", la lista de HUD para Florida no incluye ninguna. Las únicas dos agencias de vivienda pública del condado son la Housing Authority of the City of Tampa, código FL003 de HUD, y la mucho más pequeña Plant City Housing Authority, FL034. Y la propia página About de Tampa Housing Authority dice que \"offers housing opportunities to serve residents of the City of Tampa and Hillsborough County\" (ofrece oportunidades de vivienda para residentes de la ciudad de Tampa y del condado de Hillsborough). Así que si usted vive en la zona no incorporada del condado de Hillsborough, es muy probable que Tampa Housing Authority sea su agencia, y esta página explica cómo funciona: qué dicen sus propias páginas que está cerrado, el único lugar donde indica buscar lo que esté abierto, y las tres reglas de visita que le harán perder el viaje si no las conoce.",
     "programs": [
       "Housing Choice Voucher (Sección 8)",
       "Vivienda pública, unas 271 unidades restantes",
@@ -173,14 +182,19 @@
     ],
     "waitlists": [
       {
+        "program": "Apartamentos tipo estudio de JL Young, basados en proyecto (personas solas de 62 años o más)",
+        "status": "Abierta (aviso del 1 de diciembre de 2026; sin fecha de cierre)",
+        "note": "El aviso público de THA, publicado el 1 de diciembre de 2026, dice que la lista basada en proyecto para apartamentos tipo estudio (sin recámara) de JL Young, 8220 North Florida Avenue, Tampa, FL 33604, \"(ELDERLY ONLY) IS NOW OPEN\" (solo para personas mayores, ya está abierta), y el 23 de diciembre de 2026 seguía en la página principal de THA. Son \"for single persons, 62 years of age and older\" (para personas solas de 62 años o más), con un ingreso máximo de $40,150. La renta es el 30% del ingreso ajustado, y la ayuda se queda con el apartamento si usted se muda. Solicite en línea en <a href=\"https://bob.ai/pha/FL003/apply\" target=\"_blank\" rel=\"noopener\">bob.ai/pha/FL003/apply</a> y escoja la solicitud \"Project Based/RAD program application\". THA no da fecha de cierre: \"Once the waitlist receives enough applicants, it will be closed with notice\" (cuando haya suficientes solicitantes, se cerrará con aviso). Por eso, revise el <a href=\"https://www.tampaha.org/agency-news/the-project-based-waitlist-for-efficiency-zero-bedroom-apartments-located-at-jl-young-8220-north-florida-avenue-tampafl-33604-elderly-only-is-now-open-2026\" target=\"_blank\" rel=\"noopener\">aviso de THA</a> (en inglés) o llame al 813.341.9101 antes de contar con ella. Si una discapacidad le impide solicitar en línea, escriba al Assisted Housing Department de THA, 5301 West Cypress Street, Tampa, FL 33607."
+      },
+      {
         "program": "Housing Choice Voucher (Sección 8)",
         "status": "Cerrada",
-        "note": "Cerrada y sin fecha de reapertura. La página dedicada de THA dice, textualmente (consultado el 2 de diciembre de 2026): \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice\" (la lista para recibir el vale de la Sección 8 está cerrada y no aceptará solicitudes hasta nuevo aviso). La misma página agrega una advertencia que vale la pena repetir: \"Be extremely cautious of scams\" (tenga mucho cuidado con las estafas). Nadie legítimo le va a cobrar por ponerlo en una lista de THA."
+        "note": "Cerrada y sin fecha de reapertura. La página dedicada de THA dice, textualmente (consultado el 23 de diciembre de 2026): \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice\" (la lista para recibir el vale de la Sección 8 está cerrada y no aceptará solicitudes hasta nuevo aviso). La misma página agrega una advertencia que vale la pena repetir: \"Be extremely cautious of scams\" (tenga mucho cuidado con las estafas). Nadie legítimo le va a cobrar por ponerlo en una lista de THA."
       },
       {
         "program": "Todas las demás listas de espera de THA",
-        "status": "Cerradas, con el portal como única fuente actual",
-        "note": "La página Apply Online de THA dice: \"Waitlists: Please go to this site and select the open application. At this time all other Tampa Housing Waitlists are closed\" (vaya a este sitio y seleccione la solicitud abierta; por ahora todas las demás listas de Tampa Housing están cerradas). Esa redacción da a entender que puede haber algo seleccionable dentro del portal, pero THA no lo nombra y solo se ve después de crear una cuenta, cosa que no hicimos. Por eso no le vamos a decir que hay una lista abierta ni que no hay ninguna. THA remite a su portal para lo que esté abierto, y sus preguntas frecuentes explican cómo interpretar la ausencia: \"We regularly update this link, so if no waitlists are visible, it means none are currently available\" (actualizamos este enlace con frecuencia, así que si no se ve ninguna lista es que no hay ninguna disponible). Revise usted mismo tampaha.org/wait-list-information y el portal, y llame al 813.341.9101 si no queda claro."
+        "status": "Cerradas",
+        "note": "La página Apply Online de THA dice: \"Waitlists: Please go to this site and select the open application. At this time all other Tampa Housing Waitlists are closed\" (vaya a este sitio y seleccione la solicitud abierta; por ahora todas las demás listas de Tampa Housing están cerradas). La página no nombra la solicitud abierta; la única lista abierta que THA ha anunciado en su página de noticias es la de JL Young, arriba (consultado el 23 de diciembre de 2026). El portal solo muestra las solicitudes después de crear una cuenta, cosa que no hicimos. Las preguntas frecuentes de THA dicen: \"We regularly update this link, so if no waitlists are visible, it means none are currently available\" (actualizamos este enlace con frecuencia, así que si no se ve ninguna lista es que no hay ninguna disponible). Revise usted mismo tampaha.org/wait-list-information y el portal, y llame al 813.341.9101 si no queda claro."
       },
       {
         "program": "Vivienda pública y propiedades subsidiadas",
@@ -202,7 +216,7 @@
       },
       {
         "q": "¿Está abierta la lista de espera de la Sección 8 de Tampa?",
-        "a": "No. La página dedicada de THA dice: \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice\" (consultado el 2 de diciembre de 2026). No hay fecha de reapertura publicada. Para todo lo demás, la página Apply Online de THA dice \"Waitlists: Please go to this site and select the open application. At this time all other Tampa Housing Waitlists are closed\", lo que insinúa que puede haber algo seleccionable dentro del portal sin nombrarlo. No vamos a afirmar que haya una lista abierta con esa base, ni vamos a afirmar que no la haya. Las preguntas frecuentes de THA explican cómo leer la ausencia: \"if no waitlists are visible, it means none are currently available\" (si no se ve ninguna lista, es que no hay ninguna disponible). Compruébelo usted mismo y llame al 813.341.9101."
+        "a": "No. La página dedicada de THA dice: \"Currently the waitlist to receive Housing Choice Voucher (Section 8) is closed and will NOT be accepting applications until further notice\" (consultado el 23 de diciembre de 2026). No hay fecha de reapertura publicada. Cuando lo consultamos había otra lista abierta: los apartamentos tipo estudio basados en proyecto de JL Young, 8220 North Florida Avenue, para personas solas de 62 años o más con ingresos de hasta $40,150. THA anunció esa apertura el 1 de diciembre de 2026 y dice que \"will be closed with notice\" (se cerrará con aviso) cuando tenga suficientes solicitantes, así que confirme al 813.341.9101 antes de solicitar. La página Apply Online de THA dice \"At this time all other Tampa Housing Waitlists are closed\" (por ahora todas las demás listas están cerradas)."
       },
       {
         "q": "¿Ayuda solicitar en el momento en que abre una lista?",
@@ -241,6 +255,10 @@
       {
         "label": "THA - Apply Online: las demás listas están cerradas; enlaza el portal Bob.ai (en inglés)",
         "url": "https://www.tampaha.org/apply-online"
+      },
+      {
+        "label": "THA - Aviso público: lista abierta de estudios basados en proyecto en JL Young, 1 de diciembre de 2026 (en inglés)",
+        "url": "https://www.tampaha.org/agency-news/the-project-based-waitlist-for-efficiency-zero-bedroom-apartments-located-at-jl-young-8220-north-florida-avenue-tampafl-33604-elderly-only-is-now-open-2026"
       },
       {
         "label": "THA - Wait List Information: entrada coordinada y definiciones de HUD (en inglés)",

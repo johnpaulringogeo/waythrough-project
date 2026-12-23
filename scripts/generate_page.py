@@ -287,6 +287,7 @@ FAQ_LINK_TARGETS = {
     "racbny.org": "https://www.racbny.org/waiting-list",  # fetched live 2026-11-12 in Chrome; Rental Assistance Corp of Buffalo, window Nov 30-Dec 18 2026, scripted fetches get 403
     "boston.myhousing.com": "https://boston.myhousing.com",
     "bostonhousing.org": "https://bostonhousing.org",
+    "bhmhousing.org": "https://bhmhousing.org",  # fetched live 2026-12-23; HABD (Birmingham Housing) moved here from habd.org
     "caaofokc.org": "https://www.caaofokc.org",
     "cabq.gov/help/rental-assistance": "https://www.cabq.gov/help/rental-assistance",
     "ccrd.colorado.gov": "https://ccrd.colorado.gov",

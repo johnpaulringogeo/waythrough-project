@@ -13,7 +13,7 @@
   "apply_url": "https://myportal-memphisha.securecafe.com/onlineleasing/memphis-housing-authority/guestlogin.aspx",
   "city_slug": "memphis",
   "state_slug": "tennessee",
-  "updated": "September 9, 2026",
+  "updated": "December 23, 2026",
   "intro": "The Memphis Housing Authority is the public housing agency for Memphis, and HUD lists it as PHA TN001 with a program type of Combined, meaning it runs both Housing Choice Vouchers and traditional public housing. If you came here looking for a Shelby County housing authority, the key thing to know is that HUD's current Tennessee list contains no separate Shelby County agency, and MHA's own materials describe serving \"over 26,000 low-income families and individuals\" across Memphis and Shelby County. This page covers what MHA's own pages say about each waiting list, which is not the same answer for vouchers and for public housing, the phone numbers that appear on its site rather than in HUD's directory, and the six-month rule that quietly removes people from the public housing list.",
   "programs": [
     "Housing Choice Voucher (Section 8)",
@@ -24,12 +24,12 @@
     {
       "program": "Housing Choice Voucher (Section 8)",
       "status": "Closed",
-      "note": "Closed and not accepting applications (checked September 9, 2026). MHA's Applicant Information page states: \"MHA's Housing Choice Voucher Program (HCVP) waiting list is currently closed and is not accepting applications at this time.\" It adds that \"MHA will publicly advertise when the waiting list re-opens.\" No reopening date is published anywhere on the site, and MHA's news page put roughly 15,000 applicants on the list."
+      "note": "Closed and not accepting applications (checked December 23, 2026). MHA's Applicant Information page states: \"MHA's Housing Choice Voucher Program (HCVP) waiting list is currently closed and is not accepting applications at this time.\" It adds that \"MHA will publicly advertise when the waiting list re-opens.\" No reopening date is published anywhere on the site, and MHA's news page put roughly 15,000 applicants on the list."
     },
     {
       "program": "Public Housing at five senior properties",
       "status": "Open",
-      "note": "As of September 9, 2026 the dedicated public housing page reads, in MHA's own words and its own grammar, \"A selected Public Housing Waitlists are OPEN!\" and names five senior properties: Latham Terrace, 855 S. Fourth St., 1 and 2 bedroom, age 62 and over, 901-774-0151; Lyons Ridge, 1633 Pennsylvania St., 2 bedroom, age 55 to 61 and disabled or age 62 and over, 901-948-5165; Fairway Manor, 12 W. Fairway Ave., 2 bedroom, age 62 and over, 901-930-2878; Cleaborn Senior, 360 S. Lauderdale St., 2 bedroom, age 62 and over, 901-572-2303; and Legends North, 295 W. Red Sox Ln., 2 bedroom, age 62 and over, 901-244-3200. MHA publishes no closing date for any of them, so call the property before you travel."
+      "note": "As of December 23, 2026 the dedicated public housing page reads, in MHA's own words and its own grammar, \"A selected Public Housing Waitlists are OPEN!\" and names five senior properties: Latham Terrace, 855 S. Fourth St., 1 and 2 bedroom, age 62 and over, 901-774-0151; Lyons Ridge, 1633 Pennsylvania St., 2 bedroom, age 55 to 61 and disabled or age 62 and over, 901-948-5165; Fairway Manor, 12 W. Fairway Ave., 2 bedroom, age 62 and over, 901-930-2878; Cleaborn Senior, 360 S. Lauderdale St., 2 bedroom, age 62 and over, 901-572-2303; and Legends North, 295 W. Red Sox Ln., 2 bedroom, age 62 and over, 901-244-3200. MHA publishes no closing date for any of them, so call the property before you travel."
     },
     {
       "program": "Public Housing at every other site, and project-based lists",
@@ -49,7 +49,7 @@
     },
     {
       "q": "Which Memphis waiting lists are actually open right now?",
-      "a": "As of September 9, 2026, five senior public housing lists and nothing else. MHA's public housing page says \"A selected Public Housing Waitlists are OPEN!\" and names Latham Terrace, Lyons Ridge, Fairway Manor, Cleaborn Senior and Legends North. All five are age restricted: four at 62 and over, and Lyons Ridge also at 55 to 61 for people with a disability. The Housing Choice Voucher list is closed. MHA publishes no closing date for the five, and property lists can change without notice, so call the property directly before you make the trip."
+      "a": "As of December 23, 2026, five senior public housing lists and nothing else. MHA's public housing page says \"A selected Public Housing Waitlists are OPEN!\" and names Latham Terrace, Lyons Ridge, Fairway Manor, Cleaborn Senior and Legends North. All five are age restricted: four at 62 and over, and Lyons Ridge also at 55 to 61 for people with a disability. The Housing Choice Voucher list is closed. MHA publishes no closing date for the five, and property lists can change without notice, so call the property directly before you make the trip."
     },
     {
       "q": "I am already on a public housing waiting list. Do I have to do anything?",
@@ -136,7 +136,7 @@
   ],
   "es": {
     "serves": "Memphis y el condado de Shelby, Tennessee",
-    "updated": "9 de septiembre de 2026",
+    "updated": "23 de diciembre de 2026",
     "intro": "La Memphis Housing Authority es la agencia de vivienda pública de Memphis, y HUD la registra como la PHA TN001 con un tipo de programa \"Combined\", es decir que administra tanto los vales de la Sección 8 como la vivienda pública tradicional. Si usted llegó aquí buscando una autoridad de vivienda del condado de Shelby, lo más importante que debe saber es que la lista actual de HUD para Tennessee no contiene ninguna agencia aparte del condado de Shelby, y que los propios materiales de MHA describen que sirve a \"over 26,000 low-income families and individuals\" (más de 26,000 familias e individuos de bajos ingresos) en Memphis y el condado de Shelby. Esta página explica qué dicen las propias páginas de MHA sobre cada lista de espera, que no es la misma respuesta para los vales y para la vivienda pública, los números de teléfono que aparecen en su sitio y no en el directorio de HUD, y la regla de los seis meses que elimina discretamente a las personas de la lista de vivienda pública.",
     "programs": [
       "Housing Choice Voucher (Sección 8)",
@@ -147,12 +147,12 @@
       {
         "program": "Housing Choice Voucher (Sección 8)",
         "status": "Cerrada",
-        "note": "Cerrada y sin aceptar solicitudes (verificado el 9 de septiembre de 2026). La página Applicant Information de MHA dice: \"MHA's Housing Choice Voucher Program (HCVP) waiting list is currently closed and is not accepting applications at this time\" (la lista de espera del programa de vales está cerrada y no acepta solicitudes en este momento). Y agrega: \"MHA will publicly advertise when the waiting list re-opens\" (MHA anunciará públicamente cuando la lista vuelva a abrir). No hay ninguna fecha de reapertura publicada en el sitio, y la página de noticias de MHA situó en unos 15,000 el número de solicitantes en la lista."
+        "note": "Cerrada y sin aceptar solicitudes (verificado el 23 de diciembre de 2026). La página Applicant Information de MHA dice: \"MHA's Housing Choice Voucher Program (HCVP) waiting list is currently closed and is not accepting applications at this time\" (la lista de espera del programa de vales está cerrada y no acepta solicitudes en este momento). Y agrega: \"MHA will publicly advertise when the waiting list re-opens\" (MHA anunciará públicamente cuando la lista vuelva a abrir). No hay ninguna fecha de reapertura publicada en el sitio, y la página de noticias de MHA situó en unos 15,000 el número de solicitantes en la lista."
       },
       {
         "program": "Vivienda pública en cinco propiedades para personas mayores",
         "status": "Abierta",
-        "note": "Al 9 de septiembre de 2026, la página dedicada a vivienda pública dice, con las palabras y la gramática de MHA, \"A selected Public Housing Waitlists are OPEN!\" (hay listas de espera de vivienda pública abiertas) y nombra cinco propiedades para personas mayores: Latham Terrace, 855 S. Fourth St., de 1 y 2 recámaras, 62 años o más, 901-774-0151; Lyons Ridge, 1633 Pennsylvania St., de 2 recámaras, de 55 a 61 años con discapacidad o 62 años o más, 901-948-5165; Fairway Manor, 12 W. Fairway Ave., de 2 recámaras, 62 años o más, 901-930-2878; Cleaborn Senior, 360 S. Lauderdale St., de 2 recámaras, 62 años o más, 901-572-2303; y Legends North, 295 W. Red Sox Ln., de 2 recámaras, 62 años o más, 901-244-3200. MHA no publica una fecha de cierre para ninguna, así que llame a la propiedad antes de trasladarse."
+        "note": "Al 23 de diciembre de 2026, la página dedicada a vivienda pública dice, con las palabras y la gramática de MHA, \"A selected Public Housing Waitlists are OPEN!\" (hay listas de espera de vivienda pública abiertas) y nombra cinco propiedades para personas mayores: Latham Terrace, 855 S. Fourth St., de 1 y 2 recámaras, 62 años o más, 901-774-0151; Lyons Ridge, 1633 Pennsylvania St., de 2 recámaras, de 55 a 61 años con discapacidad o 62 años o más, 901-948-5165; Fairway Manor, 12 W. Fairway Ave., de 2 recámaras, 62 años o más, 901-930-2878; Cleaborn Senior, 360 S. Lauderdale St., de 2 recámaras, 62 años o más, 901-572-2303; y Legends North, 295 W. Red Sox Ln., de 2 recámaras, 62 años o más, 901-244-3200. MHA no publica una fecha de cierre para ninguna, así que llame a la propiedad antes de trasladarse."
       },
       {
         "program": "Vivienda pública en todos los demás sitios, y listas basadas en proyectos",
@@ -172,7 +172,7 @@
       },
       {
         "q": "¿Qué listas de espera de Memphis están abiertas ahora mismo?",
-        "a": "Al 9 de septiembre de 2026, cinco listas de vivienda pública para personas mayores y nada más. La página de vivienda pública de MHA dice \"A selected Public Housing Waitlists are OPEN!\" y nombra Latham Terrace, Lyons Ridge, Fairway Manor, Cleaborn Senior y Legends North. Las cinco tienen restricción de edad: cuatro para 62 años o más, y Lyons Ridge también de 55 a 61 años para personas con una discapacidad. La lista de Housing Choice Voucher está cerrada. MHA no publica fecha de cierre para las cinco, y las listas por propiedad pueden cambiar sin aviso, así que llame directamente a la propiedad antes de hacer el viaje."
+        "a": "Al 23 de diciembre de 2026, cinco listas de vivienda pública para personas mayores y nada más. La página de vivienda pública de MHA dice \"A selected Public Housing Waitlists are OPEN!\" y nombra Latham Terrace, Lyons Ridge, Fairway Manor, Cleaborn Senior y Legends North. Las cinco tienen restricción de edad: cuatro para 62 años o más, y Lyons Ridge también de 55 a 61 años para personas con una discapacidad. La lista de Housing Choice Voucher está cerrada. MHA no publica fecha de cierre para las cinco, y las listas por propiedad pueden cambiar sin aviso, así que llame directamente a la propiedad antes de hacer el viaje."
       },
       {
         "q": "Ya estoy en una lista de espera de vivienda pública. ¿Tengo que hacer algo?",
