@@ -9,8 +9,8 @@
   ],
   "en": {
     "question": "Someone lives with me, but they don't want to be added to my voucher. They just want to pay their share of the rent and utilities. Is that allowed?",
-    "title": "Roommate Who Won't Join Your Section 8 Voucher?",
-    "description": "Everyone living in a Section 8 unit must be approved by the housing authority. What that means for a roommate who won't be added, and for guests.",
+    "title": "Can Someone Live With Me on Section 8?",
+    "description": "Can a roommate or partner live with you if they are not on your Section 8 voucher? Usually no. What the rule says about roommates, rent money and guests.",
     "h1": "Can someone live with me and pay rent without being added to my voucher?",
     "crumb": "Roommate not on voucher",
     "asked": "July 2026",
@@ -51,8 +51,8 @@
   },
   "es": {
     "question": "Alguien vive conmigo, pero no quiere que lo agreguen a mi cupón. Solo quiere pagar su parte de la renta y de los servicios. ¿Eso está permitido?",
-    "title": "¿Un compañero que no quiere entrar al cupón?",
-    "description": "Todas las personas que viven en una unidad de la Sección 8 deben estar aprobadas por la autoridad de vivienda. Qué significa para compañeros e invitados.",
+    "title": "¿Puede alguien vivir conmigo con Sección 8?",
+    "description": "¿Puede vivir con usted un compañero o una pareja que no está en su cupón de Sección 8? Por lo general, no. Qué dice la regla sobre renta e invitados.",
     "h1": "¿Puede alguien vivir conmigo y pagar renta sin estar en mi cupón?",
     "crumb": "Compañero fuera del cupón",
     "asked": "julio de 2026",
