@@ -5320,6 +5320,55 @@
     "body": "Unsafe Rental They Said Passed Inspection | Waythrough Home / Resources / Reader Questions / Unsafe but \"passed\" Reader Question They told me my rental passed inspection, but it's unsafe. What can I do? Asked December 2026 · Answered by Matt · Updated December 13, 2026 The question “I have a disabil"
   },
   {
+    "title": "Add an Adult Child to a Housing Application? | Waythrough",
+    "description": "Yes, you can usually add an adult son or daughter before you're housed. How their income counts, what they have to sign, and a note to copy.",
+    "url": "/resources/questions/add-adult-child-to-housing-application",
+    "category": "Guide",
+    "body": "Add an Adult Child to a Housing Application? | Waythrough Home / Resources / Reader Questions / Adding an adult child Reader Question Can I add my adult son to a housing application I already sent in? Asked December 2026 · Answered by Matt · Updated December 23, 2026 The question “I already applied "
+  },
+  {
+    "title": "Can You Get Housing With No Bank Account? | Waythrough",
+    "description": "You don't need a bank account to qualify for Section 8 or public housing. How to prove income, pay rent and move out when a nursing home handles the money.",
+    "url": "/resources/questions/apply-for-housing-without-a-bank-account",
+    "category": "Guide",
+    "body": "Can You Get Housing With No Bank Account? | Waythrough Home / Resources / Reader Questions / No bank account Reader Question Can someone in a nursing home with no bank account qualify for affordable housing? Asked December 2026 · Answered by Matt · Updated December 23, 2026 The question “My friend l"
+  },
+  {
+    "title": "Senior Building: Broken Locks and Rising Rent | Waythrough",
+    "description": "Entrance locks broken for weeks in a tax credit senior building? Who to report it to, a letter to copy, and why your rent can be more than 30% of income.",
+    "url": "/resources/questions/broken-locks-tax-credit-senior-apartment",
+    "category": "Guide",
+    "body": "Senior Building: Broken Locks and Rising Rent | Waythrough Home / Resources / Reader Questions / Broken locks, rising rent Reader Question The entrance locks in my senior building are broken and my rent keeps going up. What can I do? Asked December 2026 · Answered by Matt · Updated December 23, 2026"
+  },
+  {
+    "title": "Housing Authority Won't Follow HUD Rules? | Waythrough",
+    "description": "The housing authority won't pause or extend your voucher? The HUD rules to quote, who to take it to next, what hearing rights you have, and a letter to send.",
+    "url": "/resources/questions/housing-authority-wont-follow-hud-rules",
+    "category": "Guide",
+    "body": "Housing Authority Won't Follow HUD Rules? | Waythrough Home / Resources / Reader Questions / PHA won't follow rules Reader Question My housing authority won't follow HUD's voucher rules. How do I push back? Asked December 2026 · Answered by Matt · Updated December 23, 2026 The question “I'm an older"
+  },
+  {
+    "title": "Need Housing to Get Your Kids Back From CPS? | Waythrough",
+    "description": "If housing is what's keeping your children in foster care, ask for a FUP voucher referral. Who to ask, what to write, and what a misdemeanor really changes.",
+    "url": "/resources/questions/housing-help-with-open-cps-case",
+    "category": "Guide",
+    "body": "Need Housing to Get Your Kids Back From CPS? | Waythrough Home / Resources / Reader Questions / Housing with a CPS case Reader Question I need housing to get my children back from CPS. What help can I ask for? Asked December 2026 · Answered by Matt · Updated December 23, 2026 The question “My childr"
+  },
+  {
+    "title": "Landlord Says Your Voucher Expired? | Waythrough",
+    "description": "Landlord says your voucher expired or wants full rent? Call the housing authority today. What to ask, what you owe, and your right to notice and a hearing.",
+    "url": "/resources/questions/landlord-says-voucher-expired",
+    "category": "Guide",
+    "body": "Landlord Says Your Voucher Expired? | Waythrough Home / Resources / Reader Questions / Landlord says it expired Reader Question My landlord says my voucher expired and wants full rent. What do I do? Asked December 2026 · Answered by Matt · Updated December 23, 2026 The question “Out of nowhere, my l"
+  },
+  {
+    "title": "How to Get a Motel Voucher Tonight | Waythrough",
+    "description": "Need a motel voucher tonight? Call 211 first. Who else to call, what to say, what to do if a partner put you out, and how to get your things back safely.",
+    "url": "/resources/questions/motel-voucher-tonight",
+    "category": "Guide",
+    "body": "How to Get a Motel Voucher Tonight | Waythrough Home / Resources / Reader Questions / Motel voucher tonight Reader Question My partner put me out. How do I get a motel voucher tonight? Asked December 2026 · Answered by Matt · Updated December 23, 2026 The question “My partner keeps putting me out an"
+  },
+  {
     "title": "Boston Housing Authority: lista de espera Sección 8",
     "description": "Boston Housing Authority en Boston, MA: lista de espera de Sección 8 (verificada el 30 de julio de 2026), teléfono (617) 988-4000, programas y cómo solicitar.",
     "url": "/es/recursos/autoridades-de-vivienda/boston-bha",
@@ -6627,5 +6676,54 @@
     "url": "/es/recursos/preguntas/vivienda-insegura-dijeron-que-paso-la-inspeccion",
     "category": "Guías",
     "body": "Inicio / Recursos / Preguntas de lectores / Insegura, pero \"pasó\" Pregunta de un lector Me dijeron que mi vivienda pasó la inspección, pero es insegura. ¿Qué puedo hacer? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 13 de diciembre de 2026 La pregunta “Tengo una discapacidad "
+  },
+  {
+    "title": "¿Agregar a un hijo adulto a la solicitud? | Waythrough",
+    "description": "Casi siempre puede agregar a un hijo adulto antes de recibir la vivienda. Cómo cuentan sus ingresos, qué tiene que firmar y una nota para enviar a la oficina.",
+    "url": "/es/recursos/preguntas/agregar-hijo-adulto-a-solicitud-de-vivienda",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Preguntas de lectores / Agregar a un hijo adulto Pregunta de un lector ¿Puedo agregar a mi hijo adulto a una solicitud de vivienda que ya envié? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 23 de diciembre de 2026 La pregunta “Ya solicité un apartamento co"
+  },
+  {
+    "title": "¿No siguen las reglas de HUD con su cupón? | Waythrough",
+    "description": "¿La autoridad de vivienda no quiere pausar ni extender su cupón? Las reglas de HUD que debe citar, a quién acudir, si hay audiencia y una carta para enviar.",
+    "url": "/es/recursos/preguntas/autoridad-de-vivienda-no-sigue-reglas-de-hud",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Preguntas de lectores / No siguen las reglas Pregunta de un lector Mi autoridad de vivienda no sigue las reglas de HUD sobre el cupón. ¿Cómo reclamo? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 23 de diciembre de 2026 La pregunta “Soy una persona mayor co"
+  },
+  {
+    "title": "¿Necesita vivienda para recuperar a sus hijos? | Waythrough",
+    "description": "Si la falta de vivienda impide que sus hijos vuelvan a casa, pida una referencia a un cupón FUP. A quién pedirla, qué escribir y sus antecedentes.",
+    "url": "/es/recursos/preguntas/ayuda-de-vivienda-con-caso-de-cps",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Preguntas de lectores / Vivienda y caso de CPS Pregunta de un lector Necesito vivienda para que CPS me devuelva a mis hijos. ¿Qué ayuda puedo pedir? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 23 de diciembre de 2026 La pregunta “Protección de menores (CP"
+  },
+  {
+    "title": "Cerraduras rotas y renta que sube cada año | Waythrough",
+    "description": "¿Cerraduras de la entrada rotas en un edificio de crédito fiscal para mayores? Dónde reportarlo, una carta para copiar y por qué la renta puede pasar del 30%.",
+    "url": "/es/recursos/preguntas/cerraduras-rotas-apartamento-para-mayores",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Preguntas de lectores / Cerraduras rotas Pregunta de un lector Las cerraduras de la entrada de mi edificio para mayores están rotas y la renta sigue subiendo. ¿Qué puedo hacer? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 23 de diciembre de 2026 La pregunt"
+  },
+  {
+    "title": "¿El dueño dice que su cupón venció? | Waythrough",
+    "description": "¿El dueño dice que su cupón venció o le cobra la renta completa? Llame hoy a la autoridad de vivienda. Qué preguntar, qué debe y su derecho a una audiencia.",
+    "url": "/es/recursos/preguntas/el-dueno-dice-que-mi-cupon-vencio",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Preguntas de lectores / Dicen que venció Pregunta de un lector El dueño dice que mi cupón venció y quiere la renta completa. ¿Qué hago? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 23 de diciembre de 2026 La pregunta “De la nada, el dueño dice que mi cupón"
+  },
+  {
+    "title": "¿Puede pedir vivienda sin cuenta de banco? | Waythrough",
+    "description": "No necesita cuenta de banco para calificar para Sección 8 o vivienda pública. Cómo probar ingresos y pagar la renta si un hogar de ancianos maneja el dinero.",
+    "url": "/es/recursos/preguntas/solicitar-vivienda-sin-cuenta-de-banco",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Preguntas de lectores / Sin cuenta de banco Pregunta de un lector ¿Puede calificar para vivienda asequible alguien que vive en un hogar de ancianos y no tiene cuenta de banco? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 23 de diciembre de 2026 La pregunta"
+  },
+  {
+    "title": "Cómo conseguir un vale de motel esta noche | Waythrough",
+    "description": "¿Necesita un vale de motel esta noche? Llame primero al 211. A quién más llamar, qué decir, qué hacer si su pareja lo echó y cómo sacar sus cosas.",
+    "url": "/es/recursos/preguntas/vale-de-motel-para-esta-noche",
+    "category": "Guías",
+    "body": "Inicio / Recursos / Preguntas de lectores / Vale de motel Pregunta de un lector Mi pareja me echó de la casa. ¿Cómo consigo un vale de motel esta noche? Pregunta de diciembre de 2026 · Respondida por Matt · Actualizado el 23 de diciembre de 2026 La pregunta “Mi pareja me echa de la casa una y otra v"
   }
 ]
