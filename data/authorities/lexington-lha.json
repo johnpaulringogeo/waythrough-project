@@ -5,7 +5,7 @@
   "schema_name": "Lexington-Fayette Urban County Housing Authority",
   "short_name": "LHA",
   "title_name": "Lexington Housing Authority",
-  "meta_description": "Lexington Housing Authority: Section 8 and Centre Meadows lists closed; senior 1-bedroom lists open. Phone (859) 281-5060. Checked Dec 16, 2026.",
+  "meta_description": "Lexington Housing Authority: Section 8 and Centre Meadows lists closed; senior 1-bedroom lists open. Phone (859) 281-5060. Checked Dec 23, 2026.",
   "status_check_html": "If you have already applied, LHA says it will notify you <strong>by mail</strong> when your name comes to the top of the list, and that if you do not respond or your letter comes back undeliverable, \"your name will be removed from the waiting list.\" Report any change of address, phone, income or family size within 10 business days, in writing: LHA says \"No changes will be taken over the phone.\" You can update your application on LHA's <a href=\"https://lexha.myhousing.com/Account/Login\" target=\"_blank\" rel=\"noopener\">online portal</a>; for help, call <a href=\"tel:+18592815060\">(859) 281-5060</a>.",
   "city": "Lexington",
   "state": "KY",
@@ -15,7 +15,7 @@
   "apply_url": "https://lexha.myhousing.com/",
   "city_slug": "lexington",
   "state_slug": "kentucky",
-  "updated": "December 16, 2026",
+  "updated": "December 23, 2026",
   "intro": "The Lexington-Fayette Urban County Housing Authority, which calls itself LHA or the Lexington Housing Authority, runs Section 8 Housing Choice Vouchers, public housing and project-based vouchers in Lexington. HUD lists it as PHA KY004, under the name Housing Authority of Lexington, with a program type of Combined, at 300 West New Circle Road, Lexington, KY 40505. Its main line is (859) 281-5060, Monday through Friday, 8:00 am to 4:30 pm, and its offices see people by appointment. LHA says it manages 880 public housing units, 600 mixed-finance units and over 3,600 Section 8 vouchers, and it is a Moving to Work agency. The short version today: the Section 8 voucher list is closed, and LHA's open lists are for one-bedroom senior apartments at Ballard and Connie Griffith. The Centre Meadows two-bedroom list, at a project-based voucher site with a work requirement, ended on LHA's applicant portal on December 13, 2026, and the three-bedroom window ended November 13, 2026. All applications are online. This page covers LHA's exact words, each open list, the phone numbers, and where to turn if you need rent help now.",
   "programs": [
     "Housing Choice Voucher (Section 8); the waiting list is closed. LHA says voucher holders pay the greater of $50, 30% of adjusted income or 10% of gross income",
@@ -29,27 +29,27 @@
     {
       "program": "Housing Choice Voucher (Section 8)",
       "status": "Closed",
-      "note": "Checked December 16, 2026: LHA's Housing Choice Voucher page says \"The LHA's HCV waiting list is currently closed.\" No reopening date is posted."
+      "note": "Checked December 23, 2026: LHA's Housing Choice Voucher page says \"The LHA's HCV waiting list is currently closed.\" No reopening date is posted."
     },
     {
       "program": "Ballard and Connie Griffith Apartments (seniors 62+, 1 bedroom)",
       "status": "Open",
-      "note": "LHA's homepage says \"The Lexington Housing Authority wait list is open for ONE (1) bedroom units at the Ballard and Connie Griffith Apartments for elderly persons (62 years of age or older) households, located at 650 Tower Plaza.\" LHA's applicant portal lists Connie Griffith Manor and Ballard Place as open from June 26, 2023 to June 30, 2029. Apply online at lexha.myhousing.com or call (859) 281-5053 (checked December 16, 2026)."
+      "note": "LHA's homepage says \"The Lexington Housing Authority wait list is open for ONE (1) bedroom units at the Ballard and Connie Griffith Apartments for elderly persons (62 years of age or older) households, located at 650 Tower Plaza.\" LHA's applicant portal lists Connie Griffith Manor and Ballard Place as open from June 26, 2023 to June 30, 2029. Apply online at lexha.myhousing.com or call (859) 281-5053 (checked December 23, 2026)."
     },
     {
       "program": "Centre Meadows, 2 bedrooms (project-based voucher)",
       "status": "Closed",
-      "note": "LHA's notice \"Centre Meadows 2 BR Waiting List Opens 11/12/26\" says \"The Centre Meadows waiting list is open for TWO (2) bedroom units at the Centre Meadows located at 1301, 1317, & 1333 Centre Parkway\" and gives no closing date, but LHA's applicant portal gave the Centre Meadows list an end date of December 13, 2026 at 11:59 p.m. On December 16, 2026 the portal's open waiting lists were only Connie Griffith Manor and Ballard Place, so you can no longer apply for Centre Meadows online, even though LHA's homepage still says \"CENTRE MEADOWS 2-BEDROOM WAITING LISTS NOW OPEN.\" Centre Meadows is a self-sufficiency site: the head of household or spouse or co-head must show work of at least 20 hours a week, with exceptions for elderly and disabled applicants who meet the other rules. Applications are online only. Call the Centre Meadows office at 859-281-5087 to ask whether the list will reopen, and check lexha.org for the next opening (checked December 16, 2026)."
+      "note": "LHA's notice \"Centre Meadows 2 BR Waiting List Opens 11/12/26\" says \"The Centre Meadows waiting list is open for TWO (2) bedroom units at the Centre Meadows located at 1301, 1317, & 1333 Centre Parkway\" and gave no closing date, but LHA's applicant portal gave the Centre Meadows list an end date of December 13, 2026 at 11:59 p.m. On December 23, 2026 the portal's open waiting lists were only Connie Griffith Manor and Ballard Place, so you can no longer apply for Centre Meadows online. LHA's homepage, which still called the list open on December 16, no longer mentioned Centre Meadows on December 23, although the old notice page still says \"NOW OPEN.\" Centre Meadows is a self-sufficiency site: the head of household or spouse or co-head must show work of at least 20 hours a week, with exceptions for elderly and disabled applicants who meet the other rules. Applications are online only. Call the Centre Meadows office at 859-281-5087 to ask whether the list will reopen, and check lexha.org for the next opening (checked December 23, 2026)."
     },
     {
       "program": "Centre Meadows, 3 bedrooms (project-based voucher)",
       "status": "Closed",
-      "note": "LHA's notice said it would accept applications for Centre Meadows three-bedroom units \"starting 12:00 a.m., Monday, October 12, 2026 through 11:59 p.m. Friday, November 13, 2026.\" That window has ended, and the portal's only Centre Meadows list, which LHA never said covered three bedrooms, ended December 13, 2026. If you need three bedrooms, check lexha.org for the next opening or call the Centre Meadows office at 859-281-5087 (checked December 16, 2026)."
+      "note": "LHA's notice said it would accept applications for Centre Meadows three-bedroom units \"starting 12:00 a.m., Monday, October 12, 2026 through 11:59 p.m. Friday, November 13, 2026.\" That window has ended, and the portal's only Centre Meadows list, which LHA never said covered three bedrooms, ended December 13, 2026. If you need three bedrooms, check lexha.org for the next opening or call the Centre Meadows office at 859-281-5087 (checked December 23, 2026)."
     },
     {
       "program": "Other public housing lists",
       "status": "Not posted",
-      "note": "LHA's Public Housing page still says \"LHA to open Northeast Public Housing Waitlist June 21, 2026. See appropriate tab for additional details.\" That date has passed, and LHA's Northeast Lexington Properties page posts no waiting-list details. The applicant portal does not show a Northeast list among its open waiting lists. When a list opens, LHA says applications are taken online. Call (859) 281-5060 to ask which public housing lists are taking names (checked December 16, 2026)."
+      "note": "LHA's Public Housing page still says \"LHA to open Northeast Public Housing Waitlist June 21, 2026. See appropriate tab for additional details.\" That date has passed, and LHA's Northeast Lexington Properties page posts no waiting-list details. The applicant portal does not show a Northeast list among its open waiting lists. When a list opens, LHA says applications are taken online. Call (859) 281-5060 to ask which public housing lists are taking names (checked December 23, 2026)."
     }
   ],
   "also_serving": [
@@ -61,11 +61,11 @@
   "faqs": [
     {
       "q": "Is the Lexington Section 8 waiting list open?",
-      "a": "No. As of December 16, 2026, LHA says its Section 8 waiting list is currently closed, and no reopening date is posted. LHA's open lists are for one-bedroom senior apartments at Ballard and Connie Griffith, for people 62 and older. The Centre Meadows two-bedroom list ended on LHA's applicant portal on December 13, 2026."
+      "a": "No. As of December 23, 2026, LHA says its Section 8 waiting list is currently closed, and no reopening date is posted. LHA's open lists are for one-bedroom senior apartments at Ballard and Connie Griffith, for people 62 and older. The Centre Meadows two-bedroom list ended on LHA's applicant portal on December 13, 2026."
     },
     {
       "q": "Are the Centre Meadows lists open?",
-      "a": "No. LHA took three-bedroom applications from October 12 through 11:59 p.m. on Friday, November 13, 2026. The two-bedroom list had an end date of December 13, 2026 at 11:59 p.m. on LHA's applicant portal, and on December 16, 2026 the portal no longer listed it, although LHA's homepage still called it open. Call 859-281-5087 to ask, and check lexha.org for the next Centre Meadows opening."
+      "a": "No. LHA took three-bedroom applications from October 12 through 11:59 p.m. on Friday, November 13, 2026. The two-bedroom list had an end date of December 13, 2026 at 11:59 p.m. on LHA's applicant portal, and on December 23, 2026 neither the portal nor LHA's homepage listed it. LHA's old notice page still says \"NOW OPEN,\" but the online application is gone. Call 859-281-5087 to ask, and check lexha.org for the next Centre Meadows opening."
     },
     {
       "q": "How do I apply to the Lexington Housing Authority?",
@@ -86,7 +86,7 @@
   ],
   "sources": [
     {
-      "label": "LHA - Homepage (open senior lists, Centre Meadows notice, office hours, main line, office access)",
+      "label": "LHA - Homepage (open senior lists, office hours, main line, office access)",
       "url": "https://www.lexha.org/"
     },
     {
@@ -127,10 +127,10 @@
     }
   ],
   "es": {
-    "meta_description": "Lexington Housing Authority: Sección 8 y Centre Meadows cerradas; listas de 1 recámara para mayores abiertas. Tel. (859) 281-5060. Revisado 16/12/2026.",
+    "meta_description": "Lexington Housing Authority: Sección 8 y Centre Meadows cerradas; listas de 1 recámara para mayores abiertas. Tel. (859) 281-5060. Revisado 23/12/2026.",
     "status_check_html": "Si ya presentó su solicitud, LHA dice que le avisará <strong>por correo</strong> cuando su nombre llegue al primer lugar de la lista, y que si usted no responde o la carta regresa sin entregarse, \"your name will be removed from the waiting list\" (su nombre se quitará de la lista). Informe cualquier cambio de dirección, teléfono, ingresos o tamaño de familia en un plazo de 10 días hábiles, por escrito: LHA dice \"No changes will be taken over the phone\" (no se aceptan cambios por teléfono). Puede actualizar su solicitud en el <a href=\"https://lexha.myhousing.com/Account/Login\" target=\"_blank\" rel=\"noopener\">portal en línea</a> de LHA; para ayuda, llame al <a href=\"tel:+18592815060\">(859) 281-5060</a>.",
     "serves": "Lexington y el condado de Fayette",
-    "updated": "16 de diciembre de 2026",
+    "updated": "23 de diciembre de 2026",
     "intro": "La Lexington-Fayette Urban County Housing Authority, que se presenta como LHA o Lexington Housing Authority, administra los vales de Sección 8 (Housing Choice Voucher), la vivienda pública y los vales basados en proyectos en Lexington. HUD la registra como la PHA KY004, con el nombre Housing Authority of Lexington y el tipo de programa Combined, en 300 West New Circle Road, Lexington, KY 40505. Su línea principal es el (859) 281-5060, de lunes a viernes, de 8:00 am a 4:30 pm, y sus oficinas atienden con cita. LHA dice que administra 880 unidades de vivienda pública, 600 unidades de financiamiento mixto y más de 3,600 vales de Sección 8, y es una agencia Moving to Work. La versión corta de hoy: la lista de vales de Sección 8 está cerrada, y las listas abiertas de LHA son las de apartamentos de una recámara para personas mayores en Ballard y Connie Griffith. La lista de dos recámaras de Centre Meadows, un sitio de vales por proyecto con requisito de trabajo, terminó en el portal de solicitantes de LHA el 13 de diciembre de 2026, y el periodo para tres recámaras terminó el 13 de noviembre de 2026. Todas las solicitudes son en línea. Esta página reúne las palabras exactas de LHA, cada lista abierta, los teléfonos y adónde acudir si necesita ayuda con la renta ahora.",
     "programs": [
       "Vales de Sección 8 (Housing Choice Voucher); la lista de espera está cerrada. LHA dice que quienes tienen vale pagan la cantidad mayor entre $50, el 30% del ingreso ajustado o el 10% del ingreso bruto",
@@ -144,27 +144,27 @@
       {
         "program": "Vales de Sección 8 (Housing Choice Voucher)",
         "status": "Cerrada",
-        "note": "Verificado el 16 de diciembre de 2026: la página de vales de LHA dice \"The LHA's HCV waiting list is currently closed\" (la lista de espera de vales de LHA está cerrada). No hay fecha de reapertura publicada."
+        "note": "Verificado el 23 de diciembre de 2026: la página de vales de LHA dice \"The LHA's HCV waiting list is currently closed\" (la lista de espera de vales de LHA está cerrada). No hay fecha de reapertura publicada."
       },
       {
         "program": "Ballard and Connie Griffith Apartments (62 años o más, 1 recámara)",
         "status": "Abierta",
-        "note": "La página principal de LHA dice que la lista de espera está abierta para unidades de una recámara en Ballard y Connie Griffith Apartments, para hogares de personas de 62 años o más, en 650 Tower Plaza. El portal de solicitantes de LHA muestra Connie Griffith Manor y Ballard Place abiertas del 26 de junio de 2023 al 30 de junio de 2029. Solicite en línea en lexha.myhousing.com o llame al (859) 281-5053 (verificado el 16 de diciembre de 2026)."
+        "note": "La página principal de LHA dice que la lista de espera está abierta para unidades de una recámara en Ballard y Connie Griffith Apartments, para hogares de personas de 62 años o más, en 650 Tower Plaza. El portal de solicitantes de LHA muestra Connie Griffith Manor y Ballard Place abiertas del 26 de junio de 2023 al 30 de junio de 2029. Solicite en línea en lexha.myhousing.com o llame al (859) 281-5053 (verificado el 23 de diciembre de 2026)."
       },
       {
         "program": "Centre Meadows, 2 recámaras (vales basados en proyectos)",
         "status": "Cerrada",
-        "note": "El aviso de LHA \"Centre Meadows 2 BR Waiting List Opens 11/12/26\" (la lista de 2 recámaras de Centre Meadows abre el 12/11/26) dice \"The Centre Meadows waiting list is open for TWO (2) bedroom units\" (la lista de Centre Meadows está abierta para unidades de dos recámaras), en 1301, 1317 y 1333 Centre Parkway, y no da fecha de cierre, pero el portal de solicitantes de LHA le puso a la lista de Centre Meadows una fecha de cierre del 13 de diciembre de 2026 a las 11:59 p.m. El 16 de diciembre de 2026, las únicas listas abiertas en el portal eran Connie Griffith Manor y Ballard Place, así que ya no se puede solicitar Centre Meadows en línea, aunque la página principal de LHA todavía dice \"CENTRE MEADOWS 2-BEDROOM WAITING LISTS NOW OPEN\" (listas de dos recámaras de Centre Meadows abiertas). Centre Meadows es un sitio de autosuficiencia: el jefe de hogar, su cónyuge o cojefe debe demostrar que trabaja al menos 20 horas por semana, con excepciones para solicitantes mayores o con discapacidad que cumplan las demás reglas. Las solicitudes son solo en línea. Llame a la oficina de Centre Meadows al 859-281-5087 para preguntar si la lista volverá a abrir, y revise lexha.org para la próxima apertura (revisado el 16 de diciembre de 2026)."
+        "note": "El aviso de LHA \"Centre Meadows 2 BR Waiting List Opens 11/12/26\" (la lista de 2 recámaras de Centre Meadows abre el 12/11/26) dice \"The Centre Meadows waiting list is open for TWO (2) bedroom units\" (la lista de Centre Meadows está abierta para unidades de dos recámaras), en 1301, 1317 y 1333 Centre Parkway, y no daba fecha de cierre, pero el portal de solicitantes de LHA le puso a la lista de Centre Meadows una fecha de cierre del 13 de diciembre de 2026 a las 11:59 p.m. El 23 de diciembre de 2026, las únicas listas abiertas en el portal eran Connie Griffith Manor y Ballard Place, así que ya no se puede solicitar Centre Meadows en línea. La página principal de LHA, que el 16 de diciembre todavía decía que la lista estaba abierta, ya no mencionaba Centre Meadows el 23 de diciembre, aunque el aviso viejo todavía dice \"NOW OPEN\" (ya abierta). Centre Meadows es un sitio de autosuficiencia: el jefe de hogar, su cónyuge o cojefe debe demostrar que trabaja al menos 20 horas por semana, con excepciones para solicitantes mayores o con discapacidad que cumplan las demás reglas. Las solicitudes son solo en línea. Llame a la oficina de Centre Meadows al 859-281-5087 para preguntar si la lista volverá a abrir, y revise lexha.org para la próxima apertura (revisado el 23 de diciembre de 2026)."
       },
       {
         "program": "Centre Meadows, 3 recámaras (vales basados en proyectos)",
         "status": "Cerrada",
-        "note": "El aviso de LHA decía que aceptaría solicitudes para unidades de tres recámaras en Centre Meadows \"starting 12:00 a.m., Monday, October 12, 2026 through 11:59 p.m. Friday, November 13, 2026\" (desde las 12:00 a.m. del lunes 12 de octubre hasta las 11:59 p.m. del viernes 13 de noviembre de 2026). Ese periodo ya terminó, y la única lista de Centre Meadows en el portal, que LHA nunca dijo que incluyera tres recámaras, terminó el 13 de diciembre de 2026. Si necesita tres recámaras, revise lexha.org para la próxima apertura o llame a la oficina de Centre Meadows al 859-281-5087 (revisado el 16 de diciembre de 2026)."
+        "note": "El aviso de LHA decía que aceptaría solicitudes para unidades de tres recámaras en Centre Meadows \"starting 12:00 a.m., Monday, October 12, 2026 through 11:59 p.m. Friday, November 13, 2026\" (desde las 12:00 a.m. del lunes 12 de octubre hasta las 11:59 p.m. del viernes 13 de noviembre de 2026). Ese periodo ya terminó, y la única lista de Centre Meadows en el portal, que LHA nunca dijo que incluyera tres recámaras, terminó el 13 de diciembre de 2026. Si necesita tres recámaras, revise lexha.org para la próxima apertura o llame a la oficina de Centre Meadows al 859-281-5087 (revisado el 23 de diciembre de 2026)."
       },
       {
         "program": "Otras listas de vivienda pública",
         "status": "Sin información publicada",
-        "note": "La página de vivienda pública de LHA todavía dice \"LHA to open Northeast Public Housing Waitlist June 21, 2026. See appropriate tab for additional details.\" (LHA abrirá la lista de vivienda pública del noreste el 21 de junio de 2026; vea la pestaña correspondiente para más detalles). Esa fecha ya pasó, y la página de propiedades de Northeast Lexington de LHA no publica detalles sobre la lista. El portal de solicitantes no muestra una lista del noreste entre las abiertas. Cuando una lista se abre, LHA dice que las solicitudes se reciben en línea. Llame al (859) 281-5060 para preguntar qué listas de vivienda pública están recibiendo nombres (revisado el 16 de diciembre de 2026)."
+        "note": "La página de vivienda pública de LHA todavía dice \"LHA to open Northeast Public Housing Waitlist June 21, 2026. See appropriate tab for additional details.\" (LHA abrirá la lista de vivienda pública del noreste el 21 de junio de 2026; vea la pestaña correspondiente para más detalles). Esa fecha ya pasó, y la página de propiedades de Northeast Lexington de LHA no publica detalles sobre la lista. El portal de solicitantes no muestra una lista del noreste entre las abiertas. Cuando una lista se abre, LHA dice que las solicitudes se reciben en línea. Llame al (859) 281-5060 para preguntar qué listas de vivienda pública están recibiendo nombres (revisado el 23 de diciembre de 2026)."
       }
     ],
     "also_serving": [
@@ -176,11 +176,11 @@
     "faqs": [
       {
         "q": "¿Está abierta la lista de Sección 8 en Lexington?",
-        "a": "No. Al 16 de diciembre de 2026, LHA dice que su lista de espera de Sección 8 está cerrada, y no hay fecha de reapertura publicada. Las listas abiertas de LHA son las de apartamentos de una recámara para personas de 62 años o más en Ballard y Connie Griffith. La lista de dos recámaras de Centre Meadows terminó en el portal de solicitantes de LHA el 13 de diciembre de 2026."
+        "a": "No. Al 23 de diciembre de 2026, LHA dice que su lista de espera de Sección 8 está cerrada, y no hay fecha de reapertura publicada. Las listas abiertas de LHA son las de apartamentos de una recámara para personas de 62 años o más en Ballard y Connie Griffith. La lista de dos recámaras de Centre Meadows terminó en el portal de solicitantes de LHA el 13 de diciembre de 2026."
       },
       {
         "q": "¿Están abiertas las listas de Centre Meadows?",
-        "a": "No. LHA recibió solicitudes de tres recámaras del 12 de octubre hasta las 11:59 p.m. del viernes 13 de noviembre de 2026. La lista de dos recámaras tenía en el portal de solicitantes de LHA una fecha de cierre del 13 de diciembre de 2026 a las 11:59 p.m., y el 16 de diciembre de 2026 el portal ya no la mostraba, aunque la página principal de LHA todavía decía que estaba abierta. Llame al 859-281-5087 para preguntar, y revise lexha.org para la próxima apertura de Centre Meadows."
+        "a": "No. LHA recibió solicitudes de tres recámaras del 12 de octubre hasta las 11:59 p.m. del viernes 13 de noviembre de 2026. La lista de dos recámaras tenía en el portal de solicitantes de LHA una fecha de cierre del 13 de diciembre de 2026 a las 11:59 p.m., y el 23 de diciembre de 2026 ni el portal ni la página principal de LHA la mostraban. El aviso viejo de LHA todavía dice \"NOW OPEN\" (ya abierta), pero la solicitud en línea ya no está. Llame al 859-281-5087 para preguntar, y revise lexha.org para la próxima apertura de Centre Meadows."
       },
       {
         "q": "¿Cómo solicito en la Lexington Housing Authority?",
@@ -201,7 +201,7 @@
     ],
     "sources": [
       {
-        "label": "LHA - Página principal (listas abiertas para mayores, aviso de Centre Meadows, horario, línea principal), en inglés",
+        "label": "LHA - Página principal (listas abiertas para mayores, horario, línea principal), en inglés",
         "url": "https://www.lexha.org/"
       },
       {
