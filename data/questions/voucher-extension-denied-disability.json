@@ -5,7 +5,8 @@
   "order": 10,
   "related": [
     "voucher-expired-waiting-on-inspection",
-    "voucher-expired-waiting-on-id-documents"
+    "voucher-expired-waiting-on-id-documents",
+    "housing-authority-wont-follow-hud-rules"
   ],
   "en": {
     "question": "My housing authority says my voucher expires soon and they won't give me any more extensions, even though I asked for more time as a reasonable accommodation for my disabilities. How do I get more time, and should I ask for an informal hearing? They also sent me to a \"landlord\" who took a holding fee and turned out not to own the house.",

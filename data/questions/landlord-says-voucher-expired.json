@@ -1,0 +1,161 @@
+{
+  "slug": "landlord-says-voucher-expired",
+  "es_slug": "el-dueno-dice-que-mi-cupon-vencio",
+  "topic": "voucher",
+  "order": 17,
+  "related": [
+    "income-dropped-but-rent-went-up",
+    "missed-housing-letter-while-sick",
+    "rent-overcharged-at-recertification"
+  ],
+  "en": {
+    "question": "Out of nowhere, my landlord says my voucher expired, the housing authority stopped paying, and I owe the full rent. I have a disability, and nobody sent me a notice or explained anything. Is that true, and what do I do?",
+    "title": "Landlord Says Your Voucher Expired?",
+    "description": "Landlord says your voucher expired or wants full rent? Call the housing authority today. What to ask, what you owe, and your right to notice and a hearing.",
+    "h1": "My landlord says my voucher expired and wants full rent. What do I do?",
+    "crumb": "Landlord says it expired",
+    "asked": "December 2026",
+    "updated": "December 23, 2026",
+    "short_answer": "Call the housing authority today. Your landlord doesn't decide your voucher status. Once you've leased a place, your help shouldn't just run out: if the housing authority is ending it over something you did or missed, it owes you a written notice and a chance at a hearing first. While its contract with your landlord is in force, you don't owe its share of the rent.",
+    "body_html": "<h2>What to ask today</h2>\n<blockquote><p>\"My landlord says my voucher expired. Is my assistance active right now? Did you mail me a notice, on what date, and to what address? Did I miss a recertification? Have you stopped paying my landlord? Is that because of me, or because of the landlord, like a failed inspection or missing paperwork? Is the contract with my landlord still in force? Please email me the answers and a copy of any notice.\"</p></blockquote>\n<p>Write down who you spoke to and when. If nobody answers, email the same questions.</p>\n<h2>Can a voucher expire after you move in?</h2>\n<p>The expiration date on a voucher is for finding a place. If you asked to move and got a new voucher, that one can expire, so ask if there's been a mix-up. Otherwise, help usually ends in one of these ways:</p>\n<ul>\n<li><strong>The housing authority ends it over something you did or missed,</strong> like a recertification. It must send a written notice with the reason and the deadline to ask for an informal hearing. You get the chance for a hearing before the payments stop (24 CFR 982.555).</li>\n<li><strong>It has paid nothing for 180 days.</strong> The contract then ends on its own (24 CFR 982.455). This can happen when your income goes up enough to cover the full rent.</li>\n<li><strong>The unit failed inspection and the landlord didn't fix it.</strong> Payments can be held or stopped. The housing authority has to tell you when it cuts them off, and give you a voucher to move at least 30 days before it ends the contract (24 CFR 982.404).</li>\n</ul>\n<p>If you never got a notice, say so in writing and ask for a hearing now.</p>\n<h2>Do you owe the full rent?</h2>\n<p><strong>If the contract is still in force, no.</strong> You owe your share only. The landlord can't demand more, and can't evict you because the housing authority didn't pay (24 CFR 982.310(b) and 982.451(b)(4)). Evicting you takes a court case.</p>\n<p><strong>If the contract really has ended, that protection ends too.</strong> HUD's lease addendum says your lease ends automatically with it. The landlord can ask for full rent from then on, or ask you to leave. Get the exact end date from the housing authority, and call legal aid before you sign anything or move out.</p>\n<p>Either way, keep paying your own share on time and keep proof.</p>\n<h2>What to send</h2>\n<blockquote><p>\"To the housing authority: My landlord told me on [date] that my voucher expired. I did not get a notice. Please confirm my status in writing and send me any notice you mailed. If you ended or plan to end my assistance, I am asking for an informal hearing. [I have a disability that kept me from answering your mail. As a reasonable accommodation, please let me finish my recertification now.]\"</p></blockquote>\n<p>Tell your landlord in writing that you've asked, and that you're paying your share.</p>\n<p>If a disability is why you missed the mail, the housing authority has to consider that before it ends your help (24 CFR 982.552(c)(2)(iv)). See <a href=\"/resources/questions/missed-housing-letter-while-sick\">missing a housing letter while sick</a>.</p>\n<h2>If you don't have a voucher</h2>\n<ul>\n<li><strong>HUD apartment building:</strong> The manager handles your rent help. Missing a recertification can move you to market rent. You should get a written notice with the reason, and you have 10 days to ask for a meeting. See also <a href=\"/resources/questions/income-dropped-but-rent-went-up\">when your rent goes up but your income dropped</a>.</li>\n<li><strong>No rent help at all:</strong> A disability alone doesn't lower a private landlord's rent. Apply for Section 8, public housing and HUD apartments for people with disabilities. If your income is low, apply for SSI. Call 211 about this month's rent.</li>\n</ul>",
+    "links": [
+      {
+        "href": "/resources/guides/section-8-voucher-termination",
+        "label": "Section 8 Voucher Termination",
+        "note": "The reasons a housing authority can end your help, and how the hearing works."
+      },
+      {
+        "href": "/resources/guides/how-to-request-reasonable-accommodation",
+        "label": "How to Request a Reasonable Accommodation",
+        "note": "How to ask when a disability made you miss something."
+      },
+      {
+        "href": "/resources/guides/how-to-apply-section-8",
+        "label": "How to Apply for Section 8",
+        "note": "Where to start if you don't have a voucher."
+      },
+      {
+        "href": "/resources/guides/free-legal-help-for-tenants",
+        "label": "Free Legal Help for Tenants",
+        "note": "Who to call before you sign a new lease or go to court."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: Notice and informal hearing before voucher help ends (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.455",
+        "label": "24 CFR 982.455: Contract ends 180 days after the last payment (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.310",
+        "label": "24 CFR 982.310: Housing authority nonpayment isn't grounds for eviction (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.451",
+        "label": "24 CFR 982.451: The contract and what the owner can collect from you (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.404",
+        "label": "24 CFR 982.404: Failed inspections and stopped payments (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.552",
+        "label": "24 CFR 982.552: Ending assistance, including disability accommodations (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: Voucher term (eCFR)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/OCHCO/documents/52641A.pdf",
+        "label": "HUD Tenancy Addendum, form HUD-52641-A (what happens to your lease)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c8hsgh.pdf",
+        "label": "HUD Handbook 4350.3, Chapter 8 (paragraph 8-6: ending assistance in a HUD building)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c7hsgh.pdf",
+        "label": "HUD Handbook 4350.3, Chapter 7 (missed recertification)"
+      }
+    ]
+  },
+  "es": {
+    "question": "De la nada, el dueño dice que mi cupón venció, que la autoridad de vivienda dejó de pagar y que debo la renta completa. Tengo una discapacidad, y nadie me mandó un aviso ni me explicó nada. ¿Es verdad? ¿Qué hago?",
+    "title": "¿El dueño dice que su cupón venció?",
+    "description": "¿El dueño dice que su cupón venció o le cobra la renta completa? Llame hoy a la autoridad de vivienda. Qué preguntar, qué debe y su derecho a una audiencia.",
+    "h1": "El dueño dice que mi cupón venció y quiere la renta completa. ¿Qué hago?",
+    "crumb": "Dicen que venció",
+    "asked": "diciembre de 2026",
+    "updated": "23 de diciembre de 2026",
+    "short_answer": "Llame hoy a la autoridad de vivienda. El dueño no decide el estado de su cupón. Cuando ya rentó con el cupón, su ayuda no debería acabarse así nada más: si la autoridad de vivienda la va a terminar por algo que usted hizo o dejó de hacer, primero le debe un aviso por escrito y la oportunidad de una audiencia. Mientras el contrato entre ella y el dueño siga vigente, usted no debe la parte de la renta que le toca a ella.",
+    "body_html": "<h2>Qué preguntar hoy</h2>\n<blockquote><p>\"El dueño dice que mi cupón venció. ¿Mi ayuda está activa en este momento? ¿Me mandaron un aviso, en qué fecha y a qué dirección? ¿Me faltó una recertificación? ¿Dejaron de pagarle al dueño? ¿Es por algo mío o por el dueño, como una inspección que no pasó o papeles que faltan? ¿Sigue vigente el contrato con el dueño? Por favor mándenme las respuestas por correo electrónico y una copia de cualquier aviso.\"</p></blockquote>\n<p>Anote con quién habló y cuándo. Si nadie contesta, mande las mismas preguntas por correo electrónico.</p>\n<h2>¿Puede vencer un cupón después de mudarse?</h2>\n<p>La fecha de vencimiento de un cupón es para encontrar vivienda. Si pidió mudarse y le dieron un cupón nuevo, ese sí puede vencer, así que pregunte si hubo una confusión. Si no es eso, la ayuda por lo general termina de una de estas formas:</p>\n<ul>\n<li><strong>La autoridad de vivienda la termina por algo que usted hizo o dejó de hacer,</strong> como una recertificación. Debe mandarle un aviso por escrito con la razón y la fecha límite para pedir una audiencia informal. Usted tiene derecho a esa oportunidad antes de que paren los pagos (24 CFR 982.555).</li>\n<li><strong>No ha pagado nada en 180 días.</strong> Entonces el contrato termina solo (24 CFR 982.455). Puede pasar cuando sus ingresos suben lo suficiente para cubrir toda la renta.</li>\n<li><strong>La vivienda no pasó la inspección y el dueño no la arregló.</strong> Pueden retener o parar los pagos. La autoridad de vivienda tiene que avisarle cuando los corta, y darle un cupón para mudarse al menos 30 días antes de terminar el contrato (24 CFR 982.404).</li>\n</ul>\n<p>Si nunca recibió un aviso, dígalo por escrito y pida una audiencia ya.</p>\n<h2>¿Debe la renta completa?</h2>\n<p><strong>Si el contrato sigue vigente, no.</strong> Solo debe su parte. El dueño no puede exigirle más ni desalojarlo porque la autoridad de vivienda no pagó (24 CFR 982.310(b) y 982.451(b)(4)). Para desalojarlo necesita un caso en la corte.</p>\n<p><strong>Si el contrato de verdad terminó, esa protección también termina.</strong> El anexo de HUD a su contrato de renta dice que este termina automáticamente junto con el otro. Desde ese momento el dueño puede pedirle la renta completa o pedirle que se vaya. Pida a la autoridad de vivienda la fecha exacta en que terminó y llame a ayuda legal antes de firmar algo o mudarse.</p>\n<p>En cualquier caso, siga pagando su parte a tiempo y guarde los comprobantes.</p>\n<h2>Qué enviar</h2>\n<blockquote><p>\"A la autoridad de vivienda: El dueño me dijo el [fecha] que mi cupón venció. No recibí ningún aviso. Por favor confirmen mi estado por escrito y envíenme cualquier aviso que hayan mandado. Si terminaron o piensan terminar mi ayuda, pido una audiencia informal. [Tengo una discapacidad que me impidió responder a su correo. Como adaptación razonable, permítanme completar mi recertificación ahora.]\"</p></blockquote>\n<p>Avísele al dueño por escrito que ya preguntó y que está pagando su parte.</p>\n<p>Si no vio el correo por una discapacidad, la autoridad de vivienda tiene que tomarlo en cuenta antes de terminar su ayuda (24 CFR 982.552(c)(2)(iv)). Vea <a href=\"/es/recursos/preguntas/no-respondio-a-vivienda-por-enfermedad\">qué hacer si no respondió una carta por estar enfermo</a>.</p>\n<h2>Si no tiene cupón</h2>\n<ul>\n<li><strong>Edificio de apartamentos de HUD:</strong> La administración maneja su ayuda de renta. Si le faltó una recertificación, pueden subirlo a la renta de mercado. Debe recibir un aviso por escrito con la razón, y tiene 10 días para pedir una reunión. Vea también <a href=\"/es/recursos/preguntas/bajaron-mis-ingresos-y-subio-la-renta\">qué hacer si le suben la renta cuando bajaron sus ingresos</a>.</li>\n<li><strong>Sin ninguna ayuda de renta:</strong> Una discapacidad por sí sola no baja la renta de un dueño privado. Solicite Sección 8, vivienda pública y apartamentos de HUD para personas con discapacidades. Si tiene pocos ingresos, solicite SSI. Llame al 211 por la renta de este mes.</li>\n</ul>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/terminacion-cupon-seccion-8",
+        "label": "Terminación del cupón de Sección 8",
+        "note": "Las razones por las que pueden terminar su ayuda y cómo funciona la audiencia."
+      },
+      {
+        "href": "/es/recursos/guias/como-solicitar-acomodacion-razonable",
+        "label": "Cómo solicitar una acomodación razonable",
+        "note": "Cómo pedirla si una discapacidad hizo que se le pasara algo."
+      },
+      {
+        "href": "/es/recursos/guias/como-solicitar-seccion-8",
+        "label": "Cómo solicitar la Sección 8",
+        "note": "Por dónde empezar si no tiene cupón."
+      },
+      {
+        "href": "/es/recursos/guias/ayuda-legal-gratuita-inquilinos",
+        "label": "Ayuda legal gratis para inquilinos",
+        "note": "A quién llamar antes de firmar otro contrato o ir a la corte."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: aviso y audiencia informal antes de terminar la ayuda del cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.455",
+        "label": "24 CFR 982.455: el contrato termina 180 días después del último pago (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.310",
+        "label": "24 CFR 982.310: la falta de pago de la autoridad de vivienda no es motivo de desalojo (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.451",
+        "label": "24 CFR 982.451: el contrato y lo que el dueño puede cobrarle (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.404",
+        "label": "24 CFR 982.404: inspecciones que no pasan y pagos detenidos (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.552",
+        "label": "24 CFR 982.552: terminación de la ayuda y adaptaciones por discapacidad (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: plazo del cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/OCHCO/documents/52641A.pdf",
+        "label": "Anexo de arrendamiento de HUD, formulario HUD-52641-A (qué pasa con su contrato) (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c8hsgh.pdf",
+        "label": "Manual de HUD 4350.3, capítulo 8 (párrafo 8-6: terminar la ayuda en un edificio de HUD) (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c7hsgh.pdf",
+        "label": "Manual de HUD 4350.3, capítulo 7 (si no hace la recertificación) (en inglés)"
+      }
+    ]
+  }
+}

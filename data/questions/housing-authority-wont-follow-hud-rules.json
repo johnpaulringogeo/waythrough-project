@@ -1,0 +1,170 @@
+{
+  "slug": "housing-authority-wont-follow-hud-rules",
+  "es_slug": "autoridad-de-vivienda-no-sigue-reglas-de-hud",
+  "topic": "voucher",
+  "order": 12,
+  "related": [
+    "voucher-extension-denied-disability",
+    "voucher-expired-waiting-on-inspection",
+    "find-landlords-who-accept-section-8",
+    "housing-authority-and-legal-aid-not-responding"
+  ],
+  "en": {
+    "question": "I'm an older adult with a disability, and I can't find a landlord who will take my voucher. It expires soon. The housing authority says no more extensions, and that it won't stop the clock while a landlord's paperwork is under review. That isn't what HUD's rules say. How do I make them follow the rules?",
+    "title": "Housing Authority Won't Follow HUD Rules?",
+    "description": "The housing authority won't pause or extend your voucher? The HUD rules to quote, who to take it to next, what hearing rights you have, and a letter to send.",
+    "h1": "My housing authority won't follow HUD's voucher rules. How do I push back?",
+    "crumb": "PHA won't follow rules",
+    "asked": "December 2026",
+    "updated": "December 23, 2026",
+    "short_answer": "Make them put it in writing, then go over their heads. HUD's rule says the voucher clock must stop while a Request for Tenancy Approval is under review. If you need more time because of a disability, they must extend it. You usually don't get a hearing over a plain extension denial, but you can take a denied disability accommodation to HUD's fair housing office.",
+    "body_html": "<h2>The two rules to quote</h2>\n<ul>\n<li><strong>The clock stops.</strong> The housing authority \"must provide for suspension of the initial or any extended term of the voucher\" from the day you submit the request until the day it tells you in writing that it's approved or denied (24 CFR 982.303(c)). Having used up your extensions doesn't change that.</li>\n<li><strong>More time for a disability.</strong> If you need and ask for an extension as a reasonable accommodation, it \"must extend the voucher term up to the term reasonably required\" (24 CFR 982.303(b)(2)). Age alone isn't enough, so tie the request to your disability.</li>\n</ul>\n<p>Local policy has to follow HUD's rules (24 CFR 982.54(b)). One catch: 138 housing authorities are in HUD's Moving to Work program and are exempt from some rules. If yours says that's the reason, ask to see the exact waiver.</p>\n<h2>Take it up the ladder</h2>\n<ol>\n<li><strong>Get the decision in writing,</strong> with the rule they're relying on.</li>\n<li><strong>Read their Administrative Plan.</strong> It's their rulebook, and it must be available to the public. Look for \"voucher term,\" \"extensions\" and \"suspension.\" If their own plan says the clock stops, send them that page.</li>\n<li><strong>Write to a supervisor, then the executive director.</strong> Keep it to one page.</li>\n<li><strong>Go to the board of commissioners.</strong> Ask when it meets and how the public can sign up to speak.</li>\n<li><strong>Call HUD.</strong> Ask your <a href=\"https://www.hud.gov/contactus/local\">local HUD office</a> for public housing staff, or call the PIH Customer Service Center at 1-800-955-2232, weekdays 9 a.m. to 5 p.m. Eastern. Give them the rule number and your expiration date.</li>\n<li><strong>Call your U.S. representative's local office.</strong> Say you need help with a housing authority that gets HUD money. Look them up by ZIP code at <a href=\"https://www.house.gov/representatives/find-your-representative\">house.gov</a>.</li>\n</ol>\n<p>Call legal aid at step one. Don't save it for last.</p>\n<h2>Can you get a hearing?</h2>\n<p>Not for a plain \"no more extensions.\" HUD's rules say a housing authority doesn't have to give a hearing or review over refusing an extension (24 CFR 982.555(b)(4) and 982.554(c)(4)). Ask anyway, because some allow it.</p>\n<p>Refusing a disability accommodation is different. You can report it to HUD's fair housing office at 1-800-669-9777. The limit is one year under the Fair Housing Act and usually 180 days under Section 504, the disability law for programs that get federal money. File before the voucher runs out, and keep working the steps above, because a complaint doesn't pause your voucher.</p>\n<h2>What to send</h2>\n<blockquote><p>\"My voucher expires on [date]. I'm asking for two things in writing by [date].</p>\n<p>1. Under 24 CFR 982.303(c), suspend my voucher term from the date I submit any Request for Tenancy Approval until you approve or deny it in writing. [I submitted one on [date]. Please send my new expiration date.]</p>\n<p>2. Under 24 CFR 982.303(b)(2), extend my voucher by [number] days as a reasonable accommodation. My disability makes my search take longer because [reason]. A provider's letter is attached.</p>\n<p>If you refuse either one, please send me the reason, the rule or Administrative Plan page you're relying on, and any HUD waiver.\"</p></blockquote>\n<h2>While you push</h2>\n<p>Keep looking. If a landlord says yes, turn in the request before the voucher expires and keep a dated copy. That date is what stops the clock. Our pages on <a href=\"/resources/questions/find-landlords-who-accept-section-8\">finding landlords who take vouchers</a>, <a href=\"/resources/questions/voucher-extension-denied-disability\">a denied disability extension</a> and <a href=\"/resources/questions/voucher-expired-waiting-on-inspection\">a voucher that expired during inspection</a> go deeper.</p>",
+    "links": [
+      {
+        "href": "/resources/guides/how-to-talk-to-your-pha",
+        "label": "How to Deal With Your Housing Authority",
+        "note": "How to put requests in writing and reach a supervisor."
+      },
+      {
+        "href": "/resources/templates/reasonable-accommodation-request",
+        "label": "Reasonable Accommodation Request",
+        "note": "A fill-in letter you can adapt for more search time."
+      },
+      {
+        "href": "/resources/guides/how-to-file-housing-discrimination-complaint",
+        "label": "How to File a Housing Discrimination Complaint",
+        "note": "What HUD's fair housing office needs from you."
+      },
+      {
+        "href": "/resources/guides/free-legal-help-for-tenants",
+        "label": "Free Legal Help for Tenants",
+        "note": "How to find legal aid where you live."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: Term of voucher, extensions and suspension (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.54",
+        "label": "24 CFR 982.54: Administrative Plan (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: Informal hearing, including when it isn't required (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.554",
+        "label": "24 CFR 982.554: Informal review, including when it isn't required (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.302",
+        "label": "24 CFR 982.302: Request for approval of the tenancy (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-103.35",
+        "label": "24 CFR 103.35: One-year limit for fair housing complaints (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-8.56",
+        "label": "24 CFR 8.56: 180-day limit for Section 504 complaints (eCFR)"
+      },
+      {
+        "url": "https://www.hud.gov/mtw",
+        "label": "HUD: Moving to Work (MTW)"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/css",
+        "label": "HUD: PIH Customer Service Center"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/local",
+        "label": "HUD: Local offices"
+      },
+      {
+        "url": "https://www.hud.gov/fairhousing/fileacomplaint",
+        "label": "HUD: Report Housing Discrimination"
+      }
+    ]
+  },
+  "es": {
+    "question": "Soy una persona mayor con una discapacidad y no encuentro un dueño que acepte mi cupón. Vence pronto. La autoridad de vivienda dice que no hay más extensiones y que no va a detener el plazo mientras revisa los papeles de un dueño. Eso no es lo que dicen las reglas de HUD. ¿Cómo hago para que las cumplan?",
+    "title": "¿No siguen las reglas de HUD con su cupón?",
+    "description": "¿La autoridad de vivienda no quiere pausar ni extender su cupón? Las reglas de HUD que debe citar, a quién acudir, si hay audiencia y una carta para enviar.",
+    "h1": "Mi autoridad de vivienda no sigue las reglas de HUD sobre el cupón. ¿Cómo reclamo?",
+    "crumb": "No siguen las reglas",
+    "asked": "diciembre de 2026",
+    "updated": "23 de diciembre de 2026",
+    "short_answer": "Haga que lo pongan por escrito y luego acuda a sus superiores. La regla de HUD dice que el plazo del cupón debe detenerse mientras revisan una Solicitud de Aprobación de Arrendamiento. Si necesita más tiempo por una discapacidad, deben darle una extensión. Por lo general no hay audiencia cuando niegan una extensión común, pero si le niegan una adaptación por discapacidad puede acudir a la oficina de vivienda justa de HUD.",
+    "body_html": "<h2>Las dos reglas que debe citar</h2>\n<ul>\n<li><strong>El plazo se detiene.</strong> La autoridad de vivienda debe suspender el plazo inicial o cualquier extensión del cupón desde el día en que usted entrega la solicitud hasta el día en que le avisa por escrito si la aprueba o la niega (24 CFR 982.303(c)). Haber usado todas sus extensiones no cambia eso.</li>\n<li><strong>Más tiempo por una discapacidad.</strong> Si necesita y pide una extensión como adaptación razonable, debe extender el cupón por el tiempo que sea razonablemente necesario (24 CFR 982.303(b)(2)). La edad por sí sola no basta, así que relacione el pedido con su discapacidad.</li>\n</ul>\n<p>La política local tiene que seguir las reglas de HUD (24 CFR 982.54(b)). Hay una salvedad: 138 autoridades de vivienda están en el programa Moving to Work de HUD y están exentas de algunas reglas. Si la suya dice que esa es la razón, pida ver la exención exacta (<em>waiver</em>).</p>\n<h2>Cómo ir subiendo el reclamo</h2>\n<ol>\n<li><strong>Pida la decisión por escrito,</strong> con la regla en la que se basan.</li>\n<li><strong>Lea su Plan Administrativo</strong> (<em>Administrative Plan</em>). Es su reglamento y debe estar disponible para el público. Busque \"voucher term\", \"extensions\" y \"suspension\". Si su propio plan dice que el plazo se detiene, mándeles esa página.</li>\n<li><strong>Escriba a un supervisor y luego al director ejecutivo.</strong> Que no pase de una página.</li>\n<li><strong>Vaya a la junta de comisionados.</strong> Pregunte cuándo se reúne y cómo puede anotarse el público para hablar.</li>\n<li><strong>Llame a HUD.</strong> Pida hablar con el personal de vivienda pública en su <a href=\"https://www.hud.gov/contactus/local\">oficina local de HUD</a>, o llame al Centro de Servicio al Cliente de PIH al 1-800-955-2232, de lunes a viernes de 9 a.m. a 5 p.m., hora del Este. Dé el número de la regla y la fecha en que vence su cupón.</li>\n<li><strong>Llame a la oficina local de su representante en el Congreso.</strong> Diga que necesita ayuda con una autoridad de vivienda que recibe dinero de HUD. Búsquelo por código postal en <a href=\"https://www.house.gov/representatives/find-your-representative\">house.gov</a>.</li>\n</ol>\n<p>Llame a ayuda legal desde el primer paso. No lo deje para el final.</p>\n<h2>¿Puede pedir una audiencia?</h2>\n<p>No por un simple \"no hay más extensiones\". Las reglas de HUD dicen que la autoridad de vivienda no está obligada a dar una audiencia ni una revisión cuando niega una extensión (24 CFR 982.555(b)(4) y 982.554(c)(4)). Pídala de todos modos, porque algunas la permiten.</p>\n<p>Negar una adaptación por discapacidad es distinto. Puede denunciarlo ante la oficina de vivienda justa de HUD al 1-800-669-9777. El límite es de un año bajo la Ley de Vivienda Justa y por lo general de 180 días bajo la Sección 504, la ley de discapacidad para programas que reciben dinero federal. Preséntelo antes de que venza el cupón y siga con los pasos de arriba, porque una queja no detiene el plazo.</p>\n<h2>Qué enviar</h2>\n<blockquote><p>\"Mi cupón vence el [fecha]. Pido dos cosas por escrito a más tardar el [fecha].</p>\n<p>1. Según el 24 CFR 982.303(c), suspendan el plazo de mi cupón desde la fecha en que entregue cualquier Solicitud de Aprobación de Arrendamiento hasta que la aprueben o la nieguen por escrito. [Entregué una el [fecha]. Por favor envíenme mi nueva fecha de vencimiento.]</p>\n<p>2. Según el 24 CFR 982.303(b)(2), extiendan mi cupón [número] días como adaptación razonable. Por mi discapacidad, la búsqueda me toma más tiempo porque [razón]. Adjunto una carta de mi proveedor de salud.</p>\n<p>Si niegan cualquiera de las dos, envíenme la razón, la regla o la página del Plan Administrativo en la que se basan y cualquier exención de HUD.\"</p></blockquote>\n<h2>Mientras reclama</h2>\n<p>Siga buscando. Si un dueño le dice que sí, entregue la solicitud antes de que venza el cupón y guarde una copia con fecha. Esa fecha es la que detiene el plazo. Encontrará más detalles en nuestras páginas sobre <a href=\"/es/recursos/preguntas/encontrar-propietarios-que-aceptan-seccion-8\">cómo encontrar dueños que aceptan cupones</a>, <a href=\"/es/recursos/preguntas/extension-cupon-negada-discapacidad\">una extensión negada por discapacidad</a> y <a href=\"/es/recursos/preguntas/cupon-vencio-esperando-inspeccion\">un cupón que venció esperando la inspección</a>.</p>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/como-comunicarte-con-tu-pha",
+        "label": "Cómo comunicarse con su autoridad de vivienda",
+        "note": "Cómo hacer pedidos por escrito y llegar a un supervisor."
+      },
+      {
+        "href": "/es/recursos/plantillas/solicitud-adaptacion-razonable",
+        "label": "Solicitud de adaptación razonable",
+        "note": "Una carta para llenar que puede adaptar para pedir más tiempo."
+      },
+      {
+        "href": "/es/recursos/guias/como-presentar-queja-discriminacion",
+        "label": "Cómo presentar una queja por discriminación",
+        "note": "Qué necesita de usted la oficina de vivienda justa de HUD."
+      },
+      {
+        "href": "/es/recursos/guias/ayuda-legal-gratuita-inquilinos",
+        "label": "Ayuda legal gratis para inquilinos",
+        "note": "Cómo encontrar ayuda legal donde vive."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: plazo del cupón, extensiones y suspensión (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.54",
+        "label": "24 CFR 982.54: Plan Administrativo (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: audiencia informal y cuándo no es obligatoria (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.554",
+        "label": "24 CFR 982.554: revisión informal y cuándo no es obligatoria (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.302",
+        "label": "24 CFR 982.302: solicitud de aprobación del arrendamiento (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-103.35",
+        "label": "24 CFR 103.35: límite de un año para quejas de vivienda justa (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-8.56",
+        "label": "24 CFR 8.56: límite de 180 días para quejas de la Sección 504 (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/mtw",
+        "label": "HUD: programa Moving to Work (MTW) (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/css",
+        "label": "HUD: Centro de Servicio al Cliente de PIH (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/local",
+        "label": "HUD: oficinas locales (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/fairhousing/fileacomplaint",
+        "label": "HUD: denunciar discriminación en la vivienda (en inglés)"
+      }
+    ]
+  }
+}

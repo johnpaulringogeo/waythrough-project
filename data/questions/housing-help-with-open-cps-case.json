@@ -1,0 +1,161 @@
+{
+  "slug": "housing-help-with-open-cps-case",
+  "es_slug": "ayuda-de-vivienda-con-caso-de-cps",
+  "topic": "applying",
+  "order": 45,
+  "related": [
+    "project-based-and-special-purpose-vouchers",
+    "homeless-in-a-shelter-with-no-income",
+    "housing-application-denied-no-reason"
+  ],
+  "en": {
+    "question": "My children were removed by child welfare (CPS), and I need housing to get them back. I have a recent misdemeanor, and my caseworker isn't helping. What can I ask for?",
+    "title": "Need Housing to Get Your Kids Back From CPS?",
+    "description": "If housing is what's keeping your children in foster care, ask for a FUP voucher referral. Who to ask, what to write, and what a misdemeanor really changes.",
+    "h1": "I need housing to get my children back from CPS. What help can I ask for?",
+    "crumb": "Housing with a CPS case",
+    "asked": "December 2026",
+    "updated": "December 23, 2026",
+    "short_answer": "Ask the child welfare agency, in writing, to refer you for a Family Unification Program (FUP) voucher. It's a Section 8 voucher for families whose housing is a main reason their children can't come home. You need the agency's referral to get one. A misdemeanor doesn't automatically rule you out.",
+    "body_html": "<h2>The voucher to ask about</h2>\n<p>FUP is for families when a lack of adequate housing is a primary factor in children going into foster care, or in a delay in bringing them home. Being homeless or living in an overcrowded or substandard place can count. There's no time limit on a FUP family voucher.</p>\n<ul>\n<li><strong>The child welfare agency has to certify that you fit and refer you.</strong> Then the housing authority checks income and background.</li>\n<li><strong>Not every housing authority has FUP.</strong> HUD's FUP page links to a list. Call and ask who at child welfare sends them referrals.</li>\n<li><strong>A closed waiting list shouldn't stop a referral.</strong> HUD tells housing authorities to reopen the list for FUP families. You may still have to wait.</li>\n<li><strong>You get more time to search.</strong> A FUP voucher lasts at least 120 days, and the housing authority must approve your first extension if you ask before it expires.</li>\n</ul>\n<p>Ask now. You have to still qualify when you sign a lease.</p>\n<h2>Who to ask, and for what</h2>\n<ol>\n<li><strong>Your caseworker:</strong> a FUP referral, and housing written into your case plan. Federal law says that plan has to cover services to parents that improve conditions at home and help children return (42 U.S.C. 675(1)(B)). Ask about money for a deposit or first month's rent too.</li>\n<li><strong>The caseworker's supervisor,</strong> if you don't get an answer. After that, ask for the agency's complaint office or ombudsman.</li>\n<li><strong>Your lawyer in the case:</strong> ask them to raise housing with the judge. Federal law calls for \"reasonable efforts\" to make it possible for a child to safely return home (42 U.S.C. 671(a)(15)). The child's health and safety come first, and a court can excuse those efforts in some serious cases. It isn't a promise of an apartment. No lawyer? Ask the court clerk how to request one.</li>\n</ol>\n<h2>What to write</h2>\n<blockquote><p>\"I need stable housing for my children to come home. Please (1) add housing to my case plan, (2) refer me to the housing authority for a Family Unification Program voucher, and (3) tell me what other housing help you can offer. If you won't make the referral, please tell me why in writing. I'm sending a copy to your supervisor and my lawyer.\"</p></blockquote>\n<h2>What your record changes</h2>\n<p>Over criminal or drug history, HUD makes housing authorities say no only if someone in the household (24 CFR 982.553 and 960.204):</p>\n<ul>\n<li>Must register as a sex offender for life.</li>\n<li>Was convicted of making meth in federally assisted housing.</li>\n<li>Was evicted from federally assisted housing for drug activity in the last three years, with exceptions such as finishing an approved rehab program.</li>\n<li>Uses illegal drugs now, or the housing authority has good reason to believe their drug or alcohol use could put other residents at risk.</li>\n</ul>\n<p>Past that, it's local policy. The housing authority can still say no over recent drug, violent or safety-related crime. Before it denies you over a record, it must give you a copy and a chance to dispute it. Tell the truth on the application, and attach proof of what's changed, like finished classes or a letter from a counselor.</p>\n<h2>Bedrooms and an old approval</h2>\n<p><strong>Your children count.</strong> For a voucher, a child who is temporarily in foster care is part of your family when the housing authority decides how many bedrooms you get (24 CFR 982.402(b)(4)). List them on every application and say where they are.</p>\n<p><strong>Approved for a voucher before?</strong> Vouchers expire if they aren't used in time, so don't count on it. Ask the housing authority for your status in writing. You may have to apply again.</p>\n<p>This page is only about housing. Take questions about the case itself to your lawyer.</p>",
+    "links": [
+      {
+        "href": "/resources/guides/special-purpose-vouchers",
+        "label": "Special Purpose Vouchers",
+        "note": "How FUP works, and which other vouchers need a referral."
+      },
+      {
+        "href": "/resources/guides/criminal-records-and-housing",
+        "label": "Criminal Records and Housing",
+        "note": "What housing authorities and landlords can look at, and how to answer."
+      },
+      {
+        "href": "/resources/guides/how-to-appeal-housing-denial",
+        "label": "How to Appeal a Housing Denial",
+        "note": "What to do if a housing authority says no."
+      },
+      {
+        "href": "/resources/guides/emergency-housing-tonight",
+        "label": "I Need Housing Tonight",
+        "note": "Where to call if you have nowhere to sleep."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-family",
+        "label": "HUD: Family Unification Program (FUP), with the list of housing authorities that have it"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/PIH/documents/FUP-Fact-Sheet.pdf",
+        "label": "HUD: FUP Fact Sheet (who qualifies and how referrals work)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/PIH/documents/FUP-FAQs.pdf",
+        "label": "HUD: FUP Questions and Answers (waiting lists, staying eligible)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/PIH_2025-08.pdf",
+        "label": "HUD Notice PIH 2025-08: 120-day search term and extensions for FUP vouchers"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapIV-partE-sec671.htm",
+        "label": "42 U.S.C. 671(a)(15): Reasonable efforts (GovInfo)"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapIV-partE-sec675.htm",
+        "label": "42 U.S.C. 675(1): What a case plan must include (GovInfo)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.553",
+        "label": "24 CFR 982.553: Criminal records and vouchers (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-960.204",
+        "label": "24 CFR 960.204: Criminal records and public housing (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.402",
+        "label": "24 CFR 982.402: Bedroom size, including children in foster care (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: Voucher term and extensions (eCFR)"
+      }
+    ]
+  },
+  "es": {
+    "question": "Protección de menores (CPS) se llevó a mis hijos y necesito vivienda para recuperarlos. Tengo un delito menor reciente y mi trabajador de caso no me ayuda. ¿Qué puedo pedir?",
+    "title": "¿Necesita vivienda para recuperar a sus hijos?",
+    "description": "Si la falta de vivienda impide que sus hijos vuelvan a casa, pida una referencia a un cupón FUP. A quién pedirla, qué escribir y sus antecedentes.",
+    "h1": "Necesito vivienda para que CPS me devuelva a mis hijos. ¿Qué ayuda puedo pedir?",
+    "crumb": "Vivienda y caso de CPS",
+    "asked": "diciembre de 2026",
+    "updated": "23 de diciembre de 2026",
+    "short_answer": "Pida por escrito a la agencia de protección de menores que lo refiera a un cupón del Programa de Unificación Familiar (FUP). Es un cupón de Sección 8 para familias cuya vivienda es una razón principal por la que sus hijos no pueden volver a casa. Para recibirlo necesita que la agencia lo refiera. Un delito menor no lo descarta automáticamente.",
+    "body_html": "<h2>El cupón que debe pedir</h2>\n<p>FUP es para familias en las que la falta de vivienda adecuada es un factor principal para que los niños entren en cuidado temporal (<em>foster care</em>) o para que se demore su regreso. Puede contar no tener hogar o vivir en un lugar hacinado o en malas condiciones. El cupón FUP para familias no tiene límite de tiempo.</p>\n<ul>\n<li><strong>La agencia de protección de menores tiene que certificar que usted califica y referirlo.</strong> Después, la autoridad de vivienda revisa sus ingresos y antecedentes.</li>\n<li><strong>No todas las autoridades de vivienda tienen FUP.</strong> La página de FUP de HUD tiene un enlace a la lista. Llame y pregunte quién en protección de menores les manda las referencias.</li>\n<li><strong>Una lista de espera cerrada no debería frenar la referencia.</strong> HUD indica a las autoridades de vivienda que reabran la lista para las familias de FUP. Aun así, quizá tenga que esperar.</li>\n<li><strong>Tiene más tiempo para buscar.</strong> El cupón FUP dura al menos 120 días, y la autoridad de vivienda debe aprobar su primera extensión si la pide antes de que venza.</li>\n</ul>\n<p>Pídalo ya. Tiene que seguir calificando cuando firme el contrato de renta.</p>\n<h2>A quién pedirle y qué pedir</h2>\n<ol>\n<li><strong>A su trabajador de caso:</strong> una referencia a FUP y que la vivienda quede escrita en su plan del caso. La ley federal dice que ese plan debe incluir servicios para los padres que mejoren las condiciones del hogar y ayuden a que los niños regresen (42 U.S.C. 675(1)(B)). Pregunte también si hay dinero para el depósito o el primer mes de renta.</li>\n<li><strong>Al supervisor del trabajador de caso,</strong> si no le responden. Después, pregunte por la oficina de quejas o el <em>ombudsman</em> de la agencia.</li>\n<li><strong>A su abogado del caso:</strong> pídale que hable de la vivienda con el juez. La ley federal pide \"esfuerzos razonables\" para que el niño pueda volver a casa de forma segura (42 U.S.C. 671(a)(15)). La salud y la seguridad del niño van primero, y una corte puede eximir a la agencia de esos esfuerzos en algunos casos graves. No es una promesa de apartamento. Si no tiene abogado, pregunte en la secretaría de la corte cómo solicitar uno.</li>\n</ol>\n<h2>Qué escribir</h2>\n<blockquote><p>\"Necesito una vivienda estable para que mis hijos vuelvan a casa. Por favor: (1) agreguen la vivienda a mi plan del caso, (2) refiéranme a la autoridad de vivienda para un cupón del Programa de Unificación Familiar (FUP) y (3) díganme qué otra ayuda de vivienda pueden ofrecer. Si no van a hacer la referencia, díganme por escrito la razón. Envío copia a su supervisor y a mi abogado.\"</p></blockquote>\n<h2>Qué cambian sus antecedentes</h2>\n<p>Por antecedentes penales o de drogas, HUD obliga a las autoridades de vivienda a decir que no solo si alguien del hogar (24 CFR 982.553 y 960.204):</p>\n<ul>\n<li>Tiene que registrarse de por vida como delincuente sexual.</li>\n<li>Fue condenado por fabricar metanfetamina en una vivienda con ayuda federal.</li>\n<li>Fue desalojado de una vivienda con ayuda federal por actividad de drogas en los últimos tres años, con excepciones como haber terminado un programa de rehabilitación aprobado.</li>\n<li>Usa drogas ilegales ahora, o la autoridad de vivienda tiene buenas razones para creer que su uso de drogas o alcohol puede poner en riesgo a otros residentes.</li>\n</ul>\n<p>Fuera de eso, depende de la política local. La autoridad de vivienda todavía puede decirle que no por delitos recientes de drogas, de violencia o que afecten la seguridad. Antes de negarle la ayuda por sus antecedentes, debe darle una copia y la oportunidad de disputarlos. Diga la verdad en la solicitud y adjunte pruebas de lo que ha cambiado, como clases terminadas o una carta de un consejero.</p>\n<h2>Las recámaras y una aprobación anterior</h2>\n<p><strong>Sus hijos cuentan.</strong> Para un cupón, un niño que está temporalmente en <em>foster care</em> es parte de su familia cuando la autoridad de vivienda decide cuántas recámaras le tocan (24 CFR 982.402(b)(4)). Póngalos en cada solicitud y explique dónde están.</p>\n<p><strong>¿Ya lo habían aprobado para un cupón?</strong> Los cupones vencen si no se usan a tiempo, así que no dé por hecho que sigue vigente. Pida por escrito a la autoridad de vivienda que le diga cuál es su estado. Quizá tenga que solicitar otra vez.</p>\n<p>Esta página trata solo de vivienda. Las preguntas sobre el caso son para su abogado.</p>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/cupones-de-proposito-especial",
+        "label": "Cupones de propósito especial",
+        "note": "Cómo funciona FUP y qué otros cupones necesitan una referencia."
+      },
+      {
+        "href": "/es/recursos/guias/antecedentes-penales-y-vivienda",
+        "label": "Antecedentes penales y vivienda",
+        "note": "Qué pueden revisar las autoridades de vivienda y los dueños, y cómo responder."
+      },
+      {
+        "href": "/es/recursos/guias/como-apelar-negacion-vivienda",
+        "label": "Cómo apelar una negación de vivienda",
+        "note": "Qué hacer si la autoridad de vivienda le dice que no."
+      },
+      {
+        "href": "/es/recursos/guias/necesito-vivienda-esta-noche",
+        "label": "Necesito vivienda esta noche",
+        "note": "A dónde llamar si no tiene dónde dormir."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-family",
+        "label": "HUD: Programa de Unificación Familiar (FUP), con la lista de autoridades de vivienda que lo tienen (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/PIH/documents/FUP-Fact-Sheet.pdf",
+        "label": "HUD: hoja informativa de FUP (quién califica y cómo funcionan las referencias) (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/PIH/documents/FUP-FAQs.pdf",
+        "label": "HUD: preguntas y respuestas sobre FUP (listas de espera y cómo seguir calificando) (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/OCHCO/documents/PIH_2025-08.pdf",
+        "label": "Aviso PIH 2025-08 de HUD: plazo de 120 días y extensiones para cupones FUP (en inglés)"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapIV-partE-sec671.htm",
+        "label": "42 U.S.C. 671(a)(15): esfuerzos razonables (GovInfo) (en inglés)"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapIV-partE-sec675.htm",
+        "label": "42 U.S.C. 675(1): qué debe incluir el plan del caso (GovInfo) (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.553",
+        "label": "24 CFR 982.553: antecedentes penales y cupones (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-960.204",
+        "label": "24 CFR 960.204: antecedentes penales y vivienda pública (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.402",
+        "label": "24 CFR 982.402: número de recámaras, incluidos los niños en cuidado temporal (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: plazo y extensiones del cupón (eCFR, en inglés)"
+      }
+    ]
+  }
+}
