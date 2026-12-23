@@ -4,7 +4,8 @@
   "name": "Chicago Housing Authority (CHA)",
   "short_name": "CHA",
   "title_name": "Chicago Housing Authority",
-  "meta_title": "Chicago Housing Authority Phone Number & Section 8 Waitlist",
+  "meta_title": "Chicago Housing Authority Waiting List Open? (Dec 2026)",
+  "meta_description": "Chicago Housing Authority: Section 8 voucher list closed; public housing and project-based lists open (checked Dec 23, 2026). Phone 312-742-8500, how to ap",
   "city": "Chicago",
   "state": "IL",
   "serves": "the City of Chicago, Illinois",
@@ -14,7 +15,7 @@
   "city_slug": "chicago",
   "state_slug": "illinois",
   "updated": "December 23, 2026",
-  "intro": "The Chicago Housing Authority (CHA) is the public housing authority (PHA) that administers Section 8 Housing Choice Vouchers, Project-Based Vouchers, and public housing for the City of Chicago. It is the second-largest housing authority in the country. This page summarizes CHA's current waiting-list status, contact information, and how to apply, and links to the official CHA site for anything time-sensitive.",
+  "intro": "The Chicago Housing Authority's Section 8 voucher list is closed, but its public housing and project-based lists are open and take applications online at any time (checked December 23, 2026). CHA's phone number is 312-742-8500. CHA is the public housing authority (PHA) that administers Section 8 Housing Choice Vouchers, Project-Based Vouchers, and public housing for the City of Chicago. It is the second-largest housing authority in the country. Below: each list in CHA's own words, who to call, and how to apply.",
   "programs": [
     "Housing Choice Voucher (Section 8)",
     "Project-Based Vouchers (PBV)",
@@ -74,10 +75,11 @@
     }
   ],
   "es": {
-    "meta_title": "Chicago Housing Authority: teléfono y lista de Sección 8",
+    "meta_title": "Chicago Housing Authority: ¿lista abierta? (dic. 2026)",
     "serves": "la ciudad de Chicago, Illinois",
+    "meta_description": "Chicago Housing Authority: Sección 8 cerrada; vivienda pública y listas por proyecto abiertas (23 de dic. de 2026). Teléfono 312-742-8500, cómo solicitar.",
     "updated": "23 de diciembre de 2026",
-    "intro": "La Autoridad de Vivienda de Chicago (CHA) es la autoridad pública de vivienda (PHA) que administra los Housing Choice Vouchers de la Sección 8, los Vales Basados en Proyectos y la vivienda pública para la ciudad de Chicago. Es la segunda autoridad de vivienda más grande del país. Esta página resume el estado actual de la lista de espera de CHA, su información de contacto y cómo solicitar, y enlaza al sitio oficial de CHA para cualquier asunto urgente.",
+    "intro": "La lista de vales de la Sección 8 de la Chicago Housing Authority está cerrada, pero sus listas de vivienda pública y de vales basados en proyectos están abiertas y reciben solicitudes en línea en cualquier momento (consultado el 23 de diciembre de 2026). El teléfono de CHA es el 312-742-8500. CHA, la Autoridad de Vivienda de Chicago, es la autoridad pública de vivienda (PHA) que administra los Housing Choice Vouchers de la Sección 8, los Vales Basados en Proyectos y la vivienda pública para la ciudad de Chicago. Es la segunda autoridad de vivienda más grande del país. Abajo está cada lista en palabras de CHA, a quién llamar y cómo solicitar.",
     "programs": [
       "Housing Choice Voucher (Sección 8)",
       "Vales Basados en Proyectos (PBV)",

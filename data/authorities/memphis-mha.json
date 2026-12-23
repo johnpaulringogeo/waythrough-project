@@ -5,6 +5,8 @@
   "schema_name": "Memphis Housing Authority",
   "short_name": "MHA",
   "title_name": "Memphis Housing Authority",
+  "meta_title": "Memphis Housing Authority Waiting List Open? (Dec 2026)",
+  "meta_description": "Memphis Housing Authority (checked Dec 23, 2026): Section 8 list closed; five senior public housing lists open. Properties, phone numbers, how to apply.",
   "city": "Memphis",
   "state": "TN",
   "serves": "Memphis and Shelby County, Tennessee",
@@ -14,7 +16,7 @@
   "city_slug": "memphis",
   "state_slug": "tennessee",
   "updated": "December 23, 2026",
-  "intro": "The Memphis Housing Authority is the public housing agency for Memphis, and HUD lists it as PHA TN001 with a program type of Combined, meaning it runs both Housing Choice Vouchers and traditional public housing. If you came here looking for a Shelby County housing authority, the key thing to know is that HUD's current Tennessee list contains no separate Shelby County agency, and MHA's own materials describe serving \"over 26,000 low-income families and individuals\" across Memphis and Shelby County. This page covers what MHA's own pages say about each waiting list, which is not the same answer for vouchers and for public housing, the phone numbers that appear on its site rather than in HUD's directory, and the six-month rule that quietly removes people from the public housing list.",
+  "intro": "The Memphis Housing Authority's Section 8 voucher list is closed, but its public housing lists at five senior properties are open (checked December 23, 2026). MHA is the public housing agency for Memphis, and HUD lists it as PHA TN001 with a program type of Combined, meaning it runs both Housing Choice Vouchers and traditional public housing. If you came here looking for a Shelby County housing authority, HUD's current Tennessee list contains no separate Shelby County agency, and MHA's own materials describe serving \"over 26,000 low-income families and individuals\" across Memphis and Shelby County. This page covers what MHA's own pages say about each waiting list, which is not the same answer for vouchers and for public housing, the phone numbers that appear on its site rather than in HUD's directory, and the six-month rule that quietly removes people from the public housing list.",
   "programs": [
     "Housing Choice Voucher (Section 8)",
     "Public Housing at MHA managed and privately managed properties",
@@ -136,8 +138,10 @@
   ],
   "es": {
     "serves": "Memphis y el condado de Shelby, Tennessee",
+    "meta_title": "Memphis Housing Authority: ¿lista abierta? (dic. 2026)",
+    "meta_description": "Memphis Housing Authority (23 de dic. de 2026): Sección 8 cerrada; cinco listas de vivienda pública para mayores abiertas. Teléfonos y cómo solicitar.",
     "updated": "23 de diciembre de 2026",
-    "intro": "La Memphis Housing Authority es la agencia de vivienda pública de Memphis, y HUD la registra como la PHA TN001 con un tipo de programa \"Combined\", es decir que administra tanto los vales de la Sección 8 como la vivienda pública tradicional. Si usted llegó aquí buscando una autoridad de vivienda del condado de Shelby, lo más importante que debe saber es que la lista actual de HUD para Tennessee no contiene ninguna agencia aparte del condado de Shelby, y que los propios materiales de MHA describen que sirve a \"over 26,000 low-income families and individuals\" (más de 26,000 familias e individuos de bajos ingresos) en Memphis y el condado de Shelby. Esta página explica qué dicen las propias páginas de MHA sobre cada lista de espera, que no es la misma respuesta para los vales y para la vivienda pública, los números de teléfono que aparecen en su sitio y no en el directorio de HUD, y la regla de los seis meses que elimina discretamente a las personas de la lista de vivienda pública.",
+    "intro": "La lista de vales de la Sección 8 de la Memphis Housing Authority está cerrada, pero sus listas de vivienda pública en cinco propiedades para personas mayores están abiertas (verificado el 23 de diciembre de 2026). MHA es la agencia de vivienda pública de Memphis, y HUD la registra como la PHA TN001 con un tipo de programa \"Combined\", es decir que administra tanto los vales de la Sección 8 como la vivienda pública tradicional. Si usted llegó aquí buscando una autoridad de vivienda del condado de Shelby, la lista actual de HUD para Tennessee no contiene ninguna agencia aparte del condado de Shelby, y los propios materiales de MHA describen que sirve a \"over 26,000 low-income families and individuals\" (más de 26,000 familias e individuos de bajos ingresos) en Memphis y el condado de Shelby. Esta página explica qué dicen las propias páginas de MHA sobre cada lista de espera, que no es la misma respuesta para los vales y para la vivienda pública, los números de teléfono que aparecen en su sitio y no en el directorio de HUD, y la regla de los seis meses que elimina discretamente a las personas de la lista de vivienda pública.",
     "programs": [
       "Housing Choice Voucher (Sección 8)",
       "Vivienda pública en propiedades administradas por MHA y por administradores privados",
