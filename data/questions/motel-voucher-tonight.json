@@ -1,0 +1,153 @@
+{
+  "slug": "motel-voucher-tonight",
+  "es_slug": "vale-de-motel-para-esta-noche",
+  "topic": "crisis",
+  "order": 5,
+  "related": [
+    "locked-out-not-on-lease",
+    "place-to-stay-while-waiting-for-section-8",
+    "homeless-in-a-shelter-with-no-income"
+  ],
+  "en": {
+    "question": "My partner keeps putting me out and won't let me take my things. How do I get a motel voucher for tonight?",
+    "title": "How to Get a Motel Voucher Tonight",
+    "description": "Need a motel voucher tonight? Call 211 first. Who else to call, what to say, what to do if a partner put you out, and how to get your things back safely.",
+    "h1": "My partner put me out. How do I get a motel voucher tonight?",
+    "crumb": "Motel voucher tonight",
+    "short_answer": "Call 211 now and say you have nowhere to sleep tonight. Ask about motel vouchers, shelter beds and warming centers. If your partner is keeping your things or you're afraid of them, also call the National Domestic Violence Hotline at 1-800-799-7233 or text START to 88788. If you're in danger, call 911.",
+    "body_html": "<h2>In the next hour</h2>\n<ol>\n<li><strong>Call 211.</strong> It's free and open 24 hours a day. Ask which places have motel vouchers or a bed right now, and where to go tonight.</li>\n<li><strong>Call local charities yourself.</strong> Try the Salvation Army, Catholic Charities and St. Vincent de Paul. Not every office has motel money, so ask who does.</li>\n<li><strong>Call county social services</strong> if it's open. If you have children with you, ask about emergency help through TANF. Each state decides what it covers.</li>\n<li><strong>If everything is closed,</strong> call the police non-emergency line and ask where you can wait somewhere warm. If you're sick or hurt, go to the emergency room and ask for the social worker.</li>\n</ol>\n<h2>What to expect</h2>\n<p>There's no national motel voucher you can sign up for. A local agency or shelter pays for the room, usually for a short stay, and only while it has money. Many save vouchers for families, bad weather or nights when shelters are full. HUD's shelter grants, for example, can pay for a motel only when no appropriate shelter is available (24 CFR 576.102). So ask for any safe bed, not only a motel.</p>\n<h2>What to say</h2>\n<blockquote><p>\"I have nowhere to sleep tonight. My partner put me out and I can't get my things. Do you have a motel voucher or a bed tonight? If not, who does, and can you call them with me?\"</p></blockquote>\n<h2>If your partner is putting you out</h2>\n<p>Being put out over and over, or having your belongings kept from you, can be part of abuse. You can call the hotline even if you're not sure that's what this is. Ask for a local program that has a bed tonight, and ask if it can pay for a motel if it's full. These programs are separate from regular shelters and may have space or money when others don't.</p>\n<h2>Getting your things</h2>\n<ul>\n<li><strong>Ask police for a civil standby.</strong> An officer stays while you pick up what you need. Albuquerque police, for example, allow about 15 minutes for things like clothes, medicine and ID, and you don't need a restraining order. Other departments have their own rules.</li>\n<li><strong>Wait nearby until the officer arrives.</strong> If you're afraid of your partner, talk to the hotline before you go back.</li>\n<li><strong>Take ID, medicine, keys, bank cards and your phone charger first.</strong></li>\n<li><strong>If you lived there,</strong> your partner may not be allowed to lock you out without going to court, even if your name isn't on the lease. It depends on your state. See <a href=\"/resources/questions/locked-out-not-on-lease\">locked out when you're not on the lease</a>.</li>\n</ul>\n<h2>Tomorrow</h2>\n<ul>\n<li>Ask 211 or the shelter for a <strong>coordinated entry</strong> assessment. That's how most areas match people with housing programs.</li>\n<li>If you can't get your ID back, start replacing it. Our <a href=\"/resources/guides/document-checklist\">document checklist</a> shows what housing programs ask for.</li>\n</ul>\n<h2>Watch out for fake vouchers</h2>\n<p>A real program won't ask you for a fee, a gift card or your bank login. If someone does, hang up and call 211.</p>",
+    "links": [
+      {
+        "href": "/resources/guides/emergency-housing-tonight",
+        "label": "I Need Housing Tonight",
+        "note": "The full list for tonight, including options for families and veterans."
+      },
+      {
+        "href": "/resources/emergency-housing",
+        "label": "Emergency Housing",
+        "note": "Shelter, transitional housing and rapid rehousing, explained."
+      },
+      {
+        "href": "/resources/guides/rental-scams",
+        "label": "Rental Scams",
+        "note": "How to spot people who want money for housing help that isn't real."
+      }
+    ],
+    "official": {
+      "url": "https://www.hud.gov/findshelter",
+      "label": "HUD Find Shelter",
+      "note": "Search by location for shelters, food and health clinics."
+    },
+    "sources": [
+      {
+        "url": "https://www.211.org/about-us/your-local-211",
+        "label": "211: Find your local 211, open 24/7"
+      },
+      {
+        "url": "https://www.thehotline.org/get-help/",
+        "label": "National Domestic Violence Hotline: Call, text or chat"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-576.102",
+        "label": "24 CFR 576.102: When HUD shelter grants can pay for a motel voucher (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-578.7",
+        "label": "24 CFR 578.7: Coordinated assessment (coordinated entry) (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-45/section-260.31",
+        "label": "45 CFR 260.31: Short-term crisis benefits under TANF (eCFR)"
+      },
+      {
+        "url": "https://www.catholiccharitiesusa.org/about-us/find-a-local-agency/",
+        "label": "Catholic Charities USA: Find a local agency"
+      },
+      {
+        "url": "https://ssvpusa.org/assistance-services/",
+        "label": "Society of St. Vincent de Paul: Emergency help"
+      },
+      {
+        "url": "https://www.cabq.gov/police/crime-prevention-safety/domestic-violence/obtaining-your-belongings-with-law-enforcement-assistance",
+        "label": "City of Albuquerque: Getting your belongings with police present (one city's example)"
+      },
+      {
+        "url": "https://consumer.ftc.gov/articles/rental-listing-scams",
+        "label": "Federal Trade Commission: Rental scams and gift card payments"
+      }
+    ],
+    "asked": "December 2026",
+    "updated": "December 23, 2026"
+  },
+  "es": {
+    "question": "Mi pareja me echa de la casa una y otra vez y no me deja sacar mis cosas. ¿Cómo consigo un vale de motel para esta noche?",
+    "title": "Cómo conseguir un vale de motel esta noche",
+    "description": "¿Necesita un vale de motel esta noche? Llame primero al 211. A quién más llamar, qué decir, qué hacer si su pareja lo echó y cómo sacar sus cosas.",
+    "h1": "Mi pareja me echó de la casa. ¿Cómo consigo un vale de motel esta noche?",
+    "crumb": "Vale de motel",
+    "short_answer": "Llame ahora al 211 y diga que no tiene dónde dormir esta noche. Pregunte por vales de motel, camas en refugios y centros para protegerse del frío. Si su pareja no le entrega sus cosas o usted le tiene miedo, llame también a la Línea Nacional contra la Violencia Doméstica al 1-800-799-7233 o envíe la palabra START por mensaje de texto al 88788. Si está en peligro, llame al 911.",
+    "body_html": "<h2>En la próxima hora</h2>\n<ol>\n<li><strong>Llame al 211.</strong> Es gratis y atiende las 24 horas. Pregunte qué lugares tienen vales de motel o una cama en este momento, y adónde ir esta noche.</li>\n<li><strong>Llame usted mismo a las organizaciones locales.</strong> Pruebe con el Salvation Army, Catholic Charities (Caridades Católicas) y St. Vincent de Paul (San Vicente de Paúl). No todas las oficinas tienen dinero para motel, así que pregunte quién sí tiene.</li>\n<li><strong>Llame a servicios sociales del condado</strong> si está abierto. Si tiene niños con usted, pregunte por la ayuda de emergencia de TANF. Cada estado decide qué cubre.</li>\n<li><strong>Si todo está cerrado,</strong> llame a la línea de la policía que no es de emergencia y pregunte dónde puede esperar bajo techo y sin frío. Si está enfermo o herido, vaya a la sala de emergencias y pida hablar con el trabajador social.</li>\n</ol>\n<h2>Qué puede esperar</h2>\n<p>No existe un vale de motel nacional que se pueda solicitar. Una agencia o un refugio local paga el cuarto, casi siempre por pocos días y solo mientras tenga dinero. Muchos guardan los vales para familias, para el mal tiempo o para las noches en que los refugios están llenos. Por ejemplo, los fondos de HUD para refugios pueden pagar un motel solo cuando no hay un refugio adecuado disponible (24 CFR 576.102). Por eso, pida cualquier cama segura, no solo un motel.</p>\n<h2>Qué decir</h2>\n<blockquote><p>\"No tengo dónde dormir esta noche. Mi pareja me echó y no puedo sacar mis cosas. ¿Tienen un vale de motel o una cama para hoy? Si no, ¿quién tiene, y pueden llamar conmigo?\"</p></blockquote>\n<h2>Si su pareja lo está echando</h2>\n<p>Que lo echen una y otra vez, o que no le entreguen sus pertenencias, puede ser parte del abuso. Puede llamar a la línea aunque no esté seguro de que sea eso. Pida un programa local que tenga una cama esta noche y pregunte si pueden pagar un motel en caso de estar llenos. Estos programas son aparte de los refugios comunes y a veces tienen espacio o dinero cuando los demás no.</p>\n<h2>Cómo sacar sus cosas</h2>\n<ul>\n<li><strong>Pida a la policía que lo acompañe</strong> (en inglés, <em>civil standby</em>). Un oficial se queda mientras usted recoge lo necesario. La policía de Albuquerque, por ejemplo, permite unos 15 minutos para cosas como ropa, medicinas e identificación, y no exige una orden de protección. Otros departamentos tienen sus propias reglas.</li>\n<li><strong>Espere cerca hasta que llegue el oficial.</strong> Si le tiene miedo a su pareja, hable con la línea antes de regresar.</li>\n<li><strong>Saque primero la identificación, las medicinas, las llaves, las tarjetas del banco y el cargador del teléfono.</strong></li>\n<li><strong>Si usted vivía allí,</strong> quizá su pareja no pueda dejarlo fuera sin ir a la corte, aunque su nombre no esté en el contrato. Depende del estado. Vea <a href=\"/es/recursos/preguntas/me-sacaron-sin-estar-en-el-contrato\">qué hacer si lo sacaron sin estar en el contrato</a>.</li>\n</ul>\n<h2>Mañana</h2>\n<ul>\n<li>Pida al 211 o al refugio una evaluación de <strong>entrada coordinada</strong> (<em>coordinated entry</em>). Así es como la mayoría de las zonas conectan a la gente con programas de vivienda.</li>\n<li>Si no puede recuperar su identificación, empiece a reponerla. Nuestra <a href=\"/es/recursos/guias/lista-documentos\">lista de documentos</a> muestra lo que piden los programas de vivienda.</li>\n</ul>\n<h2>Cuidado con los vales falsos</h2>\n<p>Un programa de verdad no le pide una cuota, una tarjeta de regalo ni la clave de su banco. Si alguien se la pide, cuelgue y llame al 211.</p>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/necesito-vivienda-esta-noche",
+        "label": "Necesito vivienda esta noche",
+        "note": "La lista completa para esta noche, con opciones para familias y veteranos."
+      },
+      {
+        "href": "/es/recursos/vivienda-de-emergencia",
+        "label": "Vivienda de emergencia",
+        "note": "Refugios, vivienda de transición y realojamiento rápido, explicados."
+      },
+      {
+        "href": "/es/recursos/guias/estafas-de-alquiler",
+        "label": "Estafas de alquiler",
+        "note": "Cómo reconocer a quien cobra por una ayuda de vivienda que no existe."
+      }
+    ],
+    "official": {
+      "url": "https://www.hud.gov/findshelter",
+      "label": "Buscador de refugios de HUD (Find Shelter)",
+      "note": "Busque por ubicación refugios, comida y clínicas. En inglés."
+    },
+    "sources": [
+      {
+        "url": "https://www.211.org/about-us/your-local-211",
+        "label": "211: encuentre su 211 local, abierto las 24 horas (en inglés)"
+      },
+      {
+        "url": "https://www.thehotline.org/get-help/",
+        "label": "Línea Nacional contra la Violencia Doméstica: llame, escriba o chatee (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-576.102",
+        "label": "24 CFR 576.102: cuándo los fondos de HUD para refugios pueden pagar un vale de motel (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-578.7",
+        "label": "24 CFR 578.7: evaluación coordinada o entrada coordinada (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-45/section-260.31",
+        "label": "45 CFR 260.31: ayuda de corto plazo para crisis bajo TANF (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.catholiccharitiesusa.org/about-us/find-a-local-agency/",
+        "label": "Catholic Charities USA: busque una agencia local (en inglés)"
+      },
+      {
+        "url": "https://ssvpusa.org/assistance-services/",
+        "label": "Sociedad de San Vicente de Paúl: ayuda de emergencia (en inglés)"
+      },
+      {
+        "url": "https://www.cabq.gov/police/crime-prevention-safety/domestic-violence/obtaining-your-belongings-with-law-enforcement-assistance",
+        "label": "Ciudad de Albuquerque: cómo recoger sus pertenencias con la policía presente (ejemplo de una ciudad; en inglés)"
+      },
+      {
+        "url": "https://consumer.ftc.gov/articles/rental-listing-scams",
+        "label": "Comisión Federal de Comercio: estafas de alquiler y pagos con tarjetas de regalo (en inglés)"
+      }
+    ],
+    "asked": "diciembre de 2026",
+    "updated": "23 de diciembre de 2026"
+  }
+}

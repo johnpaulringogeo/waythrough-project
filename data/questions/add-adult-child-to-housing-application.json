@@ -1,0 +1,135 @@
+{
+  "slug": "add-adult-child-to-housing-application",
+  "es_slug": "agregar-hijo-adulto-a-solicitud-de-vivienda",
+  "topic": "applying",
+  "order": 55,
+  "related": [
+    "apply-for-housing-without-a-bank-account",
+    "roommate-not-on-section-8-voucher",
+    "housing-application-denied-no-reason"
+  ],
+  "en": {
+    "question": "I already applied for an apartment with a nonprofit that runs low-income housing. Can I add my adult son, who works, to my application?",
+    "title": "Add an Adult Child to a Housing Application?",
+    "description": "Yes, you can usually add an adult son or daughter before you're housed. How their income counts, what they have to sign, and a note to copy.",
+    "h1": "Can I add my adult son to a housing application I already sent in?",
+    "crumb": "Adding an adult child",
+    "short_answer": "Usually yes, if you haven't been housed yet. Tell the housing provider in writing. His income will probably count, you may need a bigger apartment, and he'll have to pass the same checks and sign the same forms. Ask first whether adding him changes your place on the waitlist.",
+    "body_html": "<h2>What changes when you add him</h2>\n<ul>\n<li><strong>Income.</strong> In HUD programs, income from everyone 18 and older counts (24 CFR 5.609). Tax credit buildings figure income much the same way.</li>\n<li><strong>Income limit.</strong> Limits are usually higher for a bigger household. Your income and his together still have to be under the limit for the new size. Do that math before you add him.</li>\n<li><strong>Apartment size.</strong> Two adults may need another bedroom, and that can mean a different or longer waitlist.</li>\n<li><strong>Screening.</strong> Expect a background check on him, and maybe credit and rental history.</li>\n<li><strong>Signatures.</strong> In HUD programs, each adult has to sign a consent form so income can be checked (24 CFR 5.230).</li>\n</ul>\n<h2>If he's a full-time student</h2>\n<p>In HUD programs, if he's your dependent and a full-time student, most of his pay may not count. Under HUD's current rule, only about the first $500 a year does ($525 in 2027). Some offices haven't switched to the newer amounts yet, so ask which figure they use. Tax credit buildings also have their own student rules.</p>\n<h2>Will you lose your place in line?</h2>\n<p>It depends on the provider. In HUD-assisted apartment buildings, the owner has to update your entry and decide what size unit you need. The owner's written policy decides whether you keep your original date (HUD Handbook 4350.3, paragraph 4-19). Nonprofits and tax credit buildings set their own process. Ask before you make the change official.</p>\n<h2>What to do now</h2>\n<ol>\n<li><strong>Call the property</strong> where you applied and ask how to report a change in household. Many nonprofits take applications building by building, so contact each one you applied to.</li>\n<li><strong>Ask for the income limit</strong> for your new household size.</li>\n<li><strong>Send the change in writing</strong> and keep a copy with the date.</li>\n<li><strong>Gather his papers:</strong> ID, Social Security number, recent pay stubs and past addresses.</li>\n<li><strong>Update every other waitlist you're on.</strong></li>\n</ol>\n<h2>What to write</h2>\n<blockquote><p>\"I applied on [date] under the name [name], application number [number]. I would like to add my son, [name], to my household. He is [age] and works at [job], earning about $[amount] a month. Before you make this change, please tell me: Are we still under the income limit? What size apartment would we need? Do I keep my place on the waitlist? What forms does he need to sign?\"</p></blockquote>\n<h2>If he won't really live there</h2>\n<p>Don't list him. If he will live there, don't leave him off. Every application asks you to confirm that it's true. A housing authority can deny you, or end your help later, for fraud in a federal housing program (24 CFR 982.552(c)(1)(iv)).</p>\n<h2>If you already have your apartment</h2>\n<p>Get approval before he moves in. With a voucher, you must ask the housing authority to approve any added family member, except a child who joins by birth, adoption or court-awarded custody, which you report promptly (24 CFR 982.551(h)(2)). Your landlord usually has to agree too, so check your lease.</p>",
+    "links": [
+      {
+        "href": "/resources/guides/section-8-income-limits",
+        "label": "Section 8 Income Limits",
+        "note": "How limits change with household size and where to look yours up."
+      },
+      {
+        "href": "/resources/guides/how-to-find-lihtc-housing",
+        "label": "How to Find Tax Credit Housing",
+        "note": "Many nonprofit buildings use tax credits. How they work and how to apply."
+      },
+      {
+        "href": "/resources/guides/document-checklist",
+        "label": "Document Checklist",
+        "note": "The papers each adult in the household will need."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.609",
+        "label": "24 CFR 5.609: Whose income counts, and the student exclusion (b)(14) (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.230",
+        "label": "24 CFR 5.230: Consent forms for members 18 and older (eCFR)"
+      },
+      {
+        "url": "https://adfa.arkansas.gov/wp-content/uploads/2024/12/2026-HUD-Inflation-Adjusted-Values-Table-1_-Effective-January-1-2026.pdf",
+        "label": "HUD: 2026 inflation-adjusted values, including the $500 student figure (posted by the Arkansas Development Finance Authority)"
+      },
+      {
+        "url": "https://secure.in.gov/ihcda/files/RED-Notice-26-34-2027-Annual-Inflationary-Adjustments-and-Passbook-Rate.pdf",
+        "label": "Indiana Housing and Community Development Authority: 2027 HUD amounts ($525)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c4hsgh.pdf",
+        "label": "HUD Handbook 4350.3, Chapter 4 (paragraph 4-19: updating waiting list information)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-26/section-1.42-5",
+        "label": "26 CFR 1.42-5: How tax credit buildings figure tenant income (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.551",
+        "label": "24 CFR 982.551: Voucher family obligations (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.552",
+        "label": "24 CFR 982.552: Reasons a housing authority can deny or end help (eCFR)"
+      }
+    ],
+    "asked": "December 2026",
+    "updated": "December 23, 2026"
+  },
+  "es": {
+    "question": "Ya solicité un apartamento con una organización sin fines de lucro que tiene vivienda para personas de bajos ingresos. ¿Puedo agregar a mi hijo adulto, que trabaja, a mi solicitud?",
+    "title": "¿Agregar a un hijo adulto a la solicitud?",
+    "description": "Casi siempre puede agregar a un hijo adulto antes de recibir la vivienda. Cómo cuentan sus ingresos, qué tiene que firmar y una nota para enviar a la oficina.",
+    "h1": "¿Puedo agregar a mi hijo adulto a una solicitud de vivienda que ya envié?",
+    "crumb": "Agregar a un hijo adulto",
+    "short_answer": "Casi siempre sí, si todavía no le han dado la vivienda. Avise por escrito a quien administra la vivienda. Lo más probable es que cuenten los ingresos de su hijo, quizá necesiten un apartamento más grande, y él tendrá que pasar las mismas revisiones y firmar los mismos formularios. Pregunte primero si agregarlo cambia su lugar en la lista de espera.",
+    "body_html": "<h2>Qué cambia cuando lo agrega</h2>\n<ul>\n<li><strong>Ingresos.</strong> En los programas de HUD cuentan los ingresos de todas las personas de 18 años o más (24 CFR 5.609). Los edificios de crédito fiscal calculan los ingresos de forma muy parecida.</li>\n<li><strong>Límite de ingresos.</strong> El límite casi siempre es más alto para un hogar más grande. Aun así, lo que ganan los dos juntos tiene que estar por debajo del límite para el nuevo tamaño. Haga esa cuenta antes de agregarlo.</li>\n<li><strong>Tamaño del apartamento.</strong> Dos adultos quizá necesiten otro dormitorio, y eso puede significar una lista de espera distinta o más larga.</li>\n<li><strong>Revisión.</strong> Es probable que revisen los antecedentes de su hijo, y quizá su crédito y su historial de renta.</li>\n<li><strong>Firmas.</strong> En los programas de HUD, cada adulto tiene que firmar un formulario de consentimiento para que verifiquen los ingresos (24 CFR 5.230).</li>\n</ul>\n<h2>Si estudia a tiempo completo</h2>\n<p>En los programas de HUD, si es su dependiente y estudia a tiempo completo, quizá no cuente la mayor parte de su sueldo. Con la regla actual de HUD, solo cuentan unos $500 al año ($525 en 2027). Algunas oficinas todavía no usan las cifras nuevas, así que pregunte cuál usan. Los edificios de crédito fiscal también tienen sus propias reglas para estudiantes.</p>\n<h2>¿Perderá su lugar en la lista?</h2>\n<p>Depende de quien administra la vivienda. En los edificios de apartamentos con ayuda de HUD, el dueño tiene que actualizar sus datos y decidir qué tamaño de unidad necesita. La política escrita del dueño decide si usted conserva su fecha original (Manual de HUD 4350.3, párrafo 4-19). Las organizaciones sin fines de lucro y los edificios de crédito fiscal tienen su propio proceso. Pregunte antes de hacer oficial el cambio.</p>\n<h2>Qué hacer ahora</h2>\n<ol>\n<li><strong>Llame a la propiedad</strong> donde solicitó y pregunte cómo reportar un cambio en el hogar. Muchas organizaciones reciben las solicitudes edificio por edificio, así que comuníquese con cada uno.</li>\n<li><strong>Pregunte el límite de ingresos</strong> para el nuevo tamaño de su hogar.</li>\n<li><strong>Envíe el cambio por escrito</strong> y guarde una copia con la fecha.</li>\n<li><strong>Junte los papeles de su hijo:</strong> identificación, número de Seguro Social, talones de pago recientes y direcciones anteriores.</li>\n<li><strong>Actualice todas las demás listas de espera</strong> en las que esté.</li>\n</ol>\n<h2>Qué escribir</h2>\n<blockquote><p>\"Solicité el [fecha] a nombre de [nombre], número de solicitud [número]. Quiero agregar a mi hijo, [nombre], a mi hogar. Tiene [edad] años y trabaja en [trabajo], donde gana unos $[cantidad] al mes. Antes de hacer el cambio, por favor díganme: ¿Seguimos por debajo del límite de ingresos? ¿Qué tamaño de apartamento necesitaríamos? ¿Conservo mi lugar en la lista de espera? ¿Qué formularios tiene que firmar?\"</p></blockquote>\n<h2>Si en realidad no va a vivir allí</h2>\n<p>No lo ponga en la solicitud. Y si va a vivir allí, no lo deje fuera. Toda solicitud le pide confirmar que lo que dice es verdad. Una autoridad de vivienda puede negarle la ayuda, o quitársela después, por fraude en un programa federal de vivienda (24 CFR 982.552(c)(1)(iv)).</p>\n<h2>Si ya tiene su apartamento</h2>\n<p>Consiga la aprobación antes de que se mude con usted. Si tiene cupón, debe pedir a la autoridad de vivienda que apruebe a cualquier familiar que quiera agregar, salvo un niño que llega por nacimiento, adopción o custodia dada por la corte, que se reporta pronto (24 CFR 982.551(h)(2)). Casi siempre el dueño también tiene que estar de acuerdo, así que revise su contrato.</p>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/limites-ingreso-seccion-8",
+        "label": "Límites de ingreso de la Sección 8",
+        "note": "Cómo cambian según el tamaño del hogar y dónde buscar el suyo."
+      },
+      {
+        "href": "/es/recursos/guias/como-encontrar-vivienda-lihtc",
+        "label": "Cómo encontrar vivienda de crédito fiscal",
+        "note": "Muchos edificios sin fines de lucro usan créditos fiscales. Así funcionan."
+      },
+      {
+        "href": "/es/recursos/guias/lista-documentos",
+        "label": "Lista de documentos",
+        "note": "Los papeles que necesitará cada adulto del hogar."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.609",
+        "label": "24 CFR 5.609: qué ingresos cuentan y la exclusión para estudiantes (b)(14) (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.230",
+        "label": "24 CFR 5.230: formularios de consentimiento para mayores de 18 años (eCFR, en inglés)"
+      },
+      {
+        "url": "https://adfa.arkansas.gov/wp-content/uploads/2024/12/2026-HUD-Inflation-Adjusted-Values-Table-1_-Effective-January-1-2026.pdf",
+        "label": "HUD: cifras ajustadas por inflación de 2026, incluidos los $500 para estudiantes (publicadas por la agencia de vivienda de Arkansas; en inglés)"
+      },
+      {
+        "url": "https://secure.in.gov/ihcda/files/RED-Notice-26-34-2027-Annual-Inflationary-Adjustments-and-Passbook-Rate.pdf",
+        "label": "Autoridad de Vivienda de Indiana: cifras de HUD para 2027 ($525; en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/43503c4hsgh.pdf",
+        "label": "Manual de HUD 4350.3, capítulo 4 (párrafo 4-19: actualización de la lista de espera; en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-26/section-1.42-5",
+        "label": "26 CFR 1.42-5: cómo calculan los ingresos los edificios de crédito fiscal (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.551",
+        "label": "24 CFR 982.551: obligaciones de la familia con cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.552",
+        "label": "24 CFR 982.552: razones para negar o terminar la ayuda (eCFR, en inglés)"
+      }
+    ],
+    "asked": "diciembre de 2026",
+    "updated": "23 de diciembre de 2026"
+  }
+}

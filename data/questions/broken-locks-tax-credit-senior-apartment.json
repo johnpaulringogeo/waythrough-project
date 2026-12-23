@@ -1,0 +1,137 @@
+{
+  "slug": "broken-locks-tax-credit-senior-apartment",
+  "es_slug": "cerraduras-rotas-apartamento-para-mayores",
+  "topic": "repairs",
+  "order": 35,
+  "related": [
+    "no-heat-no-outdoor-lighting",
+    "unsafe-rental-told-it-passed-inspection",
+    "income-dropped-but-rent-went-up"
+  ],
+  "en": {
+    "question": "I'm a senior on Social Security in a tax credit building. My rent is more than 30% of my income and goes up every year. The building's entrance locks have been broken for weeks, even though I reported it in writing. What can I do?",
+    "title": "Senior Building: Broken Locks and Rising Rent",
+    "description": "Entrance locks broken for weeks in a tax credit senior building? Who to report it to, a letter to copy, and why your rent can be more than 30% of income.",
+    "h1": "The entrance locks in my senior building are broken and my rent keeps going up. What can I do?",
+    "crumb": "Broken locks, rising rent",
+    "short_answer": "Report the locks again in writing to the manager and the owner, then to local code enforcement and your state's housing finance agency, which monitors tax credit buildings. The rent is a separate problem. In a tax credit building, the limit is based on area income, not yours, so paying more than 30% can be legal.",
+    "body_html": "<h2>Get the locks fixed</h2>\n<ol>\n<li><strong>Write to the manager and the owner</strong> or management company. Give the date the locks broke, the dates you reported it, and photos. Use the letter below, and keep a copy.</li>\n<li><strong>Call local code enforcement</strong> (311 in many cities) and ask for an inspection. Ask for a copy of the report.</li>\n<li><strong>Report it to your state housing finance agency.</strong> It has to inspect tax credit buildings and check whether they're fit to live in under local health, safety and building codes, or under HUD's standards. If it finds a violation, it must notify the owner promptly and report it to the IRS (26 CFR 1.42-5). HUD's own inspection standard lists an entry door that can't be locked as a defect, with 30 days to fix it.</li>\n<li><strong>Call the police non-emergency line</strong> if strangers are getting in, and write down the report number. Call 911 if you're in danger.</li>\n<li><strong>Read your lease.</strong> If it promises a secured or locked entrance, quote that line in your letter.</li>\n</ol>\n<p>Don't hold back rent over this until you've talked to legal aid. State rules differ, and unpaid rent can turn into an eviction case.</p>\n<h2>A letter you can copy</h2>\n<blockquote><p>\"The entrance locks at [address] have been broken since [date]. I reported this in writing on [dates]. Anyone can walk into the building, and the residents are not safe. Please repair the locks by [date] and tell me in writing what you will do to secure the entrance until then. If they are not repaired, I will report this to code enforcement and to the state housing finance agency that monitors this tax credit property. Photos are attached. [Name, unit, phone]\"</p></blockquote>\n<h2>Why your rent can be more than 30% of your income</h2>\n<p>Federal law caps tax credit rent at 30% of an income limit set for your area and your unit's size, not 30% of what you get (26 U.S.C. 42(g)(2)). That cap includes an allowance for utilities you pay yourself. When area income goes up, the cap can go up too. So a yearly increase can be legal if the rent stays under the cap and the owner follows your lease and state notice rules.</p>\n<p><strong>Check the number.</strong> Ask the manager in writing: \"What is the current maximum tax credit rent for my unit, and what utility allowance did you use?\" If they won't say, or your rent looks too high, ask the housing finance agency.</p>\n<h2>What can lower your rent</h2>\n<ul>\n<li><strong>A Section 8 voucher.</strong> With one, your share is based on your own income. You can use it in a tax credit building, and the owner can't turn you down just because you have one (26 U.S.C. 42(h)(6)(B)(iv)). Get on every open waitlist you can.</li>\n<li><strong>Your Area Agency on Aging.</strong> Call the Eldercare Locator at 1-800-677-1116 to find it. Ask about rent help, benefits checkups and free legal help for older adults.</li>\n<li><strong>State rent rebates.</strong> Pennsylvania, for example, pays rebates to renters 65 and older under an income limit. Ask the Area Agency on Aging if your state has one.</li>\n<li><strong>A building where rent is based on your income,</strong> such as public housing or HUD senior housing.</li>\n</ul>",
+    "links": [
+      {
+        "href": "/resources/templates/repair-request",
+        "label": "Repair Request Letter",
+        "note": "A longer repair letter you can fill in and print."
+      },
+      {
+        "href": "/resources/guides/how-to-find-lihtc-housing",
+        "label": "How to Find Tax Credit Housing",
+        "note": "How these buildings work and how their rents are set."
+      },
+      {
+        "href": "/who-we-help/seniors",
+        "label": "Housing Help for Seniors",
+        "note": "Senior housing programs and who to call."
+      }
+    ],
+    "official": {
+      "url": "https://www.ncsha.org/housing-help/",
+      "label": "Find your state housing finance agency",
+      "note": "Pick your state to get the agency's website. Ask for tax credit compliance."
+    },
+    "sources": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapA-partIV-subpartD-sec42.htm",
+        "label": "26 U.S.C. 42: Tax credit rent limits (g)(2) and voucher holders (h)(6)(B)(iv)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-26/section-1.42-5",
+        "label": "26 CFR 1.42-5: State monitoring and inspection of tax credit buildings (eCFR)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Door-Entry_20230811.pdf",
+        "label": "HUD NSPIRE inspection standard: Entry doors"
+      },
+      {
+        "url": "https://www.ncsha.org/housing-help/",
+        "label": "National Council of State Housing Agencies: Find a state housing finance agency"
+      },
+      {
+        "url": "https://eldercare.acl.gov/",
+        "label": "Eldercare Locator, U.S. Administration for Community Living"
+      },
+      {
+        "url": "https://acl.gov/programs/legal-help/legal-services-elderly-program",
+        "label": "Administration for Community Living: Legal services for older Americans"
+      },
+      {
+        "url": "https://www.pa.gov/agencies/revenue/ptrr",
+        "label": "Pennsylvania Department of Revenue: Property Tax/Rent Rebate Program (one state's example)"
+      }
+    ],
+    "asked": "December 2026",
+    "updated": "December 23, 2026"
+  },
+  "es": {
+    "question": "Soy una persona mayor, vivo del Seguro Social y rento en un edificio de crédito fiscal. Pago más del 30% de mis ingresos y me suben la renta cada año. Las cerraduras de la entrada llevan semanas rotas, aunque avisé por escrito. ¿Qué puedo hacer?",
+    "title": "Cerraduras rotas y renta que sube cada año",
+    "description": "¿Cerraduras de la entrada rotas en un edificio de crédito fiscal para mayores? Dónde reportarlo, una carta para copiar y por qué la renta puede pasar del 30%.",
+    "h1": "Las cerraduras de la entrada de mi edificio para mayores están rotas y la renta sigue subiendo. ¿Qué puedo hacer?",
+    "crumb": "Cerraduras rotas",
+    "short_answer": "Vuelva a reportar las cerraduras por escrito a la administración y al dueño. Después avise a la oficina local de códigos y a la agencia estatal de financiamiento de vivienda, que supervisa los edificios de crédito fiscal. La renta es otro asunto. En estos edificios el límite depende del ingreso del área, no del suyo, así que pagar más del 30% puede ser legal.",
+    "body_html": "<h2>Cómo lograr que arreglen las cerraduras</h2>\n<ol>\n<li><strong>Escriba a la administración y al dueño</strong> o a la compañía administradora. Ponga la fecha en que se rompieron las cerraduras, las fechas en que avisó y fotos. Use la carta de abajo y guarde una copia.</li>\n<li><strong>Llame a la oficina local de códigos</strong> (<em>code enforcement</em>, el 311 en muchas ciudades) y pida una inspección. Pida una copia del reporte.</li>\n<li><strong>Repórtelo a la agencia estatal de financiamiento de vivienda</strong> (<em>housing finance agency</em>). Esa agencia tiene que inspeccionar los edificios de crédito fiscal y revisar si son habitables según los códigos locales de salud, seguridad y construcción, o según las normas de HUD. Si encuentra una violación, debe avisar pronto al dueño y reportarla al IRS (26 CFR 1.42-5). La norma de inspección de HUD incluye como defecto una puerta de entrada que no se puede cerrar con llave, y da 30 días para arreglarla.</li>\n<li><strong>Llame a la línea de la policía que no es de emergencia</strong> si entran extraños, y anote el número del reporte. Llame al 911 si está en peligro.</li>\n<li><strong>Lea su contrato.</strong> Si promete una entrada segura o con llave, cite esa línea en su carta.</li>\n</ol>\n<p>No deje de pagar la renta por esto sin hablar antes con ayuda legal. Las reglas cambian según el estado, y la renta sin pagar puede terminar en un caso de desalojo.</p>\n<h2>Una carta que puede copiar</h2>\n<blockquote><p>\"Las cerraduras de la entrada de [dirección] están rotas desde el [fecha]. Lo reporté por escrito el [fechas]. Cualquiera puede entrar al edificio y los residentes no estamos seguros. Por favor reparen las cerraduras antes del [fecha] y díganme por escrito qué harán para proteger la entrada mientras tanto. Si no las reparan, lo reportaré a la oficina de códigos y a la agencia estatal de financiamiento de vivienda que supervisa esta propiedad de crédito fiscal. Adjunto fotos. [Nombre, unidad, teléfono]\"</p></blockquote>\n<h2>Por qué su renta puede pasar del 30% de sus ingresos</h2>\n<p>La ley federal limita la renta de crédito fiscal al 30% de un límite de ingresos fijado para su área y el tamaño de su unidad, no al 30% de lo que usted recibe (26 U.S.C. 42(g)(2)). Ese tope incluye una cantidad por los servicios que usted paga aparte. Cuando sube el ingreso del área, el tope también puede subir. Por eso un aumento anual puede ser legal si la renta no pasa del tope y el dueño cumple con su contrato y con las reglas de aviso del estado.</p>\n<p><strong>Revise la cifra.</strong> Pregunte por escrito a la administración: \"¿Cuál es la renta máxima actual de crédito fiscal para mi unidad y qué cantidad usaron para los servicios?\" Si no le contestan, o la renta le parece demasiado alta, pregunte a la agencia estatal.</p>\n<h2>Qué puede bajar su renta</h2>\n<ul>\n<li><strong>Un cupón de Sección 8.</strong> Con un cupón, su parte depende de sus propios ingresos. Puede usarlo en un edificio de crédito fiscal, y el dueño no puede rechazarlo solo por tenerlo (26 U.S.C. 42(h)(6)(B)(iv)). Apúntese en todas las listas de espera abiertas que pueda.</li>\n<li><strong>Su Agencia del Área sobre el Envejecimiento</strong> (<em>Area Agency on Aging</em>). Llame al Eldercare Locator al 1-800-677-1116 para encontrarla. Pregunte por ayuda con la renta, una revisión de beneficios y ayuda legal gratis para personas mayores.</li>\n<li><strong>Reembolsos estatales de renta.</strong> Pensilvania, por ejemplo, paga reembolsos a inquilinos de 65 años o más con ingresos bajo cierto límite. Pregunte a la agencia si su estado tiene uno.</li>\n<li><strong>Un edificio donde la renta dependa de sus ingresos,</strong> como vivienda pública o vivienda de HUD para personas mayores.</li>\n</ul>",
+    "links": [
+      {
+        "href": "/es/recursos/plantillas/solicitud-reparacion",
+        "label": "Carta para pedir reparaciones",
+        "note": "Una carta más larga para llenar e imprimir."
+      },
+      {
+        "href": "/es/recursos/guias/como-encontrar-vivienda-lihtc",
+        "label": "Cómo encontrar vivienda de crédito fiscal",
+        "note": "Cómo funcionan estos edificios y cómo fijan la renta."
+      },
+      {
+        "href": "/es/a-quienes-ayudamos/personas-mayores",
+        "label": "Ayuda de vivienda para personas mayores",
+        "note": "Programas de vivienda para mayores y a quién llamar."
+      }
+    ],
+    "official": {
+      "url": "https://www.ncsha.org/housing-help/",
+      "label": "Busque la agencia de vivienda de su estado",
+      "note": "Elija su estado para ver el sitio de la agencia. Pregunte por tax credit compliance. En inglés."
+    },
+    "sources": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapA-partIV-subpartD-sec42.htm",
+        "label": "26 U.S.C. 42: límites de renta de crédito fiscal (g)(2) y personas con cupón (h)(6)(B)(iv) (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-26/section-1.42-5",
+        "label": "26 CFR 1.42-5: supervisión e inspección estatal de edificios de crédito fiscal (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/dfiles/PIH/documents/NSPIRE-Standard-Door-Entry_20230811.pdf",
+        "label": "Norma de inspección NSPIRE de HUD: puertas de entrada (en inglés)"
+      },
+      {
+        "url": "https://www.ncsha.org/housing-help/",
+        "label": "Consejo Nacional de Agencias Estatales de Vivienda: busque la agencia de su estado (en inglés)"
+      },
+      {
+        "url": "https://eldercare.acl.gov/",
+        "label": "Eldercare Locator, Administración para la Vida Comunitaria (en inglés)"
+      },
+      {
+        "url": "https://acl.gov/programs/legal-help/legal-services-elderly-program",
+        "label": "Administración para la Vida Comunitaria: servicios legales para personas mayores (en inglés)"
+      },
+      {
+        "url": "https://www.pa.gov/agencies/revenue/ptrr",
+        "label": "Departamento de Hacienda de Pensilvania: reembolso de impuestos y renta (ejemplo de un estado; en inglés)"
+      }
+    ],
+    "asked": "diciembre de 2026",
+    "updated": "23 de diciembre de 2026"
+  }
+}

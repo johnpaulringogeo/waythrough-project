@@ -1,0 +1,217 @@
+{
+  "slug": "apply-for-housing-without-a-bank-account",
+  "es_slug": "solicitar-vivienda-sin-cuenta-de-banco",
+  "topic": "applying",
+  "order": 60,
+  "related": [
+    "add-adult-child-to-housing-application",
+    "lost-documents-after-voucher-selection",
+    "bad-credit-but-always-paid-rent-on-time"
+  ],
+  "en": {
+    "question": "My friend lives in a nursing home. His benefit checks go straight to the home, which manages his money, and he has no checking account. Can he still qualify for affordable housing?",
+    "title": "Can You Get Housing With No Bank Account?",
+    "description": "You don't need a bank account to qualify for Section 8 or public housing. How to prove income, pay rent and move out when a nursing home handles the money.",
+    "h1": "Can someone in a nursing home with no bank account qualify for affordable housing?",
+    "crumb": "No bank account",
+    "short_answer": "Yes. HUD's rules for Section 8 look at things like income, savings, household and immigration status. A bank account isn't a requirement. He'll need proof of what he gets and what he has saved, a way to pay rent, and a plan for who handles his checks once he leaves the nursing home.",
+    "body_html": "<h2>How to prove his income and savings</h2>\n<ul>\n<li><strong>Social Security or SSI:</strong> He can download a benefit letter online at ssa.gov, or call 1-800-772-1213 any time and say \"proof of income.\"</li>\n<li><strong>Money the home holds for him:</strong> Ask the business office for a statement of his resident account and a letter saying what comes in each month. The home must give him a statement every quarter and whenever he asks (42 CFR 483.10(f)(10)). His balance counts as savings on the application.</li>\n<li><strong>No bank account:</strong> Say so on the application. Don't leave the line blank.</li>\n</ul>\n<h2>Find out who controls the checks</h2>\n<p>Ask the business office: \"Are you his representative payee with Social Security, or do you just hold his money?\"</p>\n<ul>\n<li><strong>If the home only holds his money,</strong> he can change that. A nursing home can't make residents keep their money with it.</li>\n<li><strong>If the home is his representative payee,</strong> the checks still count as his income. Before he moves, he should ask Social Security to name a new payee he trusts or to pay him directly. To be paid directly, he has to show he can manage his money, for example with a doctor's statement. Social Security warns that if it finds his condition has improved, it may also review his disability benefits.</li>\n</ul>\n<p>When he leaves, the home has 30 days to turn over his funds with a final accounting.</p>\n<h2>Paying rent without a checking account</h2>\n<p>Ask each landlord what they accept. Some want online payment only. California landlords, for example, generally must take at least one form of payment that isn't cash or electronic.</p>\n<ul>\n<li><strong>Money order.</strong> The post office sells them for up to $1,000. The fee is $2.65 or $3.75 (checked December 23, 2026), and you can pay with cash or a debit card.</li>\n<li><strong>Direct Express card.</strong> Social Security and SSI can go onto this debit card with no bank account. Enroll at 1-800-333-1795.</li>\n<li><strong>Bank On account.</strong> These certified accounts have low or no monthly fees and no overdraft fees. Find one at joinbankon.org.</li>\n</ul>\n<h2>Getting out of the nursing home</h2>\n<ul>\n<li><strong>Tell the social worker he wants to leave.</strong> The home has to ask residents about returning to the community and record any referrals it makes (42 CFR 483.21(c)).</li>\n<li><strong>Ask about Money Follows the Person.</strong> This Medicaid program helps people move out of nursing homes and can pay some moving costs. It's authorized through September 30, 2027. Not every state has it, and at least one is winding it down, so ask soon.</li>\n<li><strong>Call a Center for Independent Living.</strong> Every one of them helps people move out of institutions, and some help look for housing.</li>\n<li><strong>Call the long-term care ombudsman</strong> if the home stalls or won't show him his money.</li>\n<li><strong>If he's under 62 and has a disability,</strong> ask the housing authority about Mainstream vouchers and Non-Elderly Disabled (NED) vouchers. Some NED vouchers are set aside for people leaving nursing homes.</li>\n</ul>\n<h2>What to write on the application</h2>\n<blockquote><p>\"I live in a nursing facility and don't have a bank account. My benefits are paid to [me / the facility as my representative payee]. My benefit letter and resident account statement are attached. I can pay rent by [money order / debit card]. [Name] is helping me with this application. Please send copies of all letters to them at [address].\"</p></blockquote>\n<h2>Can a friend help him apply?</h2>\n<p>Yes. A friend can fill out forms, make calls and go with him. He still has to sign, unless a court-appointed guardian or someone else with legal authority signs for him.</p>",
+    "links": [
+      {
+        "href": "/resources/guides/how-to-apply-section-8",
+        "label": "How to Apply for Section 8",
+        "note": "Step by step, from finding an open list to the interview."
+      },
+      {
+        "href": "/resources/guides/special-purpose-vouchers",
+        "label": "Special Purpose Vouchers",
+        "note": "Mainstream, NED and other vouchers for specific groups."
+      },
+      {
+        "href": "/resources/guides/document-checklist",
+        "label": "Document Checklist",
+        "note": "The papers most housing programs ask for."
+      }
+    ],
+    "official": {
+      "url": "https://www.ssa.gov/manage-benefits/get-benefit-letter",
+      "label": "Get a Social Security benefit letter",
+      "note": "Download it online or request it by phone, 24 hours a day."
+    },
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.201",
+        "label": "24 CFR 982.201: Who is eligible for a voucher (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.609",
+        "label": "24 CFR 5.609: What counts as income (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.516",
+        "label": "24 CFR 982.516: How income and assets are verified (eCFR)"
+      },
+      {
+        "url": "https://www.ssa.gov/manage-benefits/get-benefit-letter",
+        "label": "Social Security: Get a benefit verification letter"
+      },
+      {
+        "url": "https://www.ssa.gov/payee/faqbene.htm",
+        "label": "Social Security: Questions from people who have a representative payee"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-42/section-483.10",
+        "label": "42 CFR 483.10(f)(10): Nursing home residents' money (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-42/section-483.21",
+        "label": "42 CFR 483.21(c): Nursing home discharge planning (eCFR)"
+      },
+      {
+        "url": "https://www.fiscal.treasury.gov/payments-from-government/direct-express",
+        "label": "U.S. Treasury: Direct Express card"
+      },
+      {
+        "url": "https://www.usps.com/shop/money-orders.htm",
+        "label": "U.S. Postal Service: Money orders"
+      },
+      {
+        "url": "https://joinbankon.org/accounts/",
+        "label": "Bank On: Certified low-cost accounts"
+      },
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.3",
+        "label": "California Civil Code 1947.3: How tenants can pay rent (one state's example)"
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/long-term-services-supports/money-follows-person",
+        "label": "Medicaid.gov: Money Follows the Person"
+      },
+      {
+        "url": "https://health.maryland.gov/mmcp/Documents/moneyfollowsJCRfinal1-26.pdf",
+        "label": "Maryland Department of Health, January 2026: Money Follows the Person status and end date"
+      },
+      {
+        "url": "https://acl.gov/programs/aging-and-disability-networks/centers-independent-living",
+        "label": "Administration for Community Living: Centers for Independent Living"
+      },
+      {
+        "url": "https://acl.gov/programs/Protecting-Rights-and-Preventing-Abuse/Long-term-Care-Ombudsman-Program",
+        "label": "Administration for Community Living: Long-Term Care Ombudsman"
+      },
+      {
+        "url": "https://archives.hud.gov/news/2024/2024-30pihn.pdf",
+        "label": "HUD Notice PIH 2024-30: Mainstream vouchers"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/13-19pihn.pdf",
+        "label": "HUD Notice PIH 2013-19: Non-Elderly Disabled vouchers"
+      }
+    ],
+    "asked": "December 2026",
+    "updated": "December 23, 2026"
+  },
+  "es": {
+    "question": "Mi amigo vive en un hogar de ancianos. Sus cheques de beneficios van directo al hogar, que maneja su dinero, y no tiene cuenta de cheques. ¿Todavía puede calificar para vivienda asequible?",
+    "title": "¿Puede pedir vivienda sin cuenta de banco?",
+    "description": "No necesita cuenta de banco para calificar para Sección 8 o vivienda pública. Cómo probar ingresos y pagar la renta si un hogar de ancianos maneja el dinero.",
+    "h1": "¿Puede calificar para vivienda asequible alguien que vive en un hogar de ancianos y no tiene cuenta de banco?",
+    "crumb": "Sin cuenta de banco",
+    "short_answer": "Sí. Las reglas de HUD para la Sección 8 se fijan en cosas como los ingresos, los ahorros, el hogar y el estatus migratorio. Tener cuenta de banco no es un requisito. Va a necesitar pruebas de lo que recibe y de lo que tiene ahorrado, una forma de pagar la renta y un plan para saber quién manejará sus cheques cuando salga del hogar de ancianos.",
+    "body_html": "<h2>Cómo probar sus ingresos y ahorros</h2>\n<ul>\n<li><strong>Seguro Social o SSI:</strong> Puede descargar una carta de beneficios en línea en ssa.gov, o llamar al 1-800-772-1213 a cualquier hora y decir \"proof of income\" (prueba de ingresos). El sistema también atiende en español.</li>\n<li><strong>Dinero que el hogar le guarda:</strong> Pida a la oficina administrativa un estado de su cuenta de residente y una carta que diga cuánto entra cada mes. El hogar debe darle un estado de cuenta cada trimestre y siempre que lo pida (42 CFR 483.10(f)(10)). El saldo cuenta como ahorro en la solicitud.</li>\n<li><strong>Sin cuenta de banco:</strong> Dígalo en la solicitud. No deje esa línea en blanco.</li>\n</ul>\n<h2>Averigüe quién controla los cheques</h2>\n<p>Pregunte en la oficina: \"¿Son ustedes su representante de beneficiario (<em>representative payee</em>) ante el Seguro Social, o solo le guardan el dinero?\"</p>\n<ul>\n<li><strong>Si el hogar solo le guarda el dinero,</strong> él puede cambiarlo. Un hogar de ancianos no puede obligar a los residentes a dejarle su dinero.</li>\n<li><strong>Si el hogar es su representante de beneficiario,</strong> los cheques siguen contando como ingreso de él. Antes de mudarse, debe pedir al Seguro Social que nombre a otro representante de su confianza o que le pague directamente. Para recibir el pago directo tiene que demostrar que puede manejar su dinero, por ejemplo con una carta del médico. El Seguro Social advierte que, si considera que su condición mejoró, también puede revisar sus beneficios por discapacidad.</li>\n</ul>\n<p>Cuando se vaya, el hogar tiene 30 días para entregarle sus fondos con un informe final de la cuenta.</p>\n<h2>Cómo pagar la renta sin cuenta de cheques</h2>\n<p>Pregunte a cada dueño qué forma de pago acepta. Algunos solo quieren pagos en línea. En California, por ejemplo, los dueños por lo general deben aceptar al menos una forma de pago que no sea en efectivo ni electrónica.</p>\n<ul>\n<li><strong>Giro postal</strong> (<em>money order</em>). El correo los vende por hasta $1,000. La cuota es de $2.65 o $3.75 (revisado el 23 de diciembre de 2026) y se paga en efectivo o con tarjeta de débito.</li>\n<li><strong>Tarjeta Direct Express.</strong> El Seguro Social y el SSI se pueden depositar en esta tarjeta de débito sin cuenta de banco. Inscríbase al 1-800-333-1795.</li>\n<li><strong>Cuenta Bank On.</strong> Estas cuentas certificadas tienen cuota mensual baja o ninguna y no cobran por sobregiros. Busque una en joinbankon.org.</li>\n</ul>\n<h2>Cómo salir del hogar de ancianos</h2>\n<ul>\n<li><strong>Dígale al trabajador social que quiere irse.</strong> El hogar tiene que preguntar a los residentes si les interesa volver a la comunidad y anotar las referencias que haga (42 CFR 483.21(c)).</li>\n<li><strong>Pregunte por Money Follows the Person.</strong> Este programa de Medicaid ayuda a la gente a salir de hogares de ancianos y puede pagar algunos gastos de la mudanza. Está autorizado hasta el 30 de septiembre de 2027. No todos los estados lo tienen y al menos uno ya lo está cerrando, así que pregunte pronto.</li>\n<li><strong>Llame a un Centro para la Vida Independiente</strong> (<em>Center for Independent Living</em>). Todos ayudan a la gente a salir de instituciones, y algunos ayudan a buscar vivienda.</li>\n<li><strong>Llame al defensor de residentes de cuidado a largo plazo</strong> (<em>long-term care ombudsman</em>) si el hogar le da largas o no quiere mostrarle su dinero.</li>\n<li><strong>Si tiene menos de 62 años y una discapacidad,</strong> pregunte a la autoridad de vivienda por los cupones Mainstream y los cupones para personas con discapacidad que no son mayores (NED). Algunos cupones NED están reservados para quienes salen de hogares de ancianos.</li>\n</ul>\n<h2>Qué escribir en la solicitud</h2>\n<blockquote><p>\"Vivo en un hogar de ancianos y no tengo cuenta de banco. Mis beneficios se pagan [a mí / al hogar como mi representante de beneficiario]. Adjunto mi carta de beneficios y el estado de mi cuenta de residente. Puedo pagar la renta con [giro postal / tarjeta de débito]. [Nombre] me ayuda con esta solicitud. Por favor envíen copia de todas las cartas a [dirección].\"</p></blockquote>\n<h2>¿Puede un amigo ayudarle a solicitar?</h2>\n<p>Sí. Un amigo puede llenar formularios, hacer llamadas y acompañarlo. Aun así, él tiene que firmar, a menos que firme un tutor nombrado por la corte u otra persona con autoridad legal.</p>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/como-solicitar-seccion-8",
+        "label": "Cómo solicitar la Sección 8",
+        "note": "Paso a paso, desde encontrar una lista abierta hasta la entrevista."
+      },
+      {
+        "href": "/es/recursos/guias/cupones-de-proposito-especial",
+        "label": "Cupones de propósito especial",
+        "note": "Mainstream, NED y otros cupones para grupos específicos."
+      },
+      {
+        "href": "/es/recursos/guias/lista-documentos",
+        "label": "Lista de documentos",
+        "note": "Los papeles que piden casi todos los programas de vivienda."
+      }
+    ],
+    "official": {
+      "url": "https://www.ssa.gov/manage-benefits/get-benefit-letter",
+      "label": "Obtenga una carta de beneficios del Seguro Social",
+      "note": "Descárguela en línea o pídala por teléfono las 24 horas. Página en inglés."
+    },
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.201",
+        "label": "24 CFR 982.201: quién califica para un cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.609",
+        "label": "24 CFR 5.609: qué cuenta como ingreso (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.516",
+        "label": "24 CFR 982.516: cómo se verifican ingresos y bienes (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ssa.gov/manage-benefits/get-benefit-letter",
+        "label": "Seguro Social: carta de verificación de beneficios (en inglés)"
+      },
+      {
+        "url": "https://www.ssa.gov/payee/faqbene.htm",
+        "label": "Seguro Social: preguntas de quienes tienen un representante de beneficiario (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-42/section-483.10",
+        "label": "42 CFR 483.10(f)(10): el dinero de los residentes de hogares de ancianos (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-42/section-483.21",
+        "label": "42 CFR 483.21(c): plan de salida de un hogar de ancianos (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.fiscal.treasury.gov/payments-from-government/direct-express",
+        "label": "Departamento del Tesoro: tarjeta Direct Express (en inglés)"
+      },
+      {
+        "url": "https://www.usps.com/shop/money-orders.htm",
+        "label": "Servicio Postal: giros postales (en inglés)"
+      },
+      {
+        "url": "https://joinbankon.org/accounts/",
+        "label": "Bank On: cuentas certificadas de bajo costo (en inglés)"
+      },
+      {
+        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.3",
+        "label": "Código Civil de California 1947.3: formas de pagar la renta (ejemplo de un estado; en inglés)"
+      },
+      {
+        "url": "https://www.medicaid.gov/medicaid/long-term-services-supports/money-follows-person",
+        "label": "Medicaid.gov: Money Follows the Person (en inglés)"
+      },
+      {
+        "url": "https://health.maryland.gov/mmcp/Documents/moneyfollowsJCRfinal1-26.pdf",
+        "label": "Departamento de Salud de Maryland, enero de 2026: situación y fecha de cierre de Money Follows the Person (en inglés)"
+      },
+      {
+        "url": "https://acl.gov/programs/aging-and-disability-networks/centers-independent-living",
+        "label": "Administración para la Vida Comunitaria: Centros para la Vida Independiente (en inglés)"
+      },
+      {
+        "url": "https://acl.gov/programs/Protecting-Rights-and-Preventing-Abuse/Long-term-Care-Ombudsman-Program",
+        "label": "Administración para la Vida Comunitaria: defensor de residentes de cuidado a largo plazo (en inglés)"
+      },
+      {
+        "url": "https://archives.hud.gov/news/2024/2024-30pihn.pdf",
+        "label": "Aviso PIH 2024-30 de HUD: cupones Mainstream (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/documents/13-19pihn.pdf",
+        "label": "Aviso PIH 2013-19 de HUD: cupones NED (en inglés)"
+      }
+    ],
+    "asked": "diciembre de 2026",
+    "updated": "23 de diciembre de 2026"
+  }
+}
