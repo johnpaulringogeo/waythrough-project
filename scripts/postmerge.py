@@ -6,6 +6,10 @@ Usage (from the repo root):  python scripts/postmerge.py <base_rev> [<date YYYY-
 Writes LF files. Prints what it did; never touches blog/drafts/ or non-sitemap pages."""
 import os, re, subprocess, sys, datetime
 
+# City lookups on three guides are built from data/authorities; stop if they are out of date.
+if subprocess.run([sys.executable, 'scripts/local_lookup.py', '--check']).returncode:
+    sys.exit('Run: python scripts/local_lookup.py, commit, then rerun postmerge.')
+
 base = sys.argv[1]
 date = sys.argv[2] if len(sys.argv) > 2 else datetime.date.today().isoformat()
 SITE = 'https://waythroughproject.com/'
