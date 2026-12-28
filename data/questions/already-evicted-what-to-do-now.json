@@ -1,0 +1,260 @@
+{
+  "slug": "already-evicted-what-to-do-now",
+  "es_slug": "ya-me-desalojaron-que-hago",
+  "topic": "crisis",
+  "order": 7,
+  "related": [
+    "motel-voucher-tonight",
+    "missed-eviction-court-date",
+    "how-long-to-move-out-after-eviction-court",
+    "homeless-in-a-shelter-with-no-income"
+  ],
+  "en": {
+    "question": "The sheriff already put me out. I'm outside in the cold, my belongings are still in there or were thrown away, and I've lost my job. 211 had nothing for me. What do I do now?",
+    "title": "Already Evicted? What to Do Tonight and Next",
+    "description": "Already put out by the sheriff? How to get warm tonight, what to do if 211 has nothing, how to get your belongings back, and where to find money for food.",
+    "h1": "I've already been evicted. What do I do now?",
+    "crumb": "Already evicted",
+    "asked": "December 2026",
+    "updated": "December 28, 2026",
+    "short_answer": "Get warm first. If you're sick or freezing, call 911 or go to the emergency room. If not, call 211 now and ask for a shelter bed, a warming center and the \"coordinated entry\" access point. Tomorrow, write to the sheriff's office and the landlord about your medicine, ID and clothes. In some places you have only days to get them.",
+    "body_html": "<h2>Tonight</h2>\n<ol>\n<li><strong>Call 911 if you're shivering, confused, very sleepy or slurring your words.</strong> Those are signs of hypothermia, and it's an emergency. An emergency room has to check you even if you can't pay (42 CFR 489.24). Ask for the social worker.</li>\n<li><strong>Call 211, day or night.</strong> Say, \"I'm sleeping outside tonight.\" Ask for a shelter bed, a warming center and the coordinated entry access point, where most areas sign people up for housing help.</li>\n<li><strong>If 211 has nothing,</strong> call back and ask for a supervisor, or ask only for the coordinated entry number. Then call shelters yourself. For a warming site, call the police non-emergency line. By day, go to a day center or library and ask in person.</li>\n<li><strong>If you have no coat or blanket,</strong> ask the shelter or day center for one now.</li>\n</ol>\n<p>If you feel like you can't go on, call or text 988. It's free and open 24 hours.</p>\n<h2>Get your belongings back</h2>\n<p>Ask the sheriff's office and the landlord, in writing, who has your things and how to pick them up. Every state is different:</p>\n<ul>\n<li><strong>Wisconsin:</strong> A landlord can often treat what's left as abandoned, but must hold prescription medicine and prescribed medical equipment for 7 days. If the sheriff stored your things, a notice saying where must be mailed to you within 3 days.</li>\n<li><strong>North Carolina:</strong> The landlord can't throw your things away for 7 days after the lockout, and must release them if you ask. It's 5 days if everything is worth less than $500.</li>\n<li><strong>Arizona:</strong> The landlord must hold your things for 14 days, unless they're worth too little to store. You can get clothing, ID and work tools without paying storage first.</li>\n<li><strong>Florida:</strong> The landlord can move everything to the property line at the lockout. Go right away.</li>\n</ul>\n<h3>What to send</h3>\n<blockquote><p>\"I was put out of [address] on [date]. Please tell me today where my belongings are and when I can pick them up. I need my medicine, ID and clothing right away. Please don't throw away or sell anything. You can reach me at [phone or email].\"</p></blockquote>\n<p>If things were damaged or thrown out, take photos and list what each item was worth. Ask legal aid whether the rules were broken and whether small claims court makes sense.</p>\n<h2>Can the case be reopened?</h2>\n<p>It's hard after the lockout, but not always impossible. Call legal aid once and ask, \"Is there still a deadline to appeal or reopen this?\" In some states it's 5 or 10 days after the judgment. See <a href=\"/resources/questions/missed-eviction-court-date\">what to do about a missed court date</a>.</p>\n<h2>Money and food after losing a job</h2>\n<ul>\n<li><strong>Unemployment:</strong> File in the state where you worked, if you lost the job through no fault of your own. Our <a href=\"/resources/guides/what-to-do-when-you-lose-your-job\">job loss guide</a> has the steps.</li>\n<li><strong>SNAP (food stamps):</strong> Ask for expedited service. One way to get benefits within 7 days is to have under $150 in income this month, before taxes, and no more than $100 in cash and bank accounts. You don't need a fixed address. If your ID is gone, someone who knows you can confirm who you are.</li>\n<li><strong>Work:</strong> An American Job Center can help you look for free.</li>\n</ul>\n<h2>If rent programs turned you down for having no income</h2>\n<p>Some programs pay once and want proof you can pay the rent after that. Ask about <strong>rapid rehousing</strong> instead. It's for people sleeping outside, in a car or in a shelter. It can help with rent for up to 24 months, though local programs can set shorter limits, and HUD's rules don't set a minimum income (24 CFR 576.104 and 576.106). You usually get to it through coordinated entry, so tell them exactly where you slept last night.</p>\n<h2>If you're an older adult or have a disability</h2>\n<p>Call the Eldercare Locator at 1-800-677-1116 and ask for your local aging office and Adult Protective Services. Tell them you're sleeping outside in the cold.</p>",
+    "links": [
+      {
+        "href": "/resources/guides/emergency-housing-tonight",
+        "label": "I Need Housing Tonight",
+        "note": "More places to call for a bed tonight."
+      },
+      {
+        "href": "/resources/guides/how-to-apply-for-snap",
+        "label": "How to Apply for SNAP",
+        "note": "What the application asks and how to get food help faster."
+      },
+      {
+        "href": "/resources/guides/free-legal-help-for-tenants",
+        "label": "Free Legal Help for Tenants",
+        "note": "Who to call about your belongings or your case."
+      },
+      {
+        "href": "/blog/posts/renting-with-eviction-record",
+        "label": "Renting With an Eviction Record",
+        "note": "For when you're inside and ready to look for a place."
+      }
+    ],
+    "official": {
+      "url": "https://www.hud.gov/findshelter",
+      "label": "HUD Find Shelter",
+      "note": "Search by location for shelters, food, clothing and health clinics."
+    },
+    "sources": [
+      {
+        "url": "https://www.211.org/about-us/your-local-211",
+        "label": "211: Find your local 211, open 24/7"
+      },
+      {
+        "url": "https://988lifeline.org/",
+        "label": "988 Suicide & Crisis Lifeline: Call, text or chat"
+      },
+      {
+        "url": "https://www.nia.nih.gov/health/safety/cold-weather-safety-older-adults",
+        "label": "National Institute on Aging: Cold weather safety and signs of hypothermia"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-42/section-489.24",
+        "label": "42 CFR 489.24: Emergency rooms must screen anyone, regardless of ability to pay (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-578.7",
+        "label": "24 CFR 578.7: Coordinated assessment (coordinated entry) (eCFR)"
+      },
+      {
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/704/05",
+        "label": "Wisconsin Statutes 704.05(5): Property left by a tenant, including the 7-day hold on medicine"
+      },
+      {
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/799/45",
+        "label": "Wisconsin Statutes 799.45: Property removed or stored by the sheriff"
+      },
+      {
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-36.2.html",
+        "label": "North Carolina General Statutes 42-36.2: Evicted tenant's property"
+      },
+      {
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-25.9.html",
+        "label": "North Carolina General Statutes 42-25.9: Remedies, and the 5-day rule under $500"
+      },
+      {
+        "url": "https://www.azleg.gov/ars/33/01370.htm",
+        "label": "Arizona Revised Statutes 33-1370: Tenant's belongings (applies after a lockout under 33-1368(E))"
+      },
+      {
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.62.html",
+        "label": "Florida Statutes 83.62: Restoration of possession to landlord"
+      },
+      {
+        "url": "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.24.htm",
+        "label": "Texas Property Code, Chapter 24: 5 days to appeal an eviction"
+      },
+      {
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-228.html",
+        "label": "North Carolina General Statutes 7A-228: 10 days to appeal"
+      },
+      {
+        "url": "https://www.usa.gov/unemployment-benefits",
+        "label": "USA.gov: Unemployment benefits"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-7/section-273.2",
+        "label": "7 CFR 273.2(f) and (i): SNAP proof of identity and 7-day expedited service (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-7/section-273.3",
+        "label": "7 CFR 273.3: No permanent home or mailing address needed for SNAP (eCFR)"
+      },
+      {
+        "url": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/american-job-centers.aspx",
+        "label": "CareerOneStop: American Job Centers"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-576.104",
+        "label": "24 CFR 576.104: Rapid re-housing (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-576.106",
+        "label": "24 CFR 576.106: Up to 24 months of rental assistance (eCFR)"
+      },
+      {
+        "url": "https://eldercare.acl.gov/",
+        "label": "Eldercare Locator, U.S. Administration for Community Living"
+      },
+      {
+        "url": "https://acl.gov/programs/elder-justice/supporting-adult-protective-services",
+        "label": "Administration for Community Living: Adult Protective Services"
+      }
+    ]
+  },
+  "es": {
+    "question": "El sheriff ya me sacó de mi vivienda. Estoy en la calle con frío, mis cosas se quedaron adentro o las tiraron, y perdí el trabajo. En el 211 no tenían nada para mí. ¿Qué hago ahora?",
+    "title": "¿Ya lo desalojaron? Qué hacer esta noche",
+    "description": "¿Ya lo sacó el sheriff? Cómo protegerse del frío esta noche, qué hacer si el 211 no tiene nada, cómo recuperar sus cosas y dónde pedir dinero y comida.",
+    "h1": "Ya me desalojaron. ¿Qué hago ahora?",
+    "crumb": "Ya me desalojaron",
+    "asked": "diciembre de 2026",
+    "updated": "28 de diciembre de 2026",
+    "short_answer": "Primero, protéjase del frío. Si se siente enfermo o se está congelando, llame al 911 o vaya a la sala de emergencias. Si no, llame ahora al 211 y pida una cama en un refugio, un centro para protegerse del frío y el punto de acceso de \"entrada coordinada\" (coordinated entry). Mañana, escriba a la oficina del sheriff y al dueño para pedir sus medicinas, su identificación y su ropa. En algunos lugares solo tiene unos días para recuperarlas.",
+    "body_html": "<h2>Esta noche</h2>\n<ol>\n<li><strong>Llame al 911 si está temblando, confundido, con mucho sueño o si arrastra las palabras.</strong> Son señales de hipotermia, y es una emergencia. La sala de emergencias tiene que examinarlo aunque no pueda pagar (42 CFR 489.24). Pida hablar con el trabajador social.</li>\n<li><strong>Llame al 211, de día o de noche.</strong> Diga: \"Esta noche voy a dormir en la calle\". Pida una cama en un refugio, un centro para protegerse del frío (<em>warming center</em>) y el punto de acceso de entrada coordinada (<em>coordinated entry</em>), que es donde la mayoría de las zonas inscriben a la gente para ayuda de vivienda.</li>\n<li><strong>Si el 211 no tiene nada,</strong> vuelva a llamar y pida hablar con un supervisor, o pida solo el número de entrada coordinada. Luego llame usted mismo a los refugios. Para saber dónde protegerse del frío, llame a la línea de la policía que no es de emergencia. De día, vaya a un centro de día o a una biblioteca y pida ayuda en persona.</li>\n<li><strong>Si no tiene abrigo ni cobija,</strong> pídalos ya en el refugio o en el centro de día.</li>\n</ol>\n<p>Si siente que ya no puede más, llame o envíe un mensaje de texto al 988. Es gratis y atiende las 24 horas, también en español.</p>\n<h2>Cómo recuperar sus cosas</h2>\n<p>Pregunte por escrito a la oficina del sheriff y al dueño quién tiene sus cosas y cómo puede recogerlas. Cada estado es distinto:</p>\n<ul>\n<li><strong>Wisconsin:</strong> Muchas veces el dueño puede dar por abandonado lo que quedó, pero debe guardar por 7 días las medicinas recetadas y el equipo médico recetado. Si el sheriff almacenó sus cosas, deben enviarle por correo, dentro de 3 días, un aviso que diga dónde están.</li>\n<li><strong>Carolina del Norte:</strong> El dueño no puede tirar sus cosas durante los 7 días después del cierre, y debe entregárselas si usted las pide. Son 5 días si todo vale menos de $500.</li>\n<li><strong>Arizona:</strong> El dueño debe guardar sus cosas por 14 días, a menos que valgan muy poco para almacenarlas. Usted puede recuperar la ropa, la identificación y las herramientas de trabajo sin pagar antes el almacenaje.</li>\n<li><strong>Florida:</strong> El dueño puede sacar todo hasta el límite de la propiedad el mismo día del cierre. Vaya de inmediato.</li>\n</ul>\n<h3>Qué enviar</h3>\n<blockquote><p>\"Me sacaron de [dirección] el [fecha]. Por favor díganme hoy dónde están mis pertenencias y cuándo puedo recogerlas. Necesito mis medicinas, mi identificación y mi ropa de inmediato. Por favor no tiren ni vendan nada. Pueden comunicarse conmigo al [teléfono o correo electrónico].\"</p></blockquote>\n<p>Si dañaron o tiraron sus cosas, tome fotos y anote cuánto valía cada cosa. Pregunte en ayuda legal si violaron las reglas y si conviene ir a la corte de reclamos menores (<em>small claims court</em>).</p>\n<h2>¿Se puede reabrir el caso?</h2>\n<p>Es difícil después del cierre, pero no siempre imposible. Llame una vez a ayuda legal y pregunte: \"¿Todavía hay plazo para apelar o reabrir esto?\". En algunos estados son 5 o 10 días después de la sentencia. Vea <a href=\"/es/recursos/preguntas/falte-a-la-corte-de-desalojo\">qué hacer si faltó a su fecha de corte</a>.</p>\n<h2>Dinero y comida después de perder el trabajo</h2>\n<ul>\n<li><strong>Desempleo:</strong> Presente la solicitud en el estado donde trabajó, si perdió el empleo sin tener la culpa. Nuestra <a href=\"/es/recursos/guias/que-hacer-si-pierdes-tu-empleo\">guía sobre la pérdida de empleo</a> explica los pasos.</li>\n<li><strong>SNAP (cupones de alimentos):</strong> Pida el servicio acelerado (<em>expedited service</em>). Una forma de recibir los beneficios dentro de 7 días es tener menos de $150 de ingresos este mes, antes de impuestos, y no más de $100 en efectivo y en el banco. No necesita una dirección fija. Si perdió su identificación, alguien que lo conozca puede confirmar quién es usted.</li>\n<li><strong>Trabajo:</strong> Un American Job Center puede ayudarlo a buscar empleo, gratis.</li>\n</ul>\n<h2>Si le negaron ayuda con la renta por no tener ingresos</h2>\n<p>Algunos programas pagan una sola vez y quieren pruebas de que usted podrá pagar la renta después. Pregunte mejor por el <strong>realojamiento rápido</strong> (<em>rapid rehousing</em>). Es para personas que duermen en la calle, en un carro o en un refugio. Puede ayudar con la renta hasta por 24 meses, aunque los programas locales pueden poner límites más cortos, y las reglas de HUD no fijan un ingreso mínimo (24 CFR 576.104 y 576.106). Por lo general se llega a él por medio de la entrada coordinada, así que diga exactamente dónde durmió anoche.</p>\n<h2>Si es una persona mayor o tiene una discapacidad</h2>\n<p>Llame al Eldercare Locator al 1-800-677-1116 y pida su oficina local para personas mayores y los Servicios de Protección para Adultos (<em>Adult Protective Services</em>). Dígales que está durmiendo en la calle con frío.</p>",
+    "links": [
+      {
+        "href": "/es/recursos/guias/necesito-vivienda-esta-noche",
+        "label": "Necesito vivienda esta noche",
+        "note": "Más lugares donde pedir una cama para hoy."
+      },
+      {
+        "href": "/es/recursos/guias/como-solicitar-snap",
+        "label": "Cómo solicitar SNAP",
+        "note": "Qué pide la solicitud y cómo recibir ayuda para comida más rápido."
+      },
+      {
+        "href": "/es/recursos/guias/ayuda-legal-gratuita-inquilinos",
+        "label": "Ayuda legal gratis para inquilinos",
+        "note": "A quién llamar por sus pertenencias o por su caso."
+      },
+      {
+        "href": "/es/blog/posts/alquilar-con-historial-de-desalojo",
+        "label": "Cómo rentar con un desalojo en su historial",
+        "note": "Para cuando ya esté bajo techo y listo para buscar un lugar."
+      }
+    ],
+    "official": {
+      "url": "https://www.hud.gov/findshelter",
+      "label": "Buscador de refugios de HUD (Find Shelter)",
+      "note": "Busque por ubicación refugios, comida, ropa y clínicas. En inglés."
+    },
+    "sources": [
+      {
+        "url": "https://www.211.org/about-us/your-local-211",
+        "label": "211: encuentre su 211 local, abierto las 24 horas (en inglés)"
+      },
+      {
+        "url": "https://988lifeline.org/es/inicio/",
+        "label": "Línea 988 de Prevención del Suicidio y Crisis: llame, envíe un texto o chatee"
+      },
+      {
+        "url": "https://www.nia.nih.gov/health/safety/cold-weather-safety-older-adults",
+        "label": "Instituto Nacional sobre el Envejecimiento: seguridad en el frío y señales de hipotermia (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-42/section-489.24",
+        "label": "42 CFR 489.24: las salas de emergencias deben examinar a cualquier persona, pueda pagar o no (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-578.7",
+        "label": "24 CFR 578.7: evaluación coordinada o entrada coordinada (eCFR, en inglés)"
+      },
+      {
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/704/05",
+        "label": "Estatutos de Wisconsin 704.05(5): pertenencias que deja el inquilino, con los 7 días para medicinas (en inglés)"
+      },
+      {
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/799/45",
+        "label": "Estatutos de Wisconsin 799.45: pertenencias que retira o almacena el sheriff (en inglés)"
+      },
+      {
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-36.2.html",
+        "label": "Estatutos de Carolina del Norte 42-36.2: pertenencias del inquilino desalojado (en inglés)"
+      },
+      {
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-25.9.html",
+        "label": "Estatutos de Carolina del Norte 42-25.9: recursos legales y la regla de 5 días si vale menos de $500 (en inglés)"
+      },
+      {
+        "url": "https://www.azleg.gov/ars/33/01370.htm",
+        "label": "Estatutos de Arizona 33-1370: pertenencias del inquilino (se aplica tras el cierre según 33-1368(E); en inglés)"
+      },
+      {
+        "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.62.html",
+        "label": "Estatutos de Florida 83.62: devolución de la posesión al dueño (en inglés)"
+      },
+      {
+        "url": "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.24.htm",
+        "label": "Código de Propiedad de Texas, capítulo 24: 5 días para apelar un desalojo (en inglés)"
+      },
+      {
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-228.html",
+        "label": "Estatutos de Carolina del Norte 7A-228: 10 días para apelar (en inglés)"
+      },
+      {
+        "url": "https://www.usa.gov/unemployment-benefits",
+        "label": "USA.gov: beneficios por desempleo (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-7/section-273.2",
+        "label": "7 CFR 273.2(f) e (i): prueba de identidad y servicio acelerado de SNAP en 7 días (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-7/section-273.3",
+        "label": "7 CFR 273.3: SNAP no exige vivienda permanente ni dirección postal fija (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/american-job-centers.aspx",
+        "label": "CareerOneStop: American Job Centers (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-576.104",
+        "label": "24 CFR 576.104: realojamiento rápido (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-576.106",
+        "label": "24 CFR 576.106: hasta 24 meses de ayuda con la renta (eCFR, en inglés)"
+      },
+      {
+        "url": "https://eldercare.acl.gov/",
+        "label": "Eldercare Locator, Administración para la Vida Comunitaria (en inglés)"
+      },
+      {
+        "url": "https://acl.gov/programs/elder-justice/supporting-adult-protective-services",
+        "label": "Administración para la Vida Comunitaria: Servicios de Protección para Adultos (en inglés)"
+      }
+    ]
+  }
+}

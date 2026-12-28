@@ -1,0 +1,226 @@
+{
+  "slug": "leave-abusive-family-member-with-voucher",
+  "es_slug": "dejar-a-un-familiar-abusivo-con-cupon",
+  "topic": "voucher",
+  "order": 18,
+  "related": [
+    "housing-authority-wont-follow-hud-rules",
+    "port-voucher-when-pha-not-absorbing",
+    "voucher-extension-denied-disability",
+    "find-landlords-who-accept-section-8"
+  ],
+  "en": {
+    "question": "I have a disability and a Section 8 voucher that's about to run out. The relative I live with threatens me and gets in the way when landlords call. How do I get out and take my voucher somewhere else?",
+    "title": "Leaving an Abusive Relative With a Voucher",
+    "description": "A relative threatens you and your voucher is about to expire. Who to call tonight, how to move the voucher to another state, and a letter to send now.",
+    "h1": "How do I leave an abusive family member and keep my voucher?",
+    "crumb": "Leaving an abusive relative",
+    "asked": "December 2026",
+    "updated": "December 28, 2026",
+    "short_answer": "If you're in danger, call 911. For a safe place and a plan, call the National Domestic Violence Hotline at 1-800-799-7233 or text START to 88788, from a phone your relative can't check. Then, before your voucher expires, write to the housing authority. Ask for more time, permission to move the voucher, and privacy.",
+    "body_html": "<h2>Safety first</h2>\n<ul>\n<li><strong>The hotline isn't only for couples.</strong> The federal law that funds it covers violence and threats of violence by a blood relative or someone you live with. Ask for a shelter or advocate near you.</li>\n<li><strong>If you're older or have a disability,</strong> you can also call Adult Protective Services. The Eldercare Locator, 1-800-677-1116, can help you find it.</li>\n<li><strong>Use a safe phone or computer.</strong> Your relative may be able to see calls, texts and this page on yours.</li>\n<li><strong>If you have a service animal,</strong> shelters generally have to allow it. Rules for pets vary, so ask.</li>\n</ul>\n<h2>Does VAWA cover a parent or other relative?</h2>\n<p>It can. VAWA is the federal law that protects the housing of people facing abuse. HUD's definition of domestic violence starts with spouses and partners. It also covers crimes of violence by \"any other person\" if your state's domestic or family violence law protects you from them (24 CFR 5.2003). States differ on which relatives and which acts count, so ask an advocate or legal aid. Stalking is covered too, and HUD's definition doesn't depend on who does it.</p>\n<p>If the housing authority asks for proof in writing, you have at least 14 business days. You choose the proof, and one choice is form HUD-5382, which you fill out yourself. They have to keep what you tell them strictly confidential (24 CFR 5.2007).</p>\n<h2>Moving the voucher to another city or state</h2>\n<p>This is called portability. You can ask to use a voucher anywhere in the country where a housing authority runs the program (24 CFR 982.353). Your housing authority can say no if the move would cost it more and it doesn't have the money, or if you broke certain program rules. Its limits on how often or how soon you can move don't apply when you need to move to be safe from abuse (24 CFR 982.353(c)(4) and 982.354(c)(2)).</p>\n<p><strong>Ask before the voucher expires.</strong> The new housing authority has to give you a voucher that lasts at least 30 days past the old one's end date. If yours runs out before you get there, your current housing authority decides whether to extend it (24 CFR 982.355(c)(13)).</p>\n<p>In <a href=\"/resources/guides/source-of-income-protections\">some states</a>, Maryland for one, landlords can't turn you down for having a voucher.</p>\n<h2>Ask for more time</h2>\n<p>If your disability makes the search take longer, they must give you the extra time you reasonably need (24 CFR 982.303(b)(2)). The clock also stops while they review a landlord's paperwork. If they refuse, see <a href=\"/resources/questions/housing-authority-wont-follow-hud-rules\">how to push back</a>.</p>\n<h2>What to send</h2>\n<blockquote><p>\"My voucher expires on [date]. I'm not safe where I live because of abuse by someone in my home. I'm asking for three things in writing:</p>\n<p>1. Approve moving my voucher to [city or county, state] under 24 CFR 982.353 and 982.355.</p>\n<p>2. Extend my voucher by [number] days as a reasonable accommodation for my disability, under 24 CFR 982.303(b)(2).</p>\n<p>3. Keep this confidential under 24 CFR 5.2007. Don't call or write to my home. Contact me only at [safe phone, email or mailing address].</p>\n<p>Please send me form HUD-5382 if you need it.\"</p></blockquote>\n<h2>Keep your relative out of the search</h2>\n<ul>\n<li>Give landlords a phone number and a new email only you can open.</li>\n<li>Get mail at a P.O. box or with someone you trust. Some states, like California, have an address confidentiality program that gives you a substitute mailing address.</li>\n<li>Ask a caseworker or advocate to be the contact for landlords.</li>\n</ul>\n<h2>Don't pay anyone online to find you a place</h2>\n<p>If someone on social media wants cash, a gift card or an app transfer up front, treat it as a scam. Don't send your ID or a copy of your voucher either. Your housing authority should have a free list of landlords or other search help. If you already paid, see our <a href=\"/resources/guides/rental-scams\">rental scams guide</a>.</p>",
+    "links": [
+      {
+        "href": "/who-we-help/dv-survivors",
+        "label": "Housing Help for Domestic Violence Survivors",
+        "note": "Shelter, VAWA rights and longer-term housing."
+      },
+      {
+        "href": "/resources/questions/port-voucher-when-pha-not-absorbing",
+        "label": "Porting When They Aren't Absorbing",
+        "note": "What to say if the new housing authority says it isn't absorbing vouchers."
+      },
+      {
+        "href": "/blog/posts/moving-with-section-8-voucher",
+        "label": "Moving With Your Section 8 Voucher",
+        "note": "How to time the paperwork and the move."
+      }
+    ],
+    "official": {
+      "url": "https://www.thehotline.org/get-help/",
+      "label": "National Domestic Violence Hotline",
+      "note": "Call, text or chat, 24 hours a day. Use a device your relative can't check."
+    },
+    "sources": [
+      {
+        "url": "https://www.thehotline.org/get-help/",
+        "label": "National Domestic Violence Hotline: Call, text or chat"
+      },
+      {
+        "url": "https://www.govinfo.gov/link/uscode/42/10402",
+        "label": "42 U.S.C. 10402(4): Family violence includes blood relatives and people you live with"
+      },
+      {
+        "url": "https://www.law.cornell.edu/uscode/text/42/10413",
+        "label": "42 U.S.C. 10413: The national hotline serves victims of family violence"
+      },
+      {
+        "url": "https://acl.gov/programs/elder-justice/supporting-adult-protective-services",
+        "label": "Administration for Community Living: Adult Protective Services"
+      },
+      {
+        "url": "https://eldercare.acl.gov/",
+        "label": "Eldercare Locator, U.S. Administration for Community Living"
+      },
+      {
+        "url": "https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/",
+        "label": "ADA Title III regulations: Homeless shelters (36.104) and service animals (36.302)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.2003",
+        "label": "24 CFR 5.2003: VAWA definitions of domestic violence and stalking (eCFR)"
+      },
+      {
+        "url": "https://www.govinfo.gov/link/uscode/34/12291",
+        "label": "34 U.S.C. 12291(a)(12): Federal definition of domestic violence"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.2007",
+        "label": "24 CFR 5.2007: Proof and confidentiality under VAWA (eCFR)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/OCHCO/documents/5382.pdf",
+        "label": "HUD-5382: Certification of Domestic Violence, Dating Violence, Sexual Assault, or Stalking (PDF)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.353",
+        "label": "24 CFR 982.353: Where you can use a voucher (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.354",
+        "label": "24 CFR 982.354: When a housing authority can deny a move (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.355",
+        "label": "24 CFR 982.355: Portability and the 30-day rule (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: Voucher term, extensions and suspension (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.301",
+        "label": "24 CFR 982.301: List of landlords or other search help (eCFR)"
+      },
+      {
+        "url": "https://oag.maryland.gov/i-need-to/Documents/pdfs/Source_of_iIncome_Factsheet.pdf",
+        "label": "Maryland Attorney General: Source of income discrimination, including vouchers (PDF)"
+      },
+      {
+        "url": "https://www.sos.ca.gov/registries/safe-home/applicants",
+        "label": "California Secretary of State: Safe at Home address program"
+      },
+      {
+        "url": "https://consumer.ftc.gov/articles/rental-listing-scams",
+        "label": "Federal Trade Commission: Rental listing scams"
+      }
+    ]
+  },
+  "es": {
+    "question": "Tengo una discapacidad y un cupón de Sección 8 que está por vencer. El familiar con quien vivo me amenaza y se entromete cuando llaman los dueños. ¿Cómo salgo de aquí y me llevo el cupón a otro lugar?",
+    "title": "Dejar a un familiar abusivo y salvar su cupón",
+    "description": "Un familiar lo amenaza y su cupón está por vencer. A quién llamar esta noche, cómo llevar el cupón a otro estado y una carta para enviar ahora mismo.",
+    "h1": "¿Cómo dejo a un familiar abusivo sin perder mi cupón?",
+    "crumb": "Dejar a un familiar abusivo",
+    "asked": "diciembre de 2026",
+    "updated": "28 de diciembre de 2026",
+    "short_answer": "Si está en peligro, llame al 911. Para encontrar un lugar seguro y hacer un plan, llame a la Línea Nacional contra la Violencia Doméstica al 1-800-799-7233 o envíe START al 88788, desde un teléfono que su familiar no pueda revisar. Luego, antes de que venza el cupón, escriba a la autoridad de vivienda. Pida más tiempo, permiso para trasladar el cupón y confidencialidad.",
+    "body_html": "<h2>Primero, su seguridad</h2>\n<ul>\n<li><strong>La línea no es solo para parejas.</strong> La ley federal que la financia incluye la violencia y las amenazas de violencia de un pariente de sangre o de alguien con quien usted vive. Pida un refugio o un defensor (<em>advocate</em>) cerca de usted.</li>\n<li><strong>Si es una persona mayor o tiene una discapacidad,</strong> también puede llamar a los Servicios de Protección para Adultos (<em>Adult Protective Services</em>). El Eldercare Locator, 1-800-677-1116, puede ayudarlo a encontrarlos.</li>\n<li><strong>Use un teléfono o una computadora segura.</strong> Quizá su familiar pueda ver las llamadas, los mensajes y esta página en el suyo.</li>\n<li><strong>Si tiene un animal de servicio,</strong> por lo general los refugios tienen que aceptarlo. Las reglas para mascotas varían, así que pregunte.</li>\n</ul>\n<h2>¿VAWA cubre a un padre, una madre u otro familiar?</h2>\n<p>Puede cubrirlo. VAWA es la ley federal que protege la vivienda de quienes sufren abuso. La definición de violencia doméstica de HUD empieza con cónyuges y parejas. También incluye los delitos violentos de \"cualquier otra persona\" si la ley de violencia doméstica o familiar de su estado lo protege de ella (24 CFR 5.2003). Cada estado decide qué familiares y qué actos cuentan, así que pregunte a un defensor o a ayuda legal. El acoso (<em>stalking</em>) también está cubierto, y la definición de HUD no depende de quién lo cometa.</p>\n<p>Si la autoridad de vivienda le pide pruebas por escrito, usted tiene por lo menos 14 días hábiles. Usted elige la prueba, y una opción es el formulario HUD-5382, que llena usted mismo. Ellos deben mantener en estricta confidencialidad lo que usted les cuente (24 CFR 5.2007).</p>\n<h2>Llevar el cupón a otra ciudad o a otro estado</h2>\n<p>Esto se llama portabilidad. Puede pedir usar el cupón en cualquier parte del país donde una autoridad de vivienda administre el programa (24 CFR 982.353). La suya puede negarse si la mudanza le costaría más y no tiene el dinero, o si usted violó ciertas reglas del programa. Sus límites sobre cada cuánto o qué tan pronto puede mudarse no se aplican cuando necesita mudarse para estar a salvo del abuso (24 CFR 982.353(c)(4) y 982.354(c)(2)).</p>\n<p><strong>Pídalo antes de que venza el cupón.</strong> La nueva autoridad de vivienda debe darle un cupón que dure por lo menos 30 días más que la fecha de vencimiento del anterior. Si el suyo vence antes de que usted llegue, su autoridad actual decide si lo extiende (24 CFR 982.355(c)(13)).</p>\n<p>En <a href=\"/es/recursos/guias/protecciones-fuente-ingreso\">algunos estados</a>, como Maryland, los dueños no pueden rechazarlo por tener un cupón.</p>\n<h2>Pida más tiempo</h2>\n<p>Si por su discapacidad la búsqueda le toma más tiempo, deben darle el tiempo adicional que razonablemente necesite (24 CFR 982.303(b)(2)). El plazo también se detiene mientras revisan los papeles de un dueño. Si se niegan, vea <a href=\"/es/recursos/preguntas/autoridad-de-vivienda-no-sigue-reglas-de-hud\">cómo reclamar</a>.</p>\n<h2>Qué enviar</h2>\n<blockquote><p>\"Mi cupón vence el [fecha]. No estoy a salvo donde vivo por el abuso de alguien de mi hogar. Pido tres cosas por escrito:</p>\n<p>1. Aprueben el traslado de mi cupón a [ciudad o condado, estado] según el 24 CFR 982.353 y 982.355.</p>\n<p>2. Extiendan mi cupón [número] días como adaptación razonable por mi discapacidad, según el 24 CFR 982.303(b)(2).</p>\n<p>3. Mantengan esto confidencial según el 24 CFR 5.2007. No llamen ni escriban a mi casa. Comuníquense conmigo solo por [teléfono, correo electrónico o dirección postal segura].</p>\n<p>Si necesitan el formulario HUD-5382, por favor envíenmelo.\"</p></blockquote>\n<h2>Mantenga a su familiar fuera de la búsqueda</h2>\n<ul>\n<li>Dé a los dueños un número de teléfono y un correo electrónico nuevo que solo usted pueda abrir.</li>\n<li>Reciba el correo en un apartado postal o con alguien de confianza. Algunos estados, como California, tienen un programa de confidencialidad de domicilio que le da una dirección postal sustituta.</li>\n<li>Pida a un trabajador social o a un defensor que sea el contacto para los dueños.</li>\n</ul>\n<h2>No le pague a nadie en internet para que le busque vivienda</h2>\n<p>Si alguien en las redes sociales le pide efectivo, una tarjeta de regalo o una transferencia por aplicación por adelantado, trátelo como una estafa. Tampoco envíe su identificación ni una copia de su cupón. Su autoridad de vivienda debe tener una lista gratuita de dueños u otra ayuda para buscar. Si ya pagó, vea nuestra <a href=\"/es/recursos/guias/estafas-de-alquiler\">guía sobre estafas de alquiler</a>.</p>",
+    "links": [
+      {
+        "href": "/es/a-quienes-ayudamos/sobrevivientes-violencia-domestica",
+        "label": "Ayuda de vivienda para sobrevivientes de violencia doméstica",
+        "note": "Refugio, derechos bajo VAWA y vivienda a largo plazo."
+      },
+      {
+        "href": "/es/recursos/preguntas/portar-cupon-cuando-no-absorben",
+        "label": "Portar su cupón cuando no están absorbiendo",
+        "note": "Qué decir si la nueva autoridad de vivienda dice que no absorbe cupones."
+      },
+      {
+        "href": "/es/blog/posts/mudarse-con-voucher-section-8",
+        "label": "Mudarse con su cupón de Sección 8",
+        "note": "Cómo planear los papeles y la mudanza."
+      }
+    ],
+    "official": {
+      "url": "https://espanol.thehotline.org/",
+      "label": "Línea Nacional contra la Violencia Doméstica",
+      "note": "Llame, envíe un texto o chatee, las 24 horas. Use un aparato que su familiar no pueda revisar."
+    },
+    "sources": [
+      {
+        "url": "https://espanol.thehotline.org/",
+        "label": "Línea Nacional contra la Violencia Doméstica"
+      },
+      {
+        "url": "https://www.govinfo.gov/link/uscode/42/10402",
+        "label": "42 U.S.C. 10402(4): la violencia familiar incluye a parientes de sangre y personas con quienes vive (en inglés)"
+      },
+      {
+        "url": "https://www.law.cornell.edu/uscode/text/42/10413",
+        "label": "42 U.S.C. 10413: la línea nacional atiende a víctimas de violencia familiar (en inglés)"
+      },
+      {
+        "url": "https://acl.gov/programs/elder-justice/supporting-adult-protective-services",
+        "label": "Administración para la Vida Comunitaria: Servicios de Protección para Adultos (en inglés)"
+      },
+      {
+        "url": "https://eldercare.acl.gov/",
+        "label": "Eldercare Locator, Administración para la Vida Comunitaria (en inglés)"
+      },
+      {
+        "url": "https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/",
+        "label": "Reglas del Título III de la ADA: refugios (36.104) y animales de servicio (36.302) (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.2003",
+        "label": "24 CFR 5.2003: definiciones de violencia doméstica y acoso en VAWA (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.govinfo.gov/link/uscode/34/12291",
+        "label": "34 U.S.C. 12291(a)(12): definición federal de violencia doméstica (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-5.2007",
+        "label": "24 CFR 5.2007: pruebas y confidencialidad bajo VAWA (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/sites/default/files/OCHCO/documents/5382.pdf",
+        "label": "HUD-5382: certificación de violencia doméstica, violencia en el noviazgo, agresión sexual o acoso (PDF, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.353",
+        "label": "24 CFR 982.353: dónde puede usar un cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.354",
+        "label": "24 CFR 982.354: cuándo una autoridad de vivienda puede negar una mudanza (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.355",
+        "label": "24 CFR 982.355: portabilidad y la regla de los 30 días (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.303",
+        "label": "24 CFR 982.303: plazo del cupón, extensiones y suspensión (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.301",
+        "label": "24 CFR 982.301: lista de dueños u otra ayuda para buscar (eCFR, en inglés)"
+      },
+      {
+        "url": "https://oag.maryland.gov/i-need-to/Documents/pdfs/Source_of_iIncome_Factsheet.pdf",
+        "label": "Fiscal General de Maryland: discriminación por fuente de ingresos, incluidos los cupones (PDF, en inglés)"
+      },
+      {
+        "url": "https://www.sos.ca.gov/registries/safe-home/applicants",
+        "label": "Secretaría de Estado de California: programa de domicilio Safe at Home (en inglés)"
+      },
+      {
+        "url": "https://consumer.ftc.gov/articles/rental-listing-scams",
+        "label": "Comisión Federal de Comercio: estafas con anuncios de alquiler (en inglés)"
+      }
+    ]
+  }
+}
