@@ -58,6 +58,7 @@ Exit status: 0 = clean, 1 = offenders found (listed on stderr), 2 = usage error.
 """
 
 import os
+import re
 import subprocess
 import sys
 
