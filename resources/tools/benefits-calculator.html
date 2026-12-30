@@ -933,7 +933,7 @@
                     <ul class="tips-list">
                         <li><strong>Section 8 rent:</strong> You typically pay 30% of your adjusted income, with deductions for dependents and elderly/disabled household members</li>
                         <li><strong>SNAP and shelter:</strong> When Section 8 lowers your rent, your SNAP benefit may decrease because SNAP's shelter deduction gets smaller when your housing costs go down</li>
-                        <li><strong>SSI limits:</strong> SSI pays up to $994/month federally in 2026. Most other income lowers it dollar for dollar after $20, but only half of your earnings above $85 counts. SSDI is more generous for work</li>
+                        <li><strong>SSI limits:</strong> SSI pays one person up to $1,029/month federally in 2027 ($994 in 2026). Most other income lowers it dollar for dollar after $20, but only half of your earnings above $85 counts. SSDI is more generous for work</li>
                         <li><strong>Medicaid varies:</strong> Each state is different. Most states cover you if income is below 100–138% of the federal poverty line</li>
                         <li><strong>Work incentives:</strong> Some programs have work incentives, student exclusions, or blind/disabled work expense rules that let you keep more of what you earn</li>
                         <li><strong>Earning more is worth it:</strong> You almost always come out ahead when you earn more, even if some benefits go down. The income slider shows it</li>
@@ -942,8 +942,8 @@
 
                 <!-- Disclaimer -->
                 <div class="disclaimer">
-                    <p style="font-weight:600;color:var(--color-primary,#2a644b);margin:0 0 0.5rem;">2026 data, updated July 2026</p>
-                    <p><strong>Important:</strong> These are estimates based on 2026 federal guidelines. Actual benefit amounts vary widely by:</p>
+                    <p style="font-weight:600;color:var(--color-primary,#2a644b);margin:0 0 0.5rem;">Amounts updated December 30, 2026</p>
+                    <p><strong>Important:</strong> These are estimates. From January 1, 2027 they use the 2027 SSI rate and HUD's 2027 deductions, along with fiscal year 2027 SNAP amounts and the 2026 poverty guidelines. Actual benefit amounts vary widely by:</p>
                     <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
                         <li>Your state or local area (rules differ a lot)</li>
                         <li>Details of your situation (assets, expenses, dependents, disabilities, student status)</li>
@@ -999,9 +999,10 @@
         const SNAP_STANDARD_DEDUCTION = { 1: 217, 2: 217, 3: 217, 4: 229, 5: 268, 6: 308, 7: 308, 8: 308 };
         const SNAP_SHELTER_CAP = 769;
 
-        // SSI federal benefit rate: 2026 individual rate (2.8% COLA effective Jan 2026).
+        // SSI federal benefit rate for one person: $1,029 from Jan 2027 (3.6% COLA), $994 in 2026.
         // Source: SSA, https://www.ssa.gov/oact/cola/SSI.html
-        const SSI_RATE = 994;
+        const IS_2027 = new Date() >= new Date('2027-01-01T00:00:00');
+        const SSI_RATE = IS_2027 ? 1029 : 994;
 
         // Get form elements
         const householdSizeInput = document.getElementById('household-size');
@@ -1052,10 +1053,10 @@
         // Calculate Section 8 rent
         function calcSection8Rent(income, householdSize) {
             // HUD annual deductions (24 CFR 5.611), converted to monthly because income here is monthly:
-            // $480 per dependent and $400 per elderly/disabled family (HOTMA amounts, $525 / $575,
-            // apply from Jan 1, 2027). Dependents can't exceed the other household members.
+            // from Jan 1, 2027 the CY2027 HOTMA amounts ($525 per dependent, $575 per elderly/disabled family);
+            // before that, $480 / $400. Dependents can't exceed the other household members.
             const dependents = Math.min(Math.max(0, parseInt(dependentsInput.value) || 0), Math.max(0, householdSize - 1));
-            const annualDeductions = (dependents * 480) + (elderlyDisabledInput.checked ? 400 : 0);
+            const annualDeductions = (dependents * (IS_2027 ? 525 : 480)) + (elderlyDisabledInput.checked ? (IS_2027 ? 575 : 400) : 0);
             const adjustedIncome = Math.max(0, income - annualDeductions / 12);
             // Total Tenant Payment: the greater of 30% of monthly adjusted income or 10% of monthly
             // gross income (24 CFR 5.628). A PHA may also set a minimum rent of up to $50.

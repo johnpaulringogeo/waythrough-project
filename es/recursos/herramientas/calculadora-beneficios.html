@@ -917,7 +917,7 @@
                     <ul class="tips-list">
                         <li><strong>Renta de Sección 8:</strong> Usted t&iacute;picamente paga el 30% de su ingreso ajustado, con deducciones por dependientes y miembros del hogar mayores/con discapacidad</li>
                         <li><strong>SNAP y vivienda:</strong> Cuando Sección 8 reduce su renta, su beneficio de SNAP puede disminuir porque la deducción de vivienda de SNAP se hace más pequeña cuando bajan sus costos de vivienda</li>
-                        <li><strong>L&iacute;mites de SSI:</strong> SSI paga hasta $994/mes a nivel federal en 2026. La mayor&iacute;a de los otros ingresos lo reducen d&oacute;lar por d&oacute;lar despu&eacute;s de $20, pero solo cuenta la mitad de lo que gana trabajando por encima de $85. SSDI es m&aacute;s generoso con el trabajo</li>
+                        <li><strong>L&iacute;mites de SSI:</strong> SSI le paga a una persona hasta $1,029/mes a nivel federal en 2027 ($994 en 2026). La mayor&iacute;a de los otros ingresos lo reducen d&oacute;lar por d&oacute;lar despu&eacute;s de $20, pero solo cuenta la mitad de lo que gana trabajando por encima de $85. SSDI es m&aacute;s generoso con el trabajo</li>
                         <li><strong>Medicaid var&iacute;a:</strong> Cada estado es diferente. La mayor&iacute;a de los estados lo cubren si el ingreso est&aacute; por debajo del 100-138% de la l&iacute;nea federal de pobreza</li>
                         <li><strong>Incentivos laborales:</strong> Algunos programas tienen incentivos laborales, exclusiones para estudiantes o reglas de gastos de trabajo para ciegos/discapacitados que le permiten quedarse con m&aacute;s de lo que gana</li>
                         <li><strong>Ganar m&aacute;s vale la pena:</strong> Casi siempre sale ganando cuando gana m&aacute;s, aunque algunos beneficios bajen. El control deslizante de ingresos se lo muestra</li>
@@ -925,8 +925,8 @@
                 </div>
 
                 <div class="disclaimer">
-                    <p style="font-weight:600;color:var(--color-primary,#2a644b);margin:0 0 0.5rem;">Datos de 2026, actualizado julio 2026</p>
-                    <p><strong>Importante:</strong> Estos son estimados basados en las pautas federales de 2026. Los montos reales de beneficios var&iacute;an ampliamente seg&uacute;n:</p>
+                    <p style="font-weight:600;color:var(--color-primary,#2a644b);margin:0 0 0.5rem;">Montos actualizados el 30 de diciembre de 2026</p>
+                    <p><strong>Importante:</strong> Estos son estimados. Desde el 1 de enero de 2027 usan la tasa de SSI y las deducciones de HUD de 2027, junto con los montos de SNAP del año fiscal 2027 y las guías de pobreza de 2026. Los montos reales de beneficios var&iacute;an ampliamente seg&uacute;n:</p>
                     <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
                         <li>Su estado o &aacute;rea local (las reglas cambian mucho de un lugar a otro)</li>
                         <li>Detalles de su situaci&oacute;n (activos, gastos, dependientes, discapacidades, estatus de estudiante)</li>
@@ -981,9 +981,10 @@
         const SNAP_STANDARD_DEDUCTION = { 1: 217, 2: 217, 3: 217, 4: 229, 5: 268, 6: 308, 7: 308, 8: 308 };
         const SNAP_SHELTER_CAP = 769;
 
-        // SSI federal benefit rate: 2026 individual rate (2.8% COLA effective Jan 2026).
+        // SSI federal benefit rate for one person: $1,029 from Jan 2027 (3.6% COLA), $994 in 2026.
         // Source: SSA, https://www.ssa.gov/oact/cola/SSI.html
-        const SSI_RATE = 994;
+        const IS_2027 = new Date() >= new Date('2027-01-01T00:00:00');
+        const SSI_RATE = IS_2027 ? 1029 : 994;
 
         // Get form elements
         const householdSizeInput = document.getElementById('household-size');
@@ -1034,10 +1035,10 @@
         // Calculate Section 8 rent
         function calcSection8Rent(income, householdSize) {
             // HUD annual deductions (24 CFR 5.611), converted to monthly because income here is monthly:
-            // $480 per dependent and $400 per elderly/disabled family (HOTMA amounts, $525 / $575,
-            // apply from Jan 1, 2027). Dependents can't exceed the other household members.
+            // from Jan 1, 2027 the CY2027 HOTMA amounts ($525 per dependent, $575 per elderly/disabled family);
+            // before that, $480 / $400. Dependents can't exceed the other household members.
             const dependents = Math.min(Math.max(0, parseInt(dependentsInput.value) || 0), Math.max(0, householdSize - 1));
-            const annualDeductions = (dependents * 480) + (elderlyDisabledInput.checked ? 400 : 0);
+            const annualDeductions = (dependents * (IS_2027 ? 525 : 480)) + (elderlyDisabledInput.checked ? (IS_2027 ? 575 : 400) : 0);
             const adjustedIncome = Math.max(0, income - annualDeductions / 12);
             // Total Tenant Payment: the greater of 30% of monthly adjusted income or 10% of monthly
             // gross income (24 CFR 5.628). A PHA may also set a minimum rent of up to $50.

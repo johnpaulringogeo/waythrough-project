@@ -156,10 +156,10 @@
 
             <label for="rules">Which rules does your housing authority use?</label>
             <select id="rules">
-                <option value="now">Current rules (most housing authorities through Dec 31, 2026)</option>
-                <option value="2027">New HOTMA rules (most housing authorities from Jan 1, 2027)</option>
+                <option value="now">Older rules (rent that took effect before your housing authority switched)</option>
+                <option value="2027">2027 HOTMA rules (most rents that take effect on or after Jan 1, 2027)</option>
             </select>
-            <p style="font-size:0.85rem;color:var(--color-text-light);margin-top:6px;">HUD enforces the new income rules (HOTMA) for most housing authorities from January 1, 2027 (Notice PIH 2026-15). Your housing authority can tell you which rules apply to you.</p>
+            <p style="font-size:0.85rem;color:var(--color-text-light);margin-top:6px;">At most housing authorities, HUD requires the new income rules (HOTMA) for every rent calculation that takes effect on or after January 1, 2027 (Notice PIH 2026-15). A rent set earlier keeps the older amounts until your next recertification. Moving to Work agencies and a few others switch later, so ask yours which rules it uses.</p>
 
             <button class="kyn-btn" id="calcBtn">Calculate My Numbers</button>
         </div>
@@ -242,7 +242,7 @@
             const annualIncome = monthlyIncome * 12;
 
             // --- Section 8 Rent Calculation ---
-            // HUD deductions (24 CFR 5.611). Current amounts, or the HOTMA amounts HUD enforces for most
+            // HUD deductions (24 CFR 5.611). Older amounts, or the HOTMA amounts HUD enforces for most
             // housing authorities from Jan 1, 2027 (Notice PIH 2026-15; CY2027 inflation-adjusted table).
             const R = document.getElementById('rules').value === '2027'
                 ? { dep: 525, elderly: 575, medPct: 10 }

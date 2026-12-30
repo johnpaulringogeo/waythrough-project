@@ -187,10 +187,10 @@
 
             <label for="rules">¿Qué reglas usa su autoridad de vivienda?</label>
             <select id="rules">
-                <option value="now">Reglas actuales (la mayoría de las autoridades hasta el 31 de diciembre de 2026)</option>
-                <option value="2027">Nuevas reglas de HOTMA (la mayoría de las autoridades desde el 1 de enero de 2027)</option>
+                <option value="now">Reglas anteriores (renta que entró en vigor antes del cambio de su autoridad)</option>
+                <option value="2027">Reglas de HOTMA de 2027 (la mayoría de las rentas que entran en vigor desde el 1 de enero de 2027)</option>
             </select>
-            <p style="font-size:0.85rem;color:var(--color-text-light);margin-top:6px;">HUD aplica las nuevas reglas de ingresos (HOTMA) en la mayoría de las autoridades de vivienda desde el 1 de enero de 2027 (Aviso PIH 2026-15). Su autoridad de vivienda le puede decir qué reglas le aplican.</p>
+            <p style="font-size:0.85rem;color:var(--color-text-light);margin-top:6px;">En la mayoría de las autoridades de vivienda, HUD exige las nuevas reglas de ingresos (HOTMA) en todo cálculo de renta que entre en vigor el 1 de enero de 2027 o después (Aviso PIH 2026-15). Una renta fijada antes sigue con los montos anteriores hasta su próxima recertificación. Las agencias de Moving to Work y unas pocas más cambian después, así que pregunte a la suya qué reglas usa.</p>
 
             <button class="kyn-btn" id="calcBtn">Calcular Mis Números</button>
         </div>
@@ -273,7 +273,7 @@
             const annualIncome = monthlyIncome * 12;
 
             // --- Cálculo de Renta Sección 8 ---
-            // HUD deductions (24 CFR 5.611). Current amounts, or the HOTMA amounts HUD enforces for most
+            // HUD deductions (24 CFR 5.611). Older amounts, or the HOTMA amounts HUD enforces for most
             // housing authorities from Jan 1, 2027 (Notice PIH 2026-15; CY2027 inflation-adjusted table).
             const R = document.getElementById('rules').value === '2027'
                 ? { dep: 525, elderly: 575, medPct: 10 }
