@@ -13,7 +13,8 @@
   "apply_url": "https://housing.virginiabeach.gov/housing-choice-voucher",
   "city_slug": "virginia-beach",
   "state_slug": "virginia",
-  "updated": "November 5, 2026",
+  "updated": "December 30, 2026",
+  "alert_html": "<h2>Already on the Virginia Beach voucher list? You must update between January 4 and 20, 2027</h2>\n<p><strong>This is not an opening for new applicants.</strong> The list is closed to new applications. The City is updating it, and every household already on the Housing Choice Voucher (Section 8) list must complete <a href=\"https://housing.virginiabeach.gov/housing-choice-voucher/save-my-spot\" target=\"_blank\" rel=\"noopener\">\"Save My Spot\"</a> between January 4, 2027 and 11:59 p.m. on January 20, 2027. You have to do it even if nothing changed. The City says households that do not finish by the deadline \"will be removed from the waitlist.\"</p>\n<ul>\n<li><strong>Online:</strong> log in at <a href=\"https://www.assistancecheck.com\" target=\"_blank\" rel=\"noopener\">AssistanceCheck.com</a>, select \"View,\" and follow the instructions on the City of Virginia Beach page.</li>\n<li><strong>Paper form:</strong> call <a href=\"tel:+17573855374\">757-385-5374</a> or email HCVSaveMySpot@VBgov.com with the head of household's full legal name and contact information. You can also pick one up at the office. The form must be postmarked or received by January 20, 2027.</li>\n<li><strong>In person, or to return the form:</strong> Municipal Center, 2424 Courthouse Drive, Building 18A, Virginia Beach, VA 23456, Monday to Friday, 8:30 a.m. to 4:30 p.m.</li>\n</ul>\n<p><strong>If January 20 has passed and you did not finish,</strong> call <a href=\"tel:+17573855374\">757-385-5374</a> and ask whether you can be put back on the list. If a family member's disability kept you from responding, say so: HUD's rule says you must be put back in your former position (24 CFR 982.204(c)(2)). Checked December 30, 2026.</p>",
   "intro": "If you are searching for the \"Virginia Beach Redevelopment and Housing Authority,\" here is the key thing to know: there isn't one. Unlike Norfolk, Chesapeake, Portsmouth and most of its Hampton Roads neighbors, Virginia Beach has no separate redevelopment and housing authority. Section 8 Housing Choice Vouchers here are run by a department of the city government, the Department of Housing and Neighborhood Preservation, which states plainly that it \"administers the federally funded Housing Choice Voucher (HCV) program for Virginia Beach.\" HUD lists it as PHA VA039 under the name \"Va. Beach Dept. of Hsg and Neighborhood Pres.\" This page explains how that department works, what its waiting-list status actually is, how to reach the right people, and what your options are in the neighboring cities that do run public housing.",
   "programs": [
     "Housing Choice Voucher (Section 8)",
@@ -26,7 +27,7 @@
     {
       "program": "Housing Choice Voucher (Section 8)",
       "status": "Closed",
-      "note": "Closed and not accepting applications (checked November 5, 2026). The department's waiting-list FAQ says: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted.\" It adds the detail that matters most: \"The Housing Choice Voucher waiting list for Virginia Beach reopened on Tuesday, Nov. 9, 2021, and closed the same day.\" No reopening date has been set. If you applied in 2021, the department says \"the easiest way to check the status of your application any time is to log into your account at www.assistancecheck.com.\""
+      "note": "Closed and not accepting new applications (checked December 30, 2026). If you are already on the list, you must complete the City's Save My Spot update between January 4 and January 20, 2027 to stay on it; see the top of this page. The department's waiting-list FAQ says: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted.\" It adds the detail that matters most: \"The Housing Choice Voucher waiting list for Virginia Beach reopened on Tuesday, Nov. 9, 2021, and closed the same day.\" No reopening date has been set. If you applied in 2021, the department says \"the easiest way to check the status of your application any time is to log into your account at www.assistancecheck.com.\""
     },
     {
       "program": "Public housing in Virginia Beach",
@@ -52,7 +53,7 @@
     },
     {
       "q": "Is the Virginia Beach Section 8 waiting list open?",
-      "a": "No. As of November 5, 2026 the department states: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted.\" The list has been closed for years. Its own FAQ says the list \"reopened on Tuesday, Nov. 9, 2021, and closed the same day,\" and no reopening date has been announced since. That one-day pattern is worth planning around: if it happens again, you will need to apply within hours, not weeks."
+      "a": "No. As of December 30, 2026 the department states: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted.\" The list has been closed for years. Its own FAQ says the list \"reopened on Tuesday, Nov. 9, 2021, and closed the same day,\" and no reopening date has been announced since. That one-day pattern is worth planning around: if it happens again, you will need to apply within hours, not weeks."
     },
     {
       "q": "Why is the wait so long, and how many vouchers are there?",
@@ -64,7 +65,7 @@
     },
     {
       "q": "I applied years ago. How do I check my place on the list?",
-      "a": "Log in at www.assistancecheck.com, which the department names as \"the easiest way to check the status of your application any time.\" There is also a fuller portal, Assistance Connect, described as \"a secure website where you can access your case file, submit and track requests, communicate with Rental Housing staff, and more.\" You have to be set up for it: email VBAssistConnect@vbgov.com or call (757) 385-5787. Keep your address and phone current either way, because if the department cannot reach you when your name comes up, you can lose your place."
+      "a": "Everyone already on the list also has to complete the City's Save My Spot update between January 4 and January 20, 2027, or be removed; if you missed it, call 757-385-5374. To check your status, log in at www.assistancecheck.com, which the department names as \"the easiest way to check the status of your application any time.\" There is also a fuller portal, Assistance Connect, described as \"a secure website where you can access your case file, submit and track requests, communicate with Rental Housing staff, and more.\" You have to be set up for it: email VBAssistConnect@vbgov.com or call (757) 385-5787. Keep your address and phone current either way, because if the department cannot reach you when your name comes up, you can lose your place."
     },
     {
       "q": "Where do I look for public housing near Virginia Beach?",
@@ -79,6 +80,10 @@
     {
       "label": "City of Virginia Beach - Housing Choice Voucher (who administers it)",
       "url": "https://housing.virginiabeach.gov/housing-choice-voucher"
+    },
+    {
+      "label": "City of Virginia Beach - Save My Spot (January 4 to 20, 2027 waiting-list update)",
+      "url": "https://housing.virginiabeach.gov/housing-choice-voucher/save-my-spot"
     },
     {
       "label": "City of Virginia Beach - Housing Choice Voucher Waiting List FAQs (list closed, Nov. 9, 2021 opening, preferences)",
@@ -115,7 +120,8 @@
   ],
   "es": {
     "serves": "la ciudad de Virginia Beach, Virginia",
-    "updated": "5 de noviembre de 2026",
+    "updated": "30 de diciembre de 2026",
+    "alert_html": "<h2>¿Ya está en la lista de vales de Virginia Beach? Debe actualizar sus datos del 4 al 20 de enero de 2027</h2>\n<p><strong>Esto no es una apertura para solicitantes nuevos.</strong> La lista está cerrada a solicitudes nuevas. La Ciudad la está actualizando, y cada hogar que ya está en la lista de Housing Choice Voucher (Sección 8) tiene que completar <a href=\"https://housing.virginiabeach.gov/housing-choice-voucher/save-my-spot\" target=\"_blank\" rel=\"noopener\">\"Save My Spot\"</a> (en inglés) entre el 4 de enero de 2027 y las 11:59 p.m. del 20 de enero de 2027. Tiene que hacerlo aunque nada haya cambiado. La Ciudad dice que los hogares que no terminen antes de la fecha límite \"will be removed from the waitlist\" (serán sacados de la lista de espera).</p>\n<ul>\n<li><strong>En línea:</strong> entre a <a href=\"https://www.assistancecheck.com\" target=\"_blank\" rel=\"noopener\">AssistanceCheck.com</a>, escoja \"View\" y siga las instrucciones de la página de la Ciudad de Virginia Beach.</li>\n<li><strong>Formulario en papel:</strong> llame al <a href=\"tel:+17573855374\">757-385-5374</a> o escriba a HCVSaveMySpot@VBgov.com con el nombre legal completo del jefe o la jefa del hogar y sus datos de contacto. También puede recogerlo en la oficina. El formulario debe tener matasellos del 20 de enero de 2027 o antes, o llegar a más tardar ese día.</li>\n<li><strong>En persona, o para entregar el formulario:</strong> Municipal Center, 2424 Courthouse Drive, Building 18A, Virginia Beach, VA 23456, de lunes a viernes de 8:30 a.m. a 4:30 p.m.</li>\n</ul>\n<p><strong>Si ya pasó el 20 de enero y no terminó,</strong> llame al <a href=\"tel:+17573855374\">757-385-5374</a> y pregunte si lo pueden devolver a la lista. Si no respondió por la discapacidad de un miembro de la familia, dígalo: la regla de HUD dice que deben devolverlo a su posición anterior (24 CFR 982.204(c)(2)). Verificado el 30 de diciembre de 2026.</p>",
     "intro": "Si usted está buscando la \"Virginia Beach Redevelopment and Housing Authority\", lo más importante que debe saber es esto: no existe. A diferencia de Norfolk, Chesapeake, Portsmouth y casi todas sus vecinas de Hampton Roads, Virginia Beach no tiene una autoridad de vivienda y reurbanización aparte. Aquí los vales de la Sección 8 los administra un departamento del gobierno municipal, el Department of Housing and Neighborhood Preservation, que declara con claridad que \"administers the federally funded Housing Choice Voucher (HCV) program for Virginia Beach\" (administra el programa federal de vales de vivienda para Virginia Beach). HUD lo registra como la agencia pública de vivienda VA039, con el nombre \"Va. Beach Dept. of Hsg and Neighborhood Pres.\" Esta página explica cómo funciona ese departamento, cuál es de verdad el estado de su lista de espera, cómo comunicarse con las personas indicadas y qué opciones tiene en las ciudades vecinas que sí administran vivienda pública.",
     "programs": [
       "Housing Choice Voucher (Sección 8)",
@@ -128,7 +134,7 @@
       {
         "program": "Housing Choice Voucher (Sección 8)",
         "status": "Cerrada",
-        "note": "Cerrada y sin aceptar solicitudes (verificado el 5 de noviembre de 2026). La sección de preguntas frecuentes del departamento dice: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted\" (la lista de espera de vales está cerrada y no se aceptan solicitudes nuevas). Añade el dato más importante: \"The Housing Choice Voucher waiting list for Virginia Beach reopened on Tuesday, Nov. 9, 2021, and closed the same day\" (reabrió el martes 9 de noviembre de 2021 y cerró ese mismo día). No hay fecha de reapertura. Si usted solicitó en 2021, el departamento dice que \"the easiest way to check the status of your application any time is to log into your account at www.assistancecheck.com\" (la forma más fácil de revisar su solicitud es entrar a su cuenta en ese sitio)."
+        "note": "Cerrada y sin aceptar solicitudes nuevas (verificado el 30 de diciembre de 2026). Si ya está en la lista, tiene que completar la actualización Save My Spot de la Ciudad entre el 4 y el 20 de enero de 2027 para seguir en ella; vea el principio de esta página. La sección de preguntas frecuentes del departamento dice: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted\" (la lista de espera de vales está cerrada y no se aceptan solicitudes nuevas). Añade el dato más importante: \"The Housing Choice Voucher waiting list for Virginia Beach reopened on Tuesday, Nov. 9, 2021, and closed the same day\" (reabrió el martes 9 de noviembre de 2021 y cerró ese mismo día). No hay fecha de reapertura. Si usted solicitó en 2021, el departamento dice que \"the easiest way to check the status of your application any time is to log into your account at www.assistancecheck.com\" (la forma más fácil de revisar su solicitud es entrar a su cuenta en ese sitio)."
       },
       {
         "program": "Vivienda pública en Virginia Beach",
@@ -154,7 +160,7 @@
       },
       {
         "q": "¿Está abierta la lista de espera de la Sección 8 de Virginia Beach?",
-        "a": "No. Al 5 de noviembre de 2026, el departamento declara: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted\" (la lista de espera de vales está cerrada y no se aceptan solicitudes nuevas). Lleva años cerrada. Su propia sección de preguntas dice que la lista \"reopened on Tuesday, Nov. 9, 2021, and closed the same day\" (reabrió el martes 9 de noviembre de 2021 y cerró ese mismo día), y desde entonces no se ha anunciado ninguna reapertura. Vale la pena planificar con ese patrón en mente: si vuelve a ocurrir, tendrá que solicitar en cuestión de horas, no de semanas."
+        "a": "No. Al 30 de diciembre de 2026, el departamento declara: \"The Virginia Beach Housing Choice Voucher (HCV) waiting list is closed. No new applications are being accepted\" (la lista de espera de vales está cerrada y no se aceptan solicitudes nuevas). Lleva años cerrada. Su propia sección de preguntas dice que la lista \"reopened on Tuesday, Nov. 9, 2021, and closed the same day\" (reabrió el martes 9 de noviembre de 2021 y cerró ese mismo día), y desde entonces no se ha anunciado ninguna reapertura. Vale la pena planificar con ese patrón en mente: si vuelve a ocurrir, tendrá que solicitar en cuestión de horas, no de semanas."
       },
       {
         "q": "¿Por qué es tan larga la espera y cuántos vales hay?",
@@ -166,7 +172,7 @@
       },
       {
         "q": "Solicité hace años. ¿Cómo reviso mi lugar en la lista?",
-        "a": "Entre a www.assistancecheck.com, que el departamento nombra como la forma más fácil de revisar su solicitud en cualquier momento. También existe un portal más completo, Assistance Connect, descrito como \"a secure website where you can access your case file, submit and track requests, communicate with Rental Housing staff, and more\" (un sitio seguro para ver su expediente, hacer solicitudes y comunicarse con el personal). Hay que darse de alta: escriba a VBAssistConnect@vbgov.com o llame al (757) 385-5787. En cualquier caso, mantenga su dirección y su teléfono al día, porque si no pueden localizarle cuando le toque su turno, puede perder su lugar."
+        "a": "Quienes ya están en la lista también tienen que completar la actualización Save My Spot de la Ciudad entre el 4 y el 20 de enero de 2027, o los sacan; si no la completó, llame al 757-385-5374. Para revisar su estado, entre a www.assistancecheck.com, que el departamento nombra como la forma más fácil de revisar su solicitud en cualquier momento. También existe un portal más completo, Assistance Connect, descrito como \"a secure website where you can access your case file, submit and track requests, communicate with Rental Housing staff, and more\" (un sitio seguro para ver su expediente, hacer solicitudes y comunicarse con el personal). Hay que darse de alta: escriba a VBAssistConnect@vbgov.com o llame al (757) 385-5787. En cualquier caso, mantenga su dirección y su teléfono al día, porque si no pueden localizarle cuando le toque su turno, puede perder su lugar."
       },
       {
         "q": "¿Dónde busco vivienda pública cerca de Virginia Beach?",
@@ -181,6 +187,10 @@
       {
         "label": "Ciudad de Virginia Beach - Housing Choice Voucher: estado de la lista y quién lo administra (en inglés)",
         "url": "https://housing.virginiabeach.gov/housing-choice-voucher"
+      },
+      {
+        "label": "Ciudad de Virginia Beach - Save My Spot, actualización de la lista del 4 al 20 de enero de 2027 (en inglés)",
+        "url": "https://housing.virginiabeach.gov/housing-choice-voucher/save-my-spot"
       },
       {
         "label": "Ciudad de Virginia Beach - Preguntas sobre la lista de espera, apertura del 9 de noviembre de 2021 y preferencias (en inglés)",

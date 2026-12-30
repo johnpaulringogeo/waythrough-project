@@ -65,6 +65,11 @@
         </header>
         <div class="container">
             <div class="post-content">
+                {%- if data.alert_html %}
+                <div class="callout">
+                    {{ data.alert_html | safe }}
+                </div>
+                {%- endif %}
                 <div class="callout">
                     <p>{{ t.independent_html }}</p>
                 </div>

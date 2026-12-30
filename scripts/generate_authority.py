@@ -28,6 +28,9 @@ Optional "status_check_html" replaces the How to Apply sentence "If you have alr
 call <phone> to verify your position ..." for authorities where that advice is wrong (status
 by email only, an unranked lottery list). Like meta_title, a top-level one needs an es twin.
 
+Optional "alert_html" is a dated notice shown in a callout at the top of the page (for example
+a waiting-list update applicants must answer). A top-level one needs an es twin.
+
 Safeguard: Spanish pages are validated for missing diacritics before writing. If an
 es page's visible text contains a red-flag un-accented Spanish word, generation raises
 an error so plain-ASCII Spanish can never ship (mirrors scripts/generate_page.py,
@@ -419,7 +422,7 @@ def faq_json(m):
 def render(env, data, lang, stage_dir=None):
     slug = data["slug"]
     if lang == "es":
-        for k in ("meta_title", "meta_description", "status_check_html"):
+        for k in ("meta_title", "meta_description", "status_check_html", "alert_html"):
             if data.get(k) and not data["es"].get(k):
                 raise ValueError(f"{slug}: top-level {k} needs an es.{k} too")
     m = merged_for(data, lang)
