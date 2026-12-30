@@ -14,6 +14,8 @@ fail:
     (0x00) bytes, and end with </html> (trailing whitespace allowed).
   * sitemap.xml   must end with </urlset> (trailing whitespace allowed).
   * blog/feed.xml must end with </rss>    (trailing whitespace allowed).
+  * No leftover git merge conflict markers in those files (one reached the live
+    site for a few minutes on Dec 30, 2026).
   * No em dashes (—, &mdash;, &#8212;, \u2014) outside HTML comments in any .html
     (drafts included), data/**/*.json, templates/*.j2, blog/feed.xml, blog/posts.json
     or js/search-index.json. Owner's style rule since Nov 2026.
@@ -124,6 +126,8 @@ def problems_for(relpath, data):
     problems = []
     if b"\x00" in data:
         problems.append("contains %d NUL byte(s)" % data.count(b"\x00"))
+    if re.search(rb"^(<<<<<<< |>>>>>>> )", data, re.M):
+        problems.append("contains leftover git merge conflict markers")
     closing = XML_RULES.get(rel, b"</html>")
     if not data.rstrip().endswith(closing):
         problems.append("does not end with %s" % closing.decode())
