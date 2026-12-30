@@ -1,0 +1,145 @@
+{
+  "slug": "housing-authority-text-about-letter",
+  "es_slug": "mensaje-de-texto-sobre-carta-de-vivienda",
+  "topic": "applying",
+  "order": 22,
+  "related": [
+    "missed-housing-letter-while-sick",
+    "landlord-says-voucher-expired",
+    "send-housing-appeal-by-email-or-mail"
+  ],
+  "en": {
+    "question": "I got a text from my housing authority asking if I received their letter. I never got one. I don't know how to answer. What should I say?",
+    "title": "Housing Authority Text About a Letter?",
+    "description": "Got a text about a housing letter you never received? Don't tap links. Call the housing authority's official number today and ask what the letter said.",
+    "h1": "My housing authority texted about a letter I never got. How do I answer?",
+    "crumb": "Text about a letter",
+    "asked": "December 2026",
+    "updated": "December 30, 2026",
+    "short_answer": "Call the housing authority today, using the number on its official website and not the one in the text. The message could be real or a scam, and one call settles it. If it's real, say you never got the letter, ask what it was about and when the deadline is, and ask for a new copy. Don't tap any link or text back personal information.",
+    "body_html": "<h2>Check that the text is real</h2>\n<p>Some housing authorities do send texts, and scammers copy them. The Federal Trade Commission's advice for a text you weren't expecting is to leave the links alone and contact the sender at a phone number or website you know is real.</p>\n<ul>\n<li>Get the phone number from the housing authority's own website, from an old letter, or from <a href=\"https://www.hud.gov/contactus/public-housing-contacts\">HUD's list of housing authorities</a>.</li>\n<li>Don't text back your Social Security number, date of birth, bank details or a photo of your ID.</li>\n<li>Don't pay anything. HUD's Office of Inspector General says housing authorities will never ask you to pay to join a waitlist or get into a housing assistance program.</li>\n<li>Keep the text and take a screenshot. If it's real, it shows when they contacted you.</li>\n</ul>\n<h2>What to say when you call</h2>\n<blockquote><p>\"I got a text on [date] asking if I received your letter. I did not. Did you send that text? What was the letter about, what date is on it, and what address did you mail it to? Is there a deadline or an appointment? Please send me a new copy, and email it too if you can.\"</p></blockquote>\n<p>Write down who you spoke to and the time. Once they confirm the text is theirs, you can answer it: <em>\"No, I did not get the letter. I called today and asked for a new copy.\"</em></p>\n<p>If nobody picks up, email the office or go in person. Don't wait for a callback if there may be a deadline.</p>\n<h2>Follow up in writing the same day</h2>\n<blockquote><p>\"My name is [name], application or client number [number]. I never received the letter you texted me about on [date]. Please send me a new copy and tell me the deadline in writing. My correct mailing address is [address]. My phone is [number] and my email is [email]. If I missed a deadline because the letter did not reach me, please give me more time.\"</p></blockquote>\n<p>Update your address even if you only moved across town. A change of address at the post office doesn't change it in the housing authority's file. If you're on more than one waiting list, tell each one. If mail gets lost where you live, ask if they can also email you or if you can use another mailing address.</p>\n<h2>Why this can't wait</h2>\n<ul>\n<li><strong>You're on a waiting list:</strong> The letter may ask if you still want to be on it, or say your name came up. A housing authority's policy can let it remove people who don't answer (24 CFR 982.204(c)(1)).</li>\n<li><strong>You have a voucher:</strong> It may be your <a href=\"/resources/guides/how-to-handle-recertification\">recertification</a>, where you have to send the information they ask for (24 CFR 982.551(b)). It could also be a notice that they plan to end your help. That notice has a deadline to ask for a hearing (24 CFR 982.555(c)(2)).</li>\n</ul>\n<h2>If the deadline already passed</h2>\n<ol>\n<li><strong>Ask in writing to be put back on the list, or for more time.</strong> Say the letter never reached you. Give the address you had on file and any proof of mail trouble.</li>\n<li><strong>If a disability is why you didn't respond, say so.</strong> For a Section 8 waiting list, the housing authority must then put you back in your former place (24 CFR 982.204(c)(2)). You don't have to share your diagnosis. See <a href=\"/resources/questions/missed-housing-letter-while-sick\">missing a housing letter while sick</a>.</li>\n<li><strong>Ask for a review or hearing.</strong> If you were taken off a Section 8 list, ask for an informal review. If they're ending your voucher, ask for an informal hearing. Do it even if you're late, and explain why.</li>\n<li><strong>Call legal aid</strong> if they say no or your help is about to stop.</li>\n</ol>\n<h2>If it was a scam</h2>\n<ul>\n<li>Forward the text to 7726 (SPAM), then delete it once you have your screenshot. Report it at <a href=\"https://reportfraud.ftc.gov/\">ReportFraud.ftc.gov</a>.</li>\n<li>If someone is posing as HUD or a housing authority, report it to the HUD Office of Inspector General at 1-800-347-3735 or <a href=\"https://www.hudoig.gov/hotline\">hudoig.gov/hotline</a>.</li>\n<li>Tell the real housing authority, so it can warn others.</li>\n<li>If you already sent money or your Social Security number, follow the steps in our <a href=\"/resources/guides/rental-scams\">rental scams guide</a> today.</li>\n</ul>",
+    "official": {
+      "url": "https://www.hud.gov/contactus/public-housing-contacts",
+      "label": "HUD's list of housing authorities",
+      "note": "Pick your state to find the real phone number for your housing authority."
+    },
+    "links": [
+      {
+        "href": "/resources/guides/rental-scams",
+        "label": "Rental Scams and Fake Landlords",
+        "note": "Warning signs, and what to do if you already paid or shared information."
+      },
+      {
+        "href": "/resources/guides/how-to-find-your-pha",
+        "label": "Find Your Local Housing Authority",
+        "note": "How to find the real office and its contact details."
+      },
+      {
+        "href": "/blog/posts/pha-wont-call-back",
+        "label": "Your PHA Won't Call Back? Here's What to Do",
+        "note": "What to try when nobody answers."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages",
+        "label": "Federal Trade Commission: How to Recognize and Report Spam Text Messages"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/public-housing-contacts",
+        "label": "HUD: Public housing agency contact information"
+      },
+      {
+        "url": "https://www.hudoig.gov/sites/default/files/2024-08/fraud_bulletin-fake_hcv_waitlists_508.pdf",
+        "label": "HUD Office of Inspector General: Beware of Fake Assisted-Housing Waitlists (August 1, 2024)"
+      },
+      {
+        "url": "https://www.hudoig.gov/hotline",
+        "label": "HUD Office of Inspector General: Hotline"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.204",
+        "label": "24 CFR 982.204: Removing names from the waiting list, and reinstatement (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.551",
+        "label": "24 CFR 982.551: What voucher families must provide (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.554",
+        "label": "24 CFR 982.554: Informal review for applicants (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: Notice and informal hearing for voucher holders (eCFR)"
+      }
+    ]
+  },
+  "es": {
+    "question": "Me llegó un mensaje de texto de mi autoridad de vivienda preguntando si recibí su carta. Nunca me llegó ninguna. No sé cómo contestar. ¿Qué digo?",
+    "title": "¿Un texto sobre una carta de vivienda?",
+    "description": "¿Le preguntan por mensaje de texto por una carta de vivienda que no le llegó? No abra enlaces. Llame hoy al número oficial y pregunte qué decía la carta.",
+    "h1": "La autoridad de vivienda me mandó un texto sobre una carta que nunca me llegó. ¿Cómo contesto?",
+    "crumb": "Texto sobre una carta",
+    "asked": "diciembre de 2026",
+    "updated": "30 de diciembre de 2026",
+    "short_answer": "Llame hoy a la autoridad de vivienda, al número que aparece en su sitio web oficial y no al que viene en el mensaje. Puede ser real o una estafa, y con una llamada sale de dudas. Si es real, diga que la carta nunca le llegó, pregunte de qué se trataba y cuál es la fecha límite, y pida otra copia. No abra ningún enlace ni mande información personal por texto.",
+    "body_html": "<h2>Confirme que el mensaje es real</h2>\n<p>Algunas autoridades de vivienda sí mandan mensajes de texto, y los estafadores los imitan. Si le llega un texto que no esperaba, la Comisión Federal de Comercio (FTC) aconseja no abrir los enlaces y comunicarse con quien lo mandó por un teléfono o sitio web que usted sepa que es real.</p>\n<ul>\n<li>Busque el teléfono en el sitio web de la autoridad de vivienda, en una carta anterior o en <a href=\"https://www.hud.gov/contactus/public-housing-contacts\">la lista de autoridades de vivienda de HUD</a> (en inglés).</li>\n<li>No mande por texto su número de Seguro Social, fecha de nacimiento, datos del banco ni una foto de su identificación.</li>\n<li>No pague nada. La Oficina del Inspector General de HUD dice que las autoridades de vivienda nunca le pedirán dinero para entrar a una lista de espera o a un programa de ayuda de vivienda.</li>\n<li>Guarde el mensaje y tome una captura de pantalla. Si es real, muestra cuándo se comunicaron con usted.</li>\n</ul>\n<h2>Qué decir cuando llame</h2>\n<blockquote><p>\"El [fecha] me llegó un mensaje de texto preguntando si recibí su carta. No la recibí. ¿Ustedes mandaron ese mensaje? ¿De qué se trataba la carta, qué fecha tiene y a qué dirección la mandaron? ¿Hay una fecha límite o una cita? Por favor mándenme otra copia, y también por correo electrónico si pueden.\"</p></blockquote>\n<p>Anote con quién habló y a qué hora. Cuando le confirmen que el mensaje es de ellos, puede contestarlo: <em>\"No, no recibí la carta. Hoy llamé y pedí otra copia.\"</em></p>\n<p>Si nadie contesta, escriba un correo electrónico o vaya a la oficina. No espere a que le devuelvan la llamada si puede haber una fecha límite.</p>\n<h2>Confírmelo por escrito el mismo día</h2>\n<blockquote><p>\"Me llamo [nombre], número de solicitud o de cliente [número]. Nunca recibí la carta que mencionaron en el mensaje de texto del [fecha]. Por favor mándenme otra copia y díganme la fecha límite por escrito. Mi dirección postal correcta es [dirección]. Mi teléfono es [número] y mi correo electrónico es [correo]. Si se me pasó una fecha límite porque la carta no me llegó, por favor denme más tiempo.\"</p></blockquote>\n<p>Actualice su dirección aunque se haya mudado cerca. El cambio de dirección en la oficina de correos no la cambia en el expediente de la autoridad de vivienda. Si está en más de una lista de espera, avise a cada una. Si donde vive se pierde el correo, pregunte si también pueden escribirle por correo electrónico o si puede usar otra dirección postal.</p>\n<h2>Por qué no puede esperar</h2>\n<ul>\n<li><strong>Si está en una lista de espera:</strong> La carta puede preguntar si quiere seguir en la lista o decir que ya llegó su turno. La política de la autoridad de vivienda puede permitirle sacar a quienes no contestan (24 CFR 982.204(c)(1)).</li>\n<li><strong>Si tiene un cupón:</strong> Puede ser su <a href=\"/es/recursos/guias/como-manejar-recertificacion\">recertificación</a>, en la que tiene que mandar la información que le pidan (24 CFR 982.551(b)). También puede ser un aviso de que piensan terminar su ayuda. Ese aviso trae una fecha límite para pedir una audiencia (24 CFR 982.555(c)(2)).</li>\n</ul>\n<h2>Si la fecha límite ya pasó</h2>\n<ol>\n<li><strong>Pida por escrito que lo devuelvan a la lista o que le den más tiempo.</strong> Diga que la carta nunca le llegó. Indique la dirección que tenían registrada y cualquier prueba de problemas con el correo.</li>\n<li><strong>Si no respondió por una discapacidad, dígalo.</strong> En una lista de espera de Sección 8, la autoridad de vivienda debe entonces devolverlo a su lugar anterior (24 CFR 982.204(c)(2)). No tiene que revelar su diagnóstico. Vea <a href=\"/es/recursos/preguntas/no-respondio-a-vivienda-por-enfermedad\">qué hacer si no respondió una carta por estar enfermo</a>.</li>\n<li><strong>Pida una revisión o una audiencia.</strong> Si lo sacaron de una lista de Sección 8, pida una revisión informal. Si van a terminar su cupón, pida una audiencia informal. Hágalo aunque sea tarde y explique por qué.</li>\n<li><strong>Llame a ayuda legal</strong> si le dicen que no o si su ayuda está por terminar.</li>\n</ol>\n<h2>Si era una estafa</h2>\n<ul>\n<li>Reenvíe el mensaje al 7726 (SPAM) y bórrelo cuando ya tenga la captura de pantalla. Repórtelo en <a href=\"https://reportfraud.ftc.gov/\">ReportFraud.ftc.gov</a>.</li>\n<li>Si alguien se hace pasar por HUD o por una autoridad de vivienda, repórtelo a la Oficina del Inspector General de HUD al 1-800-347-3735 o en <a href=\"https://www.hudoig.gov/hotline\">hudoig.gov/hotline</a> (en inglés).</li>\n<li>Avise a la verdadera autoridad de vivienda para que pueda advertir a otros.</li>\n<li>Si ya mandó dinero o su número de Seguro Social, siga hoy los pasos de nuestra <a href=\"/es/recursos/guias/estafas-de-alquiler\">guía sobre estafas de alquiler</a>.</li>\n</ul>",
+    "official": {
+      "url": "https://www.hud.gov/contactus/public-housing-contacts",
+      "label": "Lista de autoridades de vivienda de HUD",
+      "note": "Elija su estado para encontrar el teléfono real de su autoridad de vivienda (en inglés)."
+    },
+    "links": [
+      {
+        "href": "/es/recursos/guias/estafas-de-alquiler",
+        "label": "Estafas de alquiler y arrendadores falsos",
+        "note": "Señales de alerta y qué hacer si ya pagó o dio información."
+      },
+      {
+        "href": "/es/recursos/guias/como-encontrar-tu-pha",
+        "label": "Encuentre su autoridad de vivienda",
+        "note": "Cómo encontrar la oficina real y sus datos de contacto."
+      },
+      {
+        "href": "/es/blog/posts/pha-no-devuelve-llamada",
+        "label": "¿Su PHA no le devuelve la llamada? Qué hacer",
+        "note": "Qué intentar cuando nadie contesta."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://consumer.ftc.gov/articles/how-recognize-and-report-spam-text-messages",
+        "label": "Comisión Federal de Comercio: cómo reconocer y reportar mensajes de texto no deseados (en inglés)"
+      },
+      {
+        "url": "https://www.hud.gov/contactus/public-housing-contacts",
+        "label": "HUD: datos de contacto de las autoridades de vivienda (en inglés)"
+      },
+      {
+        "url": "https://www.hudoig.gov/sites/default/files/2024-08/fraud_bulletin-fake_hcv_waitlists_508.pdf",
+        "label": "Oficina del Inspector General de HUD: cuidado con las listas de espera falsas (1 de agosto de 2024; en inglés)"
+      },
+      {
+        "url": "https://www.hudoig.gov/hotline",
+        "label": "Oficina del Inspector General de HUD: línea de denuncias (en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.204",
+        "label": "24 CFR 982.204: sacar nombres de la lista de espera y reintegro (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.551",
+        "label": "24 CFR 982.551: lo que deben entregar las familias con cupón (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.554",
+        "label": "24 CFR 982.554: revisión informal para solicitantes (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.555",
+        "label": "24 CFR 982.555: aviso y audiencia informal para quienes tienen cupón (eCFR, en inglés)"
+      }
+    ]
+  }
+}
