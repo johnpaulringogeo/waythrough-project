@@ -13,8 +13,8 @@
   "apply_url": "https://myportal.ohauthority.org/",
   "city_slug": "omaha",
   "state_slug": "nebraska",
-  "updated": "October 15, 2026",
-  "intro": "The Omaha Housing Authority, legally the Housing Authority of the City of Omaha, is the public housing agency for Omaha. HUD lists it as PHA NE001 with a program type of Combined, so it runs both Housing Choice Vouchers and public housing, and OHA says it administers about 4,300 vouchers and about 2,760 public housing homes. Its central office, with the Public Housing Intake and Section 8 departments, is at 1823 Harney Street. The short version today: the Section 8 list is closed, and public housing is open only for one-bedroom apartments in OHA's senior towers, for people 62 and older. This page covers OHA's exact words on both, how OHA announces a voucher opening and runs its lottery, the preference points on the public housing list, and the two other housing agencies in the metro that people often confuse with OHA.",
+  "updated": "December 30, 2026",
+  "intro": "The Omaha Housing Authority, legally the Housing Authority of the City of Omaha, is the public housing agency for Omaha. HUD lists it as PHA NE001 with a program type of Combined, so it runs both Housing Choice Vouchers and public housing, and OHA says it administers about 4,300 vouchers and about 2,760 public housing homes. Its central office, with the Public Housing Intake and Section 8 departments, is at 1823 Harney Street. The short version: the Section 8 list is closed, and the public housing list closes for every apartment size on January 1, 2027. Until December 31, 2026, people 62 and older can still apply for a one-bedroom in OHA's senior towers. This page covers OHA's exact words on both, how OHA announces a voucher opening and runs its lottery, the preference points on the public housing list, and the two other housing agencies in the metro that people often confuse with OHA.",
   "programs": [
     "Housing Choice Voucher (Section 8), about 4,300 vouchers",
     "Public Housing, about 2,760 homes including senior towers, apartments, town homes, duplexes and single-family houses",
@@ -25,12 +25,12 @@
     {
       "program": "Housing Choice Voucher (Section 8)",
       "status": "Closed",
-      "note": "Closed (checked October 15, 2026). OHA's homepage and its Contact page both read: \"The Housing Choice Voucher (Section 8) wait list is currently closed.\" OHA's applicant portal says: \"Currently, OHA's Section 8 wait list is closed.\" No OHA page gives a closing date or a reopening date. The most recent opening OHA documents ran from 8:00 a.m. on Tuesday, August 8, 2023 to noon on Monday, August 14, 2023, followed by a lottery of \"no less than 1,500 names.\""
+      "note": "Closed (checked December 30, 2026). OHA's homepage and its Contact page both read: \"The Housing Choice Voucher (Section 8) wait list is currently closed.\" OHA's applicant portal says: \"Currently, OHA's Section 8 wait list is closed.\" No OHA page gives a closing date or a reopening date. The most recent opening OHA documents ran from 8:00 a.m. on Tuesday, August 8, 2023 to noon on Monday, August 14, 2023, followed by a lottery of \"no less than 1,500 names.\""
     },
     {
       "program": "Public Housing",
-      "status": "Open only for one-bedroom senior tower apartments, ages 62 and older",
-      "note": "OHA's Public Housing page reads: \"Effective January 1, 2025, the Public Housing waiting list is only open for one bedroom apartments in our Senior Towers to applicants ages 62 and older.\" The homepage and the applicant portal repeat it, checked October 15, 2026. Applications go in through OHA's online portal at myportal.ohauthority.org, or with help in person at 1823 Harney Street, 8 am to 4 pm, Monday through Friday. The list runs in date and time order, and preference points can move an application up."
+      "status": "Closed for all sizes from January 1, 2027",
+      "note": "OHA's homepage reads: \"Effective January 1, 2027, the Public Housing wait list will be closed for all bedroom sizes.\" Its Public Housing page says the same (checked December 30, 2026). Until December 31, 2026, the list takes applicants 62 and older for one-bedroom apartments in the senior towers. OHA's applicant portal and Contact page still showed only that older notice on December 30, so go by the homepage. OHA gives no reopening date. When the list is open, applications go in through OHA's online portal at myportal.ohauthority.org, or with help in person at 1823 Harney Street, 8 am to 4 pm, Monday through Friday. The list runs in date and time order, and preference points can move an application up."
     }
   ],
   "also_serving": [
@@ -42,7 +42,7 @@
   "faqs": [
     {
       "q": "Is the Omaha Section 8 waiting list open?",
-      "a": "No. As of October 15, 2026, OHA's homepage and Contact page say: \"The Housing Choice Voucher (Section 8) wait list is currently closed.\" OHA's applicant portal says the same thing in different words. OHA does not publish a closing date or a reopening date. The most recent opening it documents ran from August 8 to August 14, 2023, so treat any other date you see online as unconfirmed unless OHA's own site shows it."
+      "a": "No. As of December 30, 2026, OHA's homepage and Contact page say: \"The Housing Choice Voucher (Section 8) wait list is currently closed.\" OHA's applicant portal says the same thing in different words. OHA does not publish a closing date or a reopening date. The most recent opening it documents ran from August 8 to August 14, 2023, so treat any other date you see online as unconfirmed unless OHA's own site shows it."
     },
     {
       "q": "How will I know when OHA opens the voucher list?",
@@ -50,7 +50,7 @@
     },
     {
       "q": "Can I apply for public housing in Omaha right now?",
-      "a": "Only for one bedroom in a senior tower, and only if you are 62 or older. OHA's Public Housing page says that effective January 1, 2025, the waiting list \"is only open for one bedroom apartments in our Senior Towers to applicants ages 62 and older.\" You can apply online at myportal.ohauthority.org, or get help in person at 1823 Harney Street from 8 am to 4 pm on weekdays. For help by phone, OHA gives (402) 444-6900, extension 2285 or 2215."
+      "a": "Not from January 1, 2027. OHA says \"Effective January 1, 2027, the Public Housing wait list will be closed for all bedroom sizes.\" Through December 31, 2026, only people 62 and older can apply, for one bedroom in a senior tower, online at myportal.ohauthority.org. OHA gives no reopening date, so check its homepage. If you are already on the list, keep your contact information current with OHA so you do not miss a letter. For help by phone, OHA gives (402) 444-6900, extension 2285 or 2215."
     },
     {
       "q": "How does OHA order the public housing list?",
@@ -75,7 +75,7 @@
   ],
   "sources": [
     {
-      "label": "Omaha Housing Authority - official site (Section 8 closed, senior towers notice, office)",
+      "label": "Omaha Housing Authority - official site (Section 8 closed, public housing list closing January 1, 2027, office)",
       "url": "https://ohauthority.org/"
     },
     {
@@ -103,7 +103,7 @@
       "url": "https://ohauthority.org/housing-vouchers/statement-of-policies/"
     },
     {
-      "label": "OHA - Public Housing (senior towers only, about 2,760 homes)",
+      "label": "OHA - Public Housing (list closed for all sizes from January 1, 2027, about 2,760 homes)",
       "url": "https://ohauthority.org/public-housing/"
     },
     {
@@ -133,8 +133,8 @@
   ],
   "es": {
     "serves": "Omaha, Ralston, Papillion, La Vista, Millard y el condado de Douglas, Nebraska",
-    "updated": "15 de octubre de 2026",
-    "intro": "La Omaha Housing Authority, cuyo nombre legal es Housing Authority of the City of Omaha, es la agencia de vivienda pública de Omaha. HUD la registra como la PHA NE001 con un tipo de programa \"Combined\", así que administra tanto los vales de la Sección 8 como la vivienda pública, y OHA dice que administra unos 4,300 vales y unas 2,760 viviendas públicas. Su oficina central, con los departamentos de admisión de vivienda pública y de la Sección 8, está en 1823 Harney Street. En resumen, hoy: la lista de la Sección 8 está cerrada, y la vivienda pública solo está abierta para apartamentos de una recámara en las torres para personas mayores de OHA, para personas de 62 años o más. Esta página explica las palabras exactas de OHA sobre ambas, cómo anuncia OHA una apertura de vales y cómo hace su sorteo, los puntos de preferencia de la lista de vivienda pública y las otras dos agencias de vivienda del área metropolitana que la gente suele confundir con OHA.",
+    "updated": "30 de diciembre de 2026",
+    "intro": "La Omaha Housing Authority, cuyo nombre legal es Housing Authority of the City of Omaha, es la agencia de vivienda pública de Omaha. HUD la registra como la PHA NE001 con un tipo de programa \"Combined\", así que administra tanto los vales de la Sección 8 como la vivienda pública, y OHA dice que administra unos 4,300 vales y unas 2,760 viviendas públicas. Su oficina central, con los departamentos de admisión de vivienda pública y de la Sección 8, está en 1823 Harney Street. En resumen: la lista de la Sección 8 está cerrada, y la lista de vivienda pública cierra para apartamentos de todos los tamaños el 1 de enero de 2027. Hasta el 31 de diciembre de 2026, las personas de 62 años o más todavía pueden solicitar una recámara en las torres para personas mayores de OHA. Esta página explica las palabras exactas de OHA sobre ambas, cómo anuncia OHA una apertura de vales y cómo hace su sorteo, los puntos de preferencia de la lista de vivienda pública y las otras dos agencias de vivienda del área metropolitana que la gente suele confundir con OHA.",
     "programs": [
       "Housing Choice Voucher (Sección 8), unos 4,300 vales",
       "Vivienda pública, unas 2,760 viviendas que incluyen torres para personas mayores, apartamentos, casas adosadas, dúplex y casas unifamiliares",
@@ -145,12 +145,12 @@
       {
         "program": "Housing Choice Voucher (Sección 8)",
         "status": "Cerrada",
-        "note": "Cerrada (verificado el 15 de octubre de 2026). La página principal de OHA y su página Contact dicen: \"The Housing Choice Voucher (Section 8) wait list is currently closed\" (la lista de espera de la Sección 8 está cerrada actualmente). El portal de solicitantes de OHA dice: \"Currently, OHA's Section 8 wait list is closed\" (actualmente la lista de la Sección 8 de OHA está cerrada). Ninguna página de OHA da una fecha de cierre ni de reapertura. La apertura más reciente que OHA documenta fue desde las 8:00 a.m. del martes 8 de agosto de 2023 hasta el mediodía del lunes 14 de agosto de 2023, seguida de un sorteo de \"no less than 1,500 names\" (no menos de 1,500 nombres)."
+        "note": "Cerrada (verificado el 30 de diciembre de 2026). La página principal de OHA y su página Contact dicen: \"The Housing Choice Voucher (Section 8) wait list is currently closed\" (la lista de espera de la Sección 8 está cerrada actualmente). El portal de solicitantes de OHA dice: \"Currently, OHA's Section 8 wait list is closed\" (actualmente la lista de la Sección 8 de OHA está cerrada). Ninguna página de OHA da una fecha de cierre ni de reapertura. La apertura más reciente que OHA documenta fue desde las 8:00 a.m. del martes 8 de agosto de 2023 hasta el mediodía del lunes 14 de agosto de 2023, seguida de un sorteo de \"no less than 1,500 names\" (no menos de 1,500 nombres)."
       },
       {
         "program": "Vivienda pública",
-        "status": "Abierta solo para apartamentos de una recámara en las torres para personas mayores, de 62 años o más",
-        "note": "La página de vivienda pública de OHA dice: \"Effective January 1, 2025, the Public Housing waiting list is only open for one bedroom apartments in our Senior Towers to applicants ages 62 and older\" (a partir del 1 de enero de 2025, la lista de vivienda pública solo está abierta para apartamentos de una recámara en las torres para personas mayores, para solicitantes de 62 años o más). La página principal y el portal de solicitantes lo repiten, verificado el 15 de octubre de 2026. Las solicitudes se presentan en el portal en línea de OHA, myportal.ohauthority.org, o con ayuda en persona en 1823 Harney Street, de 8 am a 4 pm, de lunes a viernes. La lista sigue el orden de fecha y hora, y los puntos de preferencia pueden subir una solicitud."
+        "status": "Cerrada para todos los tamaños desde el 1 de enero de 2027",
+        "note": "La página principal de OHA dice: \"Effective January 1, 2027, the Public Housing wait list will be closed for all bedroom sizes\" (a partir del 1 de enero de 2027, la lista de vivienda pública estará cerrada para apartamentos de todos los tamaños). Su página de vivienda pública dice lo mismo (verificado el 30 de diciembre de 2026). Hasta el 31 de diciembre de 2026, la lista acepta a solicitantes de 62 años o más para apartamentos de una recámara en las torres para personas mayores. El portal de solicitantes y la página Contact de OHA todavía mostraban solo ese aviso anterior el 30 de diciembre, así que guíese por la página principal. OHA no da fecha de reapertura. Cuando la lista está abierta, las solicitudes se presentan en el portal en línea de OHA, myportal.ohauthority.org, o con ayuda en persona en 1823 Harney Street, de 8 am a 4 pm, de lunes a viernes. La lista sigue el orden de fecha y hora, y los puntos de preferencia pueden subir una solicitud."
       }
     ],
     "also_serving": [
@@ -162,7 +162,7 @@
     "faqs": [
       {
         "q": "¿Está abierta la lista de espera de la Sección 8 en Omaha?",
-        "a": "No. Al 15 de octubre de 2026, la página principal y la página Contact de OHA dicen: \"The Housing Choice Voucher (Section 8) wait list is currently closed\" (la lista de espera de la Sección 8 está cerrada actualmente). El portal de solicitantes de OHA dice lo mismo con otras palabras. OHA no publica una fecha de cierre ni de reapertura. La apertura más reciente que documenta fue del 8 al 14 de agosto de 2023, así que tome cualquier otra fecha que vea en internet como no confirmada, a menos que aparezca en el propio sitio de OHA."
+        "a": "No. Al 30 de diciembre de 2026, la página principal y la página Contact de OHA dicen: \"The Housing Choice Voucher (Section 8) wait list is currently closed\" (la lista de espera de la Sección 8 está cerrada actualmente). El portal de solicitantes de OHA dice lo mismo con otras palabras. OHA no publica una fecha de cierre ni de reapertura. La apertura más reciente que documenta fue del 8 al 14 de agosto de 2023, así que tome cualquier otra fecha que vea en internet como no confirmada, a menos que aparezca en el propio sitio de OHA."
       },
       {
         "q": "¿Cómo sabré cuándo abre OHA la lista de vales?",
@@ -170,7 +170,7 @@
       },
       {
         "q": "¿Puedo solicitar vivienda pública en Omaha ahora mismo?",
-        "a": "Solo para una recámara en una torre para personas mayores, y solo si tiene 62 años o más. La página de vivienda pública de OHA dice que a partir del 1 de enero de 2025 la lista \"is only open for one bedroom apartments in our Senior Towers to applicants ages 62 and older\" (solo está abierta para apartamentos de una recámara en las torres para personas mayores, para solicitantes de 62 años o más). Puede solicitar en línea en myportal.ohauthority.org, o recibir ayuda en persona en 1823 Harney Street, de 8 am a 4 pm entre semana. Para ayuda por teléfono, OHA da el (402) 444-6900, extensión 2285 o 2215."
+        "a": "No a partir del 1 de enero de 2027. OHA dice: \"Effective January 1, 2027, the Public Housing wait list will be closed for all bedroom sizes\" (a partir del 1 de enero de 2027, la lista de vivienda pública estará cerrada para apartamentos de todos los tamaños). Hasta el 31 de diciembre de 2026, solo las personas de 62 años o más pueden solicitar, para una recámara en una torre para personas mayores, en línea en myportal.ohauthority.org. OHA no da fecha de reapertura, así que revise su página principal. Si ya está en la lista, mantenga al día sus datos de contacto con OHA para no perderse una carta. Para ayuda por teléfono, OHA da el (402) 444-6900, extensión 2285 o 2215."
       },
       {
         "q": "¿Cómo ordena OHA la lista de vivienda pública?",
@@ -195,7 +195,7 @@
     ],
     "sources": [
       {
-        "label": "Omaha Housing Authority - sitio oficial: Sección 8 cerrada, aviso de torres para personas mayores (en inglés)",
+        "label": "Omaha Housing Authority - sitio oficial: Sección 8 cerrada, lista de vivienda pública cierra el 1 de enero de 2027 (en inglés)",
         "url": "https://ohauthority.org/"
       },
       {
@@ -223,7 +223,7 @@
         "url": "https://ohauthority.org/housing-vouchers/statement-of-policies/"
       },
       {
-        "label": "OHA - Public Housing: solo torres para personas mayores, unas 2,760 viviendas (en inglés)",
+        "label": "OHA - Public Housing: lista cerrada para todos los tamaños desde el 1 de enero de 2027, unas 2,760 viviendas (en inglés)",
         "url": "https://ohauthority.org/public-housing/"
       },
       {
