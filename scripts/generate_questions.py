@@ -72,14 +72,20 @@ KEYS = ("question", "title", "description", "h1", "crumb", "asked", "updated",
 
 # Hub order. Labels are the hub's section headings.
 TOPICS = [
+    ("crisis", "Homelessness, safety and emergencies", "Sin hogar, seguridad y emergencias"),
     ("voucher", "Keeping and using your voucher", "Cómo conservar y usar su cupón"),
     ("applying", "Applying, waitlists and denials", "Solicitudes, listas de espera y rechazos"),
     ("rent", "Rent, income and charges", "Renta, ingresos y cobros"),
     ("repairs", "Repairs and unsafe conditions", "Reparaciones y condiciones inseguras"),
     ("lockouts", "Lockouts, evictions and records", "Cierres, desalojos y antecedentes"),
     ("finding", "Finding a place and moving in", "Cómo encontrar vivienda y mudarse"),
-    ("crisis", "Homelessness, safety and emergencies", "Sin hogar, seguridad y emergencias"),
 ]
+
+# "Most read" on the hub: most Google clicks, last 3 months, checked 2026-12-31 in Search
+# Console (Performance > Pages, filter /resources/questions/). Refresh every month or two.
+MOST_READ = ["project-based-voucher-to-regular-voucher", "disability-and-dependent-deduction-together",
+             "rent-overcharged-at-recertification", "late-fees-when-rent-is-not-late",
+             "homeless-in-a-shelter-with-no-income"]
 
 T = {
     "en": {
@@ -110,7 +116,16 @@ T = {
         "hub_meta": "Updated {updated}",
         "hub_title": "Section 8 & Tenant Questions Readers Asked",
         "hub_description": "Real Section 8, voucher and tenant questions sent to Waythrough, with plain answers: expired vouchers, lockouts, repairs, rent errors and moving.",
-        "hub_intro_html": "These are real questions people sent us through our <a href=\"{ask}\">Ask a Question</a> form. We rewrote each one so no one can be identified, then answered it in plain language with links to the rules and to our guides. For general questions, see our <a href=\"{community}\">community answers</a> and <a href=\"{faq}\">FAQ</a>.",
+        "hub_intro_html": "Real questions people sent us, answered in plain language. Tap a question to open its answer.",
+        "hub_search_label": "Search the questions",
+        "hub_search_placeholder": "Try: inspection, late fee, locked out",
+        "hub_topics_label": "Or jump to a topic",
+        "hub_most_read": "Most read",
+        "hub_js": {"one": "1 question found", "many": "{n} questions found",
+                   "close": "Nothing matches all of those words. These are the closest:",
+                   "none": "No questions match. Try one or two words, or send us your question."},
+        "hub_ask_html": "Don't see your question? <a href=\"{ask}\">Ask us</a>. For general questions, see our <a href=\"{community}\">community answers</a> and <a href=\"{faq}\">FAQ</a>.",
+        "hub_privacy": "We rewrite every question so no one can be identified.",
         "hub_urgent_html": "<strong>Need help today?</strong> Call or text 211 for shelter and emergency help. If you are in danger, call 911 or the National Domestic Violence Hotline at 1-800-799-7233.",
         "page_meta": "Asked {asked} · Answered by Matt · Updated {updated}",
     },
@@ -142,7 +157,16 @@ T = {
         "hub_meta": "Actualizado el {updated}",
         "hub_title": "Preguntas de lectores sobre Sección 8 y renta",
         "hub_description": "Preguntas reales sobre Sección 8, cupones y derechos del inquilino enviadas a Waythrough, con respuestas claras: cupones vencidos, desalojos y reparaciones.",
-        "hub_intro_html": "Estas son preguntas reales que la gente nos envió por nuestro <a href=\"{ask}\">formulario de preguntas</a>. Reescribimos cada una para que nadie pueda ser identificado y la contestamos en lenguaje sencillo, con enlaces a las reglas y a nuestras guías. Para preguntas generales, vea nuestras <a href=\"{community}\">respuestas de la comunidad</a> y las <a href=\"{faq}\">preguntas frecuentes</a>.",
+        "hub_intro_html": "Preguntas reales que nos envió la gente, contestadas en lenguaje sencillo. Toque una pregunta para ver la respuesta.",
+        "hub_search_label": "Busque entre las preguntas",
+        "hub_search_placeholder": "Ejemplo: moho, desalojo",
+        "hub_topics_label": "O vaya directo a un tema",
+        "hub_most_read": "Las más leídas",
+        "hub_js": {"one": "1 pregunta encontrada", "many": "{n} preguntas encontradas",
+                   "close": "Ninguna pregunta tiene todas esas palabras. Estas son las más parecidas:",
+                   "none": "No encontramos ninguna pregunta. Pruebe con una o dos palabras, o envíenos su pregunta."},
+        "hub_ask_html": "¿No ve su pregunta? <a href=\"{ask}\">Pregúntenos</a>. Para preguntas generales, vea nuestras <a href=\"{community}\">respuestas de la comunidad</a> y las <a href=\"{faq}\">preguntas frecuentes</a>.",
+        "hub_privacy": "Reescribimos cada pregunta para que nadie pueda ser identificado.",
         "hub_urgent_html": "<strong>¿Necesita ayuda hoy?</strong> Llame o envíe un mensaje de texto al 211 para refugio y ayuda de emergencia. Si está en peligro, llame al 911 o a la Línea Nacional contra la Violencia Doméstica al 1-800-799-7233.",
         "page_meta": "Pregunta de {asked} · Respondida por Matt · Actualizado el {updated}",
     },
@@ -239,12 +263,20 @@ def article(d, lang, url):
 def strings(lang, p, **fmt):
     t = dict(T[lang])
     links = dict(ask=p["ask"], hub="./", community=p["community"], faq=p["faq"], legal=p["legal"])
-    for k in ("not_legal_advice_html", "ask_cta_html", "hub_intro_html"):
+    for k in ("not_legal_advice_html", "ask_cta_html", "hub_ask_html"):
         t[k] = t[k].format(**links)
     fmt = dict({"asked": "", "updated": ""}, **fmt)
     for k in ("page_meta", "hub_meta"):
         t[k] = t[k].format(**fmt)
     return t
+
+
+def search_words(d, lang, topic_label):
+    """The distinct words of a question, its short answer and headings, for the hub's search box."""
+    m = d[lang]
+    heads = [re.sub(r"<[^>]+>", " ", html.unescape(h)) for h in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", m["body_html"], re.S)]
+    text = " ".join(heads + [m["h1"], m["title"], m["crumb"], m["question"], m["description"], m["short_answer"], topic_label])
+    return " ".join(dict.fromkeys(w for w in re.findall(r"[^\W_]+", text.lower()) if len(w) > 2))
 
 
 def write(dest, page, lang, slug):
@@ -293,13 +325,17 @@ def render_all():
         for key, en_label, es_label in TOPICS:
             items = sorted((d for d in qs.values() if d["topic"] == key), key=lambda d: (d.get("order", 0), d["slug"]))
             if items:
-                groups.append({"label": en_label if lang == "en" else es_label,
+                label = en_label if lang == "en" else es_label
+                groups.append({"key": key, "label": label,
                                "entries": [{"href": page_slug(d, lang), "h1": d[lang]["h1"],
-                                          "short_answer": d[lang]["short_answer"]} for d in items]})
+                                          "words": search_words(d, lang, label)} for d in items]})
         newest = max((d[lang]["updated"] for d in qs.values()), key=_date_key(lang))
         t = strings(lang, p, updated=newest)
         page = tmpl.render(
             page_kind="hub", lang=lang, groups=groups, t=t,
+            most_read=[{"href": page_slug(qs[r], lang), "h1": qs[r][lang]["h1"]} for r in MOST_READ],
+            hub_js=json.dumps(t["hub_js"], ensure_ascii=False),
+            hub_words=json.dumps([e["words"] for g in groups for e in g["entries"]], ensure_ascii=False),
             title=html.escape(t["hub_title"] + SUFFIX, quote=True),
             description=html.escape(t["hub_description"], quote=True),
             canonical_path=URL_DIR[lang],

@@ -36,6 +36,29 @@
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"></noscript>
     <script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
     <link rel="stylesheet" href="../../../css/style.css?v=34">
+    <style>
+        .qhub { max-width: 720px; padding: 28px 0 48px; overflow-wrap: break-word; }
+        .qhub p { color: var(--color-text-light); line-height: 1.7; margin-bottom: 16px; }
+        .qhub a { color: var(--color-primary); text-decoration: underline; }
+        .qhub h2 { font-size: 1.35rem; margin: 36px 0 6px; scroll-margin-top: 100px; }
+        .qhub [hidden] { display: none; }
+        .qhub-search label, .qhub .qhub-label { display: block; font-weight: 600; color: var(--color-text); margin-bottom: 8px; }
+        .qhub-search input { width: 100%; min-height: 48px; padding: 10px 14px; font: inherit; color: var(--color-text); background: var(--color-bg-soft); border: 1px solid var(--color-text-light); border-radius: var(--radius); }
+        .qhub-search input:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+        .qhub #qhub-status { margin: 8px 0 0; font-size: 0.95rem; }
+        .qhub-search { scroll-margin-top: 100px; }
+        .qhub #qhub-status:empty { display: none; }
+        .qhub-urgent { background: var(--color-bg-soft); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 14px 18px; margin: 20px 0 24px; }
+        .qhub-urgent p { margin: 0; font-size: 0.95rem; }
+        .qhub-topics { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+        .qhub-topics a { display: flex; align-items: center; min-height: 44px; padding: 6px 14px; border: 1px solid var(--color-border); border-radius: var(--radius); font-size: 0.92rem; text-decoration: none; }
+        .qhub-topics a:hover { border-color: var(--color-primary); }
+        .qhub-list { list-style: none; margin: 0; padding: 0; }
+        .qhub-list li { border-bottom: 1px solid var(--color-border); }
+        .qhub-list a { display: block; padding: 12px 0; line-height: 1.45; text-decoration: none; }
+        .qhub-list a:hover, .qhub-list a:focus-visible { text-decoration: underline; }
+        .qhub .qhub-end { margin-top: 36px; }
+    </style>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,267 +96,193 @@
             </div>
         </header>
         <div class="container">
-            <div class="post-content">
-                <p>Estas son preguntas reales que la gente nos envió por nuestro <a href="../preguntar">formulario de preguntas</a>. Reescribimos cada una para que nadie pueda ser identificado y la contestamos en lenguaje sencillo, con enlaces a las reglas y a nuestras guías. Para preguntas generales, vea nuestras <a href="../respuestas-de-la-comunidad">respuestas de la comunidad</a> y las <a href="../preguntas-frecuentes">preguntas frecuentes</a>.</p>
-                <div class="callout">
+            <div class="qhub">
+                <p>Preguntas reales que nos envió la gente, contestadas en lenguaje sencillo. Toque una pregunta para ver la respuesta.</p>
+                <div class="qhub-search" id="qhub-search" hidden>
+                    <label for="qhub-q">Busque entre las preguntas</label>
+                    <input type="search" id="qhub-q" autocomplete="off" placeholder="Ejemplo: moho, desalojo" aria-controls="qhub-list">
+                    <p id="qhub-status" role="status"></p>
+                </div>
+                <div class="qhub-urgent" id="qhub-urgent">
                     <p><strong>¿Necesita ayuda hoy?</strong> Llame o envíe un mensaje de texto al 211 para refugio y ayuda de emergencia. Si está en peligro, llame al 911 o a la Línea Nacional contra la Violencia Doméstica al 1-800-799-7233.</p>
                 </div>
-
-                <h2>Cómo conservar y usar su cupón</h2>
-                <div class="related-list">
-                    <a href="extension-cupon-negada-discapacidad" class="related-item">
-                        <h3>Mi autoridad de vivienda no quiere extender mi cupón, ni como adaptación por discapacidad. ¿Qué puedo hacer?</h3>
-                        <p>Por lo general, todavía puede conseguir más tiempo. Si una discapacidad es la razón por la que necesita más tiempo para encontrar vivienda, la regla de HUD dice que la autoridad de vivienda debe extender su cupón el tiempo que sea razonablemente necesario (24 CFR 982.303(b)(2)), aunque su política normal sea "no más extensiones". Pídalo por escrito antes de que venza el cupón y, si aun así le dicen que no, presente una queja de vivienda justa.</p>
-                    </a>
-                    <a href="autoridad-de-vivienda-no-sigue-reglas-de-hud" class="related-item">
-                        <h3>Mi autoridad de vivienda no sigue las reglas de HUD sobre el cupón. ¿Cómo reclamo?</h3>
-                        <p>Haga que lo pongan por escrito y luego acuda a sus superiores. La regla de HUD dice que el plazo del cupón debe detenerse mientras revisan una Solicitud de Aprobación de Arrendamiento. Si necesita más tiempo por una discapacidad, deben darle una extensión. Por lo general no hay audiencia cuando niegan una extensión común, pero si le niegan una adaptación por discapacidad puede acudir a la oficina de vivienda justa de HUD.</p>
-                    </a>
-                    <a href="cupon-pendiente-y-luego-vencido-trabajador-de-caso" class="related-item">
-                        <h3>Mi cupón decía “pendiente” y luego “vencido”. ¿Cómo encuentro a mi trabajador de caso, y qué hago con el elevador descompuesto?</h3>
-                        <p>Pida por escrito a la autoridad de vivienda el estado real de su cupón. Si estaban revisando una solicitud para aprobar una unidad, el plazo del cupón debe detenerse hasta que le den una respuesta por escrito (24 CFR 982.303(c)). Por su discapacidad, también puede pedir más tiempo como acomodación razonable (24 CFR 982.303(b)(2)). El nombre de su trabajador de caso suele aparecer en sus cartas o en el portal en línea, o se lo pueden dar en la oficina principal.</p>
-                    </a>
-                    <a href="el-dueno-dice-que-mi-cupon-vencio" class="related-item">
-                        <h3>El dueño dice que mi cupón venció y quiere la renta completa. ¿Qué hago?</h3>
-                        <p>Llame hoy a la autoridad de vivienda. El dueño no decide el estado de su cupón. Cuando ya rentó con el cupón, su ayuda no debería acabarse así nada más: si la autoridad de vivienda la va a terminar por algo que usted hizo o dejó de hacer, primero le debe un aviso por escrito y la oportunidad de una audiencia. Mientras el contrato entre ella y el dueño siga vigente, usted no debe la parte de la renta que le toca a ella.</p>
-                    </a>
-                    <a href="dejar-a-un-familiar-abusivo-con-cupon" class="related-item">
-                        <h3>¿Cómo dejo a un familiar abusivo sin perder mi cupón?</h3>
-                        <p>Si está en peligro, llame al 911. Para encontrar un lugar seguro y hacer un plan, llame a la Línea Nacional contra la Violencia Doméstica al 1-800-799-7233 o envíe START al 88788, desde un teléfono que su familiar no pueda revisar. Luego, antes de que venza el cupón, escriba a la autoridad de vivienda. Pida más tiempo, permiso para trasladar el cupón y confidencialidad.</p>
-                    </a>
-                    <a href="cupon-vencio-esperando-inspeccion" class="related-item">
-                        <h3>Mi cupón venció mientras esperaba una inspección que nunca se hizo. ¿Puedo recuperarlo?</h3>
-                        <p>Es posible que todavía le quede tiempo. Las reglas de HUD dicen que el plazo del cupón debe detenerse desde el día en que entrega la Solicitud de Aprobación de Arrendamiento hasta que la autoridad de vivienda le avisa por escrito si aprueba o niega la unidad (24 CFR 982.303(c)). Si no contaron esa pausa, pida por escrito que recalculen la fecha de vencimiento y que le devuelvan el cupón.</p>
-                    </a>
-                    <a href="cupon-vencio-esperando-documentos" class="related-item">
-                        <h3>Mi cupón venció mientras esperaba mis documentos de identidad. ¿Puedo recuperarlo?</h3>
-                        <p>Tal vez. Ninguna regla federal obliga a la autoridad de vivienda a reactivar un cupón vencido, pero muchas lo reabren o lo vuelven a emitir si usted demuestra que el retraso no fue su culpa. Pídalo por escrito cuanto antes, incluya pruebas de las fechas y, si una discapacidad influyó en el retraso, pida el tiempo extra como adaptación razonable.</p>
-                    </a>
-                    <a href="portar-cupon-cuando-no-absorben" class="related-item">
-                        <h3>¿Puedo portar mi cupón si las autoridades de vivienda adonde quiero mudarme no están absorbiendo?</h3>
-                        <p>Por lo general no está atrapado. Una autoridad de vivienda que no absorbe cupones puede recibirle de todos modos cobrándole a su autoridad de vivienda actual, que sigue pagando (24 CFR 982.355). Su autoridad actual solo puede negarse si de verdad no tiene fondos para la mudanza, y tiene que informarlo a HUD.</p>
-                    </a>
-                    <a href="documentos-perdidos-despues-de-seleccion" class="related-item">
-                        <h3>Me seleccionaron para un cupón, pero perdí mis documentos en una mudanza. ¿Con quién me comunico?</h3>
-                        <p>Comuníquese por escrito, lo antes posible, con la autoridad de vivienda que le seleccionó. Explique la mudanza y la pérdida de documentos, pregunte qué les falta y pida más tiempo para entregarlo. Mudarse a otro estado puede cambiar dónde puede usar el cupón, así que pregunte eso antes de firmar un contrato.</p>
-                    </a>
-                    <a href="cupon-por-proyecto-a-cupon-regular" class="related-item">
-                        <h3>¿Puedo cambiar mi cupón basado en proyecto por un cupón regular de la Sección 8?</h3>
-                        <p>Por lo general sí, después de un año con asistencia basada en proyecto. Pida a la autoridad de vivienda un cupón basado en el inquilino antes de avisarle a su propietario que se va; si no hay uno disponible enseguida, debe darle prioridad para el siguiente (24 CFR 983.261).</p>
-                    </a>
-                    <a href="cupon-por-proyecto-mudarse-despues-de-un-trauma" class="related-item">
-                        <h3>Mi cliente tiene un cupón basado en proyecto y quiere mudarse después de un trauma en su unidad. ¿Cómo le ayudo?</h3>
-                        <p>Depende de cuánto tiempo lleva con la ayuda basada en proyecto y de lo que pasó. Después de un año, puede pedir a la autoridad de vivienda un cupón que se mude con la familia, antes de dar aviso (24 CFR 983.261). Si el trauma fue violencia doméstica, violencia en el noviazgo, agresión sexual o acecho, VAWA le permite mudarse por seguridad sin el aviso habitual y pedir un traslado de emergencia (24 CFR 5.2005(e)). Si no, pida un traslado dentro de la propiedad, o pídalo como acomodación razonable si hay una discapacidad.</p>
-                    </a>
-                    <a href="cupones-por-proyecto-y-de-proposito-especial" class="related-item">
-                        <h3>¿Cómo funcionan los cupones basados en proyecto y los cupones de propósito especial?</h3>
-                        <p>Un cupón basado en proyecto está ligado a un apartamento, no a usted; por lo general paga cerca del 30% de su ingreso ajustado, y después de un año normalmente puede pedir un cupón que se mude con usted. Los cupones de propósito especial son cupones de la Sección 8 reservados para ciertos grupos, como veteranos sin hogar, familias y jóvenes relacionados con el sistema de cuidado temporal, y adultos con discapacidades, y casi todos llegan por medio de la referencia de una agencia aliada.</p>
-                    </a>
-                    <a href="companero-que-no-esta-en-el-cupon" class="related-item">
-                        <h3>¿Puede alguien vivir conmigo y pagar renta sin estar en mi cupón?</h3>
-                        <p>Por lo general, no. Según las reglas de la Sección 8, todas las personas que viven en su unidad deben estar aprobadas por la autoridad de vivienda como parte de su hogar (24 CFR 982.551(h)), y cobrarle renta a alguien que no está aprobado puede considerarse subarrendar. Esa persona puede ser agregada, quedarse solo como invitado por poco tiempo o vivir en otro lugar.</p>
-                    </a>
+                <div id="qhub-browse">
+                    <nav aria-labelledby="qhub-topics">
+                        <p class="qhub-label" id="qhub-topics">O vaya directo a un tema</p>
+                        <ul class="qhub-topics">
+                            <li><a href="#crisis">Sin hogar, seguridad y emergencias (7)</a></li>
+                            <li><a href="#voucher">Cómo conservar y usar su cupón (13)</a></li>
+                            <li><a href="#applying">Solicitudes, listas de espera y rechazos (10)</a></li>
+                            <li><a href="#rent">Renta, ingresos y cobros (7)</a></li>
+                            <li><a href="#repairs">Reparaciones y condiciones inseguras (5)</a></li>
+                            <li><a href="#lockouts">Cierres, desalojos y antecedentes (10)</a></li>
+                            <li><a href="#finding">Cómo encontrar vivienda y mudarse (4)</a></li>
+                        </ul>
+                    </nav>
+                    <h2>Las más leídas</h2>
+                    <ul class="qhub-list">
+                        <li><a href="cupon-por-proyecto-a-cupon-regular">¿Puedo cambiar mi cupón basado en proyecto por un cupón regular de la Sección 8?</a></li>
+                        <li><a href="deduccion-por-discapacidad-y-por-dependiente">¿Recibo la deducción por discapacidad y también la de dependiente?</a></li>
+                        <li><a href="renta-cobrada-de-mas-en-recertificacion">Me fijaron la renta muy alta en la recertificación. ¿El dueño tiene que devolverme el dinero?</a></li>
+                        <li><a href="cargos-por-atraso-sin-pagar-tarde">El dueño me cobra un cargo por atraso cada mes, pero pago a tiempo. ¿Está permitido?</a></li>
+                        <li><a href="sin-hogar-en-refugio-sin-ingresos">¿Cómo consigo un hogar si vivo en un refugio con mi hijo y no tengo ingresos?</a></li>
+                    </ul>
                 </div>
-
-                <h2>Solicitudes, listas de espera y rechazos</h2>
-                <div class="related-list">
-                    <a href="enviar-apelacion-por-correo-electronico-o-postal" class="related-item">
-                        <h3>¿Puedo enviar mi apelación de vivienda por correo electrónico o tiene que ser por correo postal?</h3>
-                        <p>Depende de su autoridad de vivienda. La carta de rechazo o de terminación debe decir cómo y hasta cuándo puede pedir una revisión o audiencia. Si aceptan correo electrónico, úselo, y además envíe una copia por correo certificado o entréguela en persona para poder probar la fecha.</p>
-                    </a>
-                    <a href="no-respondio-a-vivienda-por-enfermedad" class="related-item">
-                        <h3>Estaba muy enfermo para responder una carta de vivienda. ¿En qué situación estoy ahora?</h3>
-                        <p>Es posible que todavía tenga opciones. Escriba a la autoridad de vivienda y pregunte en qué estado está su solicitud. Si lo sacaron de una lista de espera porque una discapacidad o una enfermedad grave le impidió responder, puede pedir que lo reintegren como acomodación razonable, y en las listas de espera de Sección 8 la regla dice que la autoridad de vivienda debe reintegrarlo.</p>
-                    </a>
-                    <a href="mensaje-de-texto-sobre-carta-de-vivienda" class="related-item">
-                        <h3>La autoridad de vivienda me mandó un texto sobre una carta que nunca me llegó. ¿Cómo contesto?</h3>
-                        <p>Llame hoy a la autoridad de vivienda, al número que aparece en su sitio web oficial y no al que viene en el mensaje. Puede ser real o una estafa, y con una llamada sale de dudas. Si es real, diga que la carta nunca le llegó, pregunte de qué se trataba y cuál es la fecha límite, y pida otra copia. No abra ningún enlace ni mande información personal por texto.</p>
-                    </a>
-                    <a href="solicitud-de-vivienda-negada-sin-razon" class="related-item">
-                        <h3>Me negaron la solicitud de vivienda, pero no me dijeron por qué. ¿Qué puedo hacer?</h3>
-                        <p>Usted tiene derecho a saberlo. La autoridad de vivienda debe darle un aviso por escrito con una breve explicación del rechazo y decirle cómo pedir una revisión informal (Sección 8) o una audiencia informal (vivienda pública). Pida por escrito la razón y su expediente, y solicite la revisión antes de la fecha límite.</p>
-                    </a>
-                    <a href="negaron-seccion-8-por-orden-de-arresto-antigua" class="related-item">
-                        <h3>Me negaron la Sección 8 por una orden de arresto vieja por faltar a la corte. ¿Qué puedo hacer?</h3>
-                        <p>Pida ya una revisión informal por escrito, antes de la fecha límite de su carta de rechazo. Las reglas de HUD para los cupones no incluyen una orden de arresto pendiente entre las razones que obligan a negarle la ayuda, y una orden por faltar a la corte no es una condena. Después llame a un defensor público o abogado penalista del condado que emitió la orden, antes de ir a una corte o a la policía.</p>
-                    </a>
-                    <a href="sobreviviente-de-trata-elegibilidad-seccion-8" class="related-item">
-                        <h3>Soy sobreviviente de trata y me dijeron que no soy elegible para Sección 8. ¿Por qué?</h3>
-                        <p>No necesita trabajo ni ingresos para Sección 8, y estar sin hogar no lo descalifica. Pida a la autoridad de vivienda la razón exacta por escrito y solicite una revisión informal. Las protecciones de VAWA pueden aplicar si también vivió agresión sexual, acecho o violencia doméstica, y los defensores de sobrevivientes de trata pueden ayudarle a encontrar vivienda.</p>
-                    </a>
-                    <a href="ayuda-de-vivienda-con-caso-de-cps" class="related-item">
-                        <h3>Necesito vivienda para que CPS me devuelva a mis hijos. ¿Qué ayuda puedo pedir?</h3>
-                        <p>Pida por escrito a la agencia de protección de menores que lo refiera a un cupón del Programa de Unificación Familiar (FUP). Es un cupón de Sección 8 para familias cuya vivienda es una razón principal por la que sus hijos no pueden volver a casa. Para recibirlo necesita que la agencia lo refiera. Un delito menor no lo descarta automáticamente.</p>
-                    </a>
-                    <a href="violencia-domestica-fuera-de-lista-de-espera" class="related-item">
-                        <h3>Estoy huyendo de la violencia doméstica y me sacaron de la lista de Sección 8. ¿Qué puedo hacer?</h3>
-                        <p>Si está en peligro ahora, llame al 911. Para un plan de seguridad y refugio, llame a la Línea Nacional contra la Violencia Doméstica al 1-800-799-7233 o envíe START al 88788. Luego pida por escrito a la autoridad de vivienda por qué le quitaron su lugar, pida volver con su fecha original y pregunte por preferencias para sobrevivientes.</p>
-                    </a>
-                    <a href="agregar-hijo-adulto-a-solicitud-de-vivienda" class="related-item">
-                        <h3>¿Puedo agregar a mi hijo adulto a una solicitud de vivienda que ya envié?</h3>
-                        <p>Casi siempre sí, si todavía no le han dado la vivienda. Avise por escrito a quien administra la vivienda. Lo más probable es que cuenten los ingresos de su hijo, quizá necesiten un apartamento más grande, y él tendrá que pasar las mismas revisiones y firmar los mismos formularios. Pregunte primero si agregarlo cambia su lugar en la lista de espera.</p>
-                    </a>
-                    <a href="solicitar-vivienda-sin-cuenta-de-banco" class="related-item">
-                        <h3>¿Puede calificar para vivienda asequible alguien que vive en un hogar de ancianos y no tiene cuenta de banco?</h3>
-                        <p>Sí. Las reglas de HUD para la Sección 8 se fijan en cosas como los ingresos, los ahorros, el hogar y el estatus migratorio. Tener cuenta de banco no es un requisito. Va a necesitar pruebas de lo que recibe y de lo que tiene ahorrado, una forma de pagar la renta y un plan para saber quién manejará sus cheques cuando salga del hogar de ancianos.</p>
-                    </a>
+                <div id="qhub-list">
+                    <section aria-labelledby="crisis">
+                        <h2 id="crisis">Sin hogar, seguridad y emergencias</h2>
+                        <ul class="qhub-list">
+                            <li><a href="vale-de-motel-para-esta-noche">Mi pareja me echó de la casa. ¿Cómo consigo un vale de motel esta noche?</a></li>
+                            <li><a href="ya-me-desalojaron-que-hago">Ya me desalojaron. ¿Qué hago ahora?</a></li>
+                            <li><a href="donde-quedarse-mientras-espera-seccion-8">¿Dónde puedo quedarme mientras espero la respuesta de la Sección 8?</a></li>
+                            <li><a href="sin-hogar-en-refugio-sin-ingresos">¿Cómo consigo un hogar si vivo en un refugio con mi hijo y no tengo ingresos?</a></li>
+                            <li><a href="viviendo-con-familiares-necesito-un-hogar-permanente">Salimos del refugio y vivimos con familiares. ¿Cómo conseguimos un hogar permanente?</a></li>
+                            <li><a href="ayuda-renta-personas-mayores-albuquerque">¿Qué ayuda con la renta hay para una persona mayor con Seguro Social en Albuquerque?</a></li>
+                            <li><a href="transporte-mayores-discapacidad-riverton-wy">¿Hay transporte para personas mayores y con discapacidad en Riverton, Wyoming?</a></li>
+                        </ul>
+                    </section>
+                    <section aria-labelledby="voucher">
+                        <h2 id="voucher">Cómo conservar y usar su cupón</h2>
+                        <ul class="qhub-list">
+                            <li><a href="extension-cupon-negada-discapacidad">Mi autoridad de vivienda no quiere extender mi cupón, ni como adaptación por discapacidad. ¿Qué puedo hacer?</a></li>
+                            <li><a href="autoridad-de-vivienda-no-sigue-reglas-de-hud">Mi autoridad de vivienda no sigue las reglas de HUD sobre el cupón. ¿Cómo reclamo?</a></li>
+                            <li><a href="cupon-pendiente-y-luego-vencido-trabajador-de-caso">Mi cupón decía “pendiente” y luego “vencido”. ¿Cómo encuentro a mi trabajador de caso, y qué hago con el elevador descompuesto?</a></li>
+                            <li><a href="el-dueno-dice-que-mi-cupon-vencio">El dueño dice que mi cupón venció y quiere la renta completa. ¿Qué hago?</a></li>
+                            <li><a href="dejar-a-un-familiar-abusivo-con-cupon">¿Cómo dejo a un familiar abusivo sin perder mi cupón?</a></li>
+                            <li><a href="cupon-vencio-esperando-inspeccion">Mi cupón venció mientras esperaba una inspección que nunca se hizo. ¿Puedo recuperarlo?</a></li>
+                            <li><a href="cupon-vencio-esperando-documentos">Mi cupón venció mientras esperaba mis documentos de identidad. ¿Puedo recuperarlo?</a></li>
+                            <li><a href="portar-cupon-cuando-no-absorben">¿Puedo portar mi cupón si las autoridades de vivienda adonde quiero mudarme no están absorbiendo?</a></li>
+                            <li><a href="documentos-perdidos-despues-de-seleccion">Me seleccionaron para un cupón, pero perdí mis documentos en una mudanza. ¿Con quién me comunico?</a></li>
+                            <li><a href="cupon-por-proyecto-a-cupon-regular">¿Puedo cambiar mi cupón basado en proyecto por un cupón regular de la Sección 8?</a></li>
+                            <li><a href="cupon-por-proyecto-mudarse-despues-de-un-trauma">Mi cliente tiene un cupón basado en proyecto y quiere mudarse después de un trauma en su unidad. ¿Cómo le ayudo?</a></li>
+                            <li><a href="cupones-por-proyecto-y-de-proposito-especial">¿Cómo funcionan los cupones basados en proyecto y los cupones de propósito especial?</a></li>
+                            <li><a href="companero-que-no-esta-en-el-cupon">¿Puede alguien vivir conmigo y pagar renta sin estar en mi cupón?</a></li>
+                        </ul>
+                    </section>
+                    <section aria-labelledby="applying">
+                        <h2 id="applying">Solicitudes, listas de espera y rechazos</h2>
+                        <ul class="qhub-list">
+                            <li><a href="enviar-apelacion-por-correo-electronico-o-postal">¿Puedo enviar mi apelación de vivienda por correo electrónico o tiene que ser por correo postal?</a></li>
+                            <li><a href="no-respondio-a-vivienda-por-enfermedad">Estaba muy enfermo para responder una carta de vivienda. ¿En qué situación estoy ahora?</a></li>
+                            <li><a href="mensaje-de-texto-sobre-carta-de-vivienda">La autoridad de vivienda me mandó un texto sobre una carta que nunca me llegó. ¿Cómo contesto?</a></li>
+                            <li><a href="solicitud-de-vivienda-negada-sin-razon">Me negaron la solicitud de vivienda, pero no me dijeron por qué. ¿Qué puedo hacer?</a></li>
+                            <li><a href="negaron-seccion-8-por-orden-de-arresto-antigua">Me negaron la Sección 8 por una orden de arresto vieja por faltar a la corte. ¿Qué puedo hacer?</a></li>
+                            <li><a href="sobreviviente-de-trata-elegibilidad-seccion-8">Soy sobreviviente de trata y me dijeron que no soy elegible para Sección 8. ¿Por qué?</a></li>
+                            <li><a href="ayuda-de-vivienda-con-caso-de-cps">Necesito vivienda para que CPS me devuelva a mis hijos. ¿Qué ayuda puedo pedir?</a></li>
+                            <li><a href="violencia-domestica-fuera-de-lista-de-espera">Estoy huyendo de la violencia doméstica y me sacaron de la lista de Sección 8. ¿Qué puedo hacer?</a></li>
+                            <li><a href="agregar-hijo-adulto-a-solicitud-de-vivienda">¿Puedo agregar a mi hijo adulto a una solicitud de vivienda que ya envié?</a></li>
+                            <li><a href="solicitar-vivienda-sin-cuenta-de-banco">¿Puede calificar para vivienda asequible alguien que vive en un hogar de ancianos y no tiene cuenta de banco?</a></li>
+                        </ul>
+                    </section>
+                    <section aria-labelledby="rent">
+                        <h2 id="rent">Renta, ingresos y cobros</h2>
+                        <ul class="qhub-list">
+                            <li><a href="deduccion-por-discapacidad-y-por-dependiente">¿Recibo la deducción por discapacidad y también la de dependiente?</a></li>
+                            <li><a href="fideicomiso-y-vivienda-subsidiada">¿Recibir pagos de un fideicomiso afectará mi vivienda subsidiada?</a></li>
+                            <li><a href="bajaron-mis-ingresos-y-subio-la-renta">Mis ingresos bajaron, pero me subieron la renta en la recertificación. ¿Qué puedo hacer?</a></li>
+                            <li><a href="renta-cobrada-de-mas-en-recertificacion">Me fijaron la renta muy alta en la recertificación. ¿El dueño tiene que devolverme el dinero?</a></li>
+                            <li><a href="cargos-por-atraso-sin-pagar-tarde">El dueño me cobra un cargo por atraso cada mes, pero pago a tiempo. ¿Está permitido?</a></li>
+                            <li><a href="servicios-con-medidor-compartido-seccion-8">¿Cómo puede el dueño cobrarme los servicios si todo el edificio tiene un solo medidor?</a></li>
+                            <li><a href="asistencia-tbra-termino-antes">Mi asistencia de renta TBRA terminó antes de tiempo y estoy por perder mi apartamento. ¿Qué puedo hacer?</a></li>
+                        </ul>
+                    </section>
+                    <section aria-labelledby="repairs">
+                        <h2 id="repairs">Reparaciones y condiciones inseguras</h2>
+                        <ul class="qhub-list">
+                            <li><a href="techo-con-goteras-y-moho-sin-reparar">Mi techo tiene goteras desde hace años y ahora hay moho. ¿Qué puedo hacer?</a></li>
+                            <li><a href="vivienda-insegura-dijeron-que-paso-la-inspeccion">Me dijeron que mi vivienda pasó la inspección, pero es insegura. ¿Qué puedo hacer?</a></li>
+                            <li><a href="electrodomesticos-rotos-sin-reparar">El dueño no arregla mi refrigerador, mi horno ni mi lavaplatos. ¿Qué puedo hacer?</a></li>
+                            <li><a href="sin-calefaccion-ni-luces-exteriores">El dueño no prende la calefacción ni arregla las luces de afuera. ¿Qué podemos hacer?</a></li>
+                            <li><a href="cerraduras-rotas-apartamento-para-mayores">Las cerraduras de la entrada de mi edificio para mayores están rotas y la renta sigue subiendo. ¿Qué puedo hacer?</a></li>
+                        </ul>
+                    </section>
+                    <section aria-labelledby="lockouts">
+                        <h2 id="lockouts">Cierres, desalojos y antecedentes</h2>
+                        <ul class="qhub-list">
+                            <li><a href="cierre-ilegal-despues-de-reportar-moho">Me dejaron fuera después de reportar moho y ratones, y ahora peligra mi cupón. ¿Qué hago?</a></li>
+                            <li><a href="desalojo-antiguo-y-deuda-pendiente">¿Qué hago con un desalojo antiguo y una deuda que el propietario dice que tengo?</a></li>
+                            <li><a href="me-sacaron-sin-estar-en-el-contrato">Me sacaron con mi hijo y cambiaron la cerradura porque no estoy en el contrato. ¿Es legal?</a></li>
+                            <li><a href="falte-a-la-corte-de-desalojo">Falté a mi fecha de corte de desalojo. ¿Todavía puedo detenerlo?</a></li>
+                            <li><a href="cierre-del-sheriff-sin-aviso-de-la-corte">¿Cómo me puede sacar el sheriff si nunca recibí aviso de la corte?</a></li>
+                            <li><a href="cuanto-tiempo-para-mudarse-despues-de-la-corte">¿Cuánto tiempo tengo para mudarme después de la corte de desalojo?</a></li>
+                            <li><a href="perdi-vivienda-y-pertenencias-en-la-carcel">Perdí mi apartamento y mis cosas mientras estaba en la cárcel. ¿Qué puedo hacer?</a></li>
+                            <li><a href="me-sacaron-y-el-dueno-siguio-cobrando-el-cupon">El dueño me dejó fuera pero siguió cobrando los pagos de Sección 8. ¿Qué puedo hacer?</a></li>
+                            <li><a href="autoridad-de-vivienda-y-ayuda-legal-no-responden">Me dejaron fuera, y ahora la autoridad de vivienda y la ayuda legal no me contestan. ¿Cómo conservo mi cupón?</a></li>
+                            <li><a href="desalojo-en-historial-despues-de-mudarse">Nos mudamos en la fecha acordada, pero el desalojo sigue en nuestro historial. ¿Qué hago?</a></li>
+                        </ul>
+                    </section>
+                    <section aria-labelledby="finding">
+                        <h2 id="finding">Cómo encontrar vivienda y mudarse</h2>
+                        <ul class="qhub-list">
+                            <li><a href="encontrar-propietarios-que-aceptan-seccion-8">¿Dónde encuentro propietarios privados que acepten ayudas de vivienda?</a></li>
+                            <li><a href="mal-credito-pero-siempre-pague-la-renta">¿Puedo rentar con mal crédito si siempre he pagado la renta a tiempo?</a></li>
+                            <li><a href="propietario-no-firma-carta-de-buen-historial">¿Qué hago si mi propietario no firma una carta de buen historial?</a></li>
+                            <li><a href="ayuda-con-primer-y-ultimo-mes-de-renta">¿Dónde consigo ayuda con el primer y último mes de renta para mudarme?</a></li>
+                        </ul>
+                    </section>
                 </div>
-
-                <h2>Renta, ingresos y cobros</h2>
-                <div class="related-list">
-                    <a href="deduccion-por-discapacidad-y-por-dependiente" class="related-item">
-                        <h3>¿Recibo la deducción por discapacidad y también la de dependiente?</h3>
-                        <p>No existe una deducción estándar automática. Su hogar recibe una sola vez la deducción por familia de edad avanzada o con discapacidad ($575 al año con las reglas de 2027, o $400 con las reglas anteriores), más una deducción aparte por dependiente ($525 al año en 2027, o $480 con las reglas anteriores) solo por cada miembro que cuente como dependiente. Son montos federales, así que su estado no los cambia.</p>
-                    </a>
-                    <a href="fideicomiso-y-vivienda-subsidiada" class="related-item">
-                        <h3>¿Recibir pagos de un fideicomiso afectará mi vivienda subsidiada?</h3>
-                        <p>Puede ser, pero depende de cómo se cuenten los pagos. Con las reglas actualizadas de HUD (HOTMA), los pagos del capital de un fideicomiso irrevocable que usted no controla no cuentan como ingreso, mientras que los pagos de lo que ganó el fideicomiso sí cuentan. Pregunte por escrito a su proveedor de vivienda cómo los contaría antes de recibirlos.</p>
-                    </a>
-                    <a href="bajaron-mis-ingresos-y-subio-la-renta" class="related-item">
-                        <h3>Mis ingresos bajaron, pero me subieron la renta en la recertificación. ¿Qué puedo hacer?</h3>
-                        <p>Pida por escrito el cálculo y una recertificación interina, y adjunte sus talones de pago. Si su renta depende de sus ingresos, tiene derecho a ver cómo la calcularon y a reclamar. A quién se lo pide depende de su programa. Si el dueño hace su recertificación, lo más probable es que viva en un edificio de HUD o de crédito fiscal.</p>
-                    </a>
-                    <a href="renta-cobrada-de-mas-en-recertificacion" class="related-item">
-                        <h3>Me fijaron la renta muy alta en la recertificación. ¿El dueño tiene que devolverme el dinero?</h3>
-                        <p>Por lo general, no es legal. Cuando un error de renta se corrige desde la fecha en que empezó, normalmente le deben lo que pagó de más, como reembolso o como crédito. En Sección 8, el dueño debe devolver cualquier renta que usted pagó por encima de su parte, y en los edificios con ayuda de HUD el dueño debe reembolsar los pagos de más causados por su propio error. Pídalo por escrito y acuda a la autoridad de vivienda o a HUD si el dueño se niega.</p>
-                    </a>
-                    <a href="servicios-con-medidor-compartido-seccion-8" class="related-item">
-                        <h3>¿Cómo puede el dueño cobrarme los servicios si todo el edificio tiene un solo medidor?</h3>
-                        <p>Depende de la ley de su estado, de su contrato y de las reglas de Sección 8. Algunos estados permiten que el dueño reparta la cuenta de un solo medidor entre los inquilinos con una fórmula (a menudo llamada facturación por proporción), y otros la limitan o la prohíben. En Sección 8, un cambio en el contrato que le pasa a usted los servicios tiene que pasar por su autoridad de vivienda, y usted debe recibir una asignación de servicios públicos por los servicios que paga.</p>
-                    </a>
-                    <a href="asistencia-tbra-termino-antes" class="related-item">
-                        <h3>Mi asistencia de renta TBRA terminó antes de tiempo y estoy por perder mi apartamento. ¿Qué puedo hacer?</h3>
-                        <p>Pida al programa por escrito la razón por la que terminó y cómo solicitar una revisión, y ocúpese de la renta de inmediato. TBRA es ayuda a corto plazo, casi siempre pagada por el programa HOME de HUD y administrada por una ciudad, condado, estado o agencia aliada (24 CFR 92.209), así que las políticas escritas del programa y su contrato de asistencia deciden cuándo puede terminar.</p>
-                    </a>
-                </div>
-
-                <h2>Reparaciones y condiciones inseguras</h2>
-                <div class="related-list">
-                    <a href="techo-con-goteras-y-moho-sin-reparar" class="related-item">
-                        <h3>Mi techo tiene goteras desde hace años y ahora hay moho. ¿Qué puedo hacer?</h3>
-                        <p>Sí, puede exigir las reparaciones. Las goteras y el moho hacen que la vivienda no sea segura. Pida la reparación por escrito, pida una inspección a la oficina de códigos de su ciudad y, si tiene Sección 8, pida otra a su autoridad de vivienda: puede dejar de pagarle al dueño hasta que haga el trabajo. No deje de pagar la renta por su cuenta; consulte antes con ayuda legal.</p>
-                    </a>
-                    <a href="vivienda-insegura-dijeron-que-paso-la-inspeccion" class="related-item">
-                        <h3>Me dijeron que mi vivienda pasó la inspección, pero es insegura. ¿Qué puedo hacer?</h3>
-                        <p>Pida una inspección nueva y una copia de la anterior. Si tiene cupón, pida hoy a su autoridad de vivienda el informe y una inspección especial. Si no tiene, llame a la oficina de códigos de su ciudad o condado o al departamento de salud. La falta de calefacción y un piso que se puede hundir son peligros. Si le cuesta respirar, salga y busque atención médica primero.</p>
-                    </a>
-                    <a href="electrodomesticos-rotos-sin-reparar" class="related-item">
-                        <h3>El dueño no arregla mi refrigerador, mi horno ni mi lavaplatos. ¿Qué puedo hacer?</h3>
-                        <p>Por lo general, el dueño tiene que arreglarlos si él los puso. Un refrigerador y una estufa u horno que funcionen son requisitos para que una vivienda de Sección 8 pase la inspección, así que repórtelos por escrito y pida una inspección a su autoridad de vivienda. El lavaplatos no está en la lista de HUD, pero su contrato o la ley de su estado pueden obligar al dueño a repararlo.</p>
-                    </a>
-                    <a href="sin-calefaccion-ni-luces-exteriores" class="related-item">
-                        <h3>El dueño no prende la calefacción ni arregla las luces de afuera. ¿Qué podemos hacer?</h3>
-                        <p>Repórtelo hoy, por escrito, al dueño y a quien supervisa su vivienda, y llame a la oficina de códigos de su ciudad. Según las normas de inspección más nuevas de HUD (NSPIRE), una calefacción que no funciona entre el 1 de octubre y el 31 de marzo se califica como peligro para la vida y se debe arreglar en 24 horas. Las luces exteriores rotas son un problema de seguridad que se debe arreglar en 30 días.</p>
-                    </a>
-                    <a href="cerraduras-rotas-apartamento-para-mayores" class="related-item">
-                        <h3>Las cerraduras de la entrada de mi edificio para mayores están rotas y la renta sigue subiendo. ¿Qué puedo hacer?</h3>
-                        <p>Vuelva a reportar las cerraduras por escrito a la administración y al dueño. Después avise a la oficina local de códigos y a la agencia estatal de financiamiento de vivienda, que supervisa los edificios de crédito fiscal. La renta es otro asunto. En estos edificios el límite depende del ingreso del área, no del suyo, así que pagar más del 30% puede ser legal.</p>
-                    </a>
-                    <a href="cargos-por-atraso-sin-pagar-tarde" class="related-item">
-                        <h3>El dueño me cobra un cargo por atraso cada mes, pero pago a tiempo. ¿Está permitido?</h3>
-                        <p>No, si usted paga su parte a tiempo. Un cargo por atraso solo se permite si su contrato lo incluye, si su propia parte de la renta de verdad llegó tarde y si la cantidad es razonable según la ley de su estado. No le pueden cobrar un cargo por atraso porque la autoridad de vivienda pagó tarde su parte.</p>
-                    </a>
-                </div>
-
-                <h2>Cierres, desalojos y antecedentes</h2>
-                <div class="related-list">
-                    <a href="cierre-ilegal-despues-de-reportar-moho" class="related-item">
-                        <h3>Me dejaron fuera después de reportar moho y ratones, y ahora peligra mi cupón. ¿Qué hago?</h3>
-                        <p>El dueño no puede dejarlo fuera sin una orden de la corte, y en la mayoría de los estados no puede castigarlo por reportar reparaciones. Ponga todo por escrito a su autoridad de vivienda, pida una inspección de la unidad a la que lo mandaron y pida una audiencia antes de cualquier decisión sobre su cupón. Puede reportar un posible fraude a la Oficina del Inspector General de HUD al 1-800-347-3735.</p>
-                    </a>
-                    <a href="desalojo-antiguo-y-deuda-pendiente" class="related-item">
-                        <h3>¿Qué hago con un desalojo antiguo y una deuda que el propietario dice que tengo?</h3>
-                        <p>Sí, hay pasos que puede dar. Primero averigüe si la deuda es una sentencia del tribunal o una cuenta en cobranza. Si hay una agencia de cobranza, puede disputar la deuda por escrito, puede aplicarse el plazo de prescripción de su estado y algunos estados permiten sellar desalojos antiguos. La ayuda legal gratuita puede orientarle en todo esto.</p>
-                    </a>
-                    <a href="me-sacaron-sin-estar-en-el-contrato" class="related-item">
-                        <h3>Me sacaron con mi hijo y cambiaron la cerradura porque no estoy en el contrato. ¿Es legal?</h3>
-                        <p>Casi nunca. En casi todos los estados, nadie puede cambiar la cerradura y sacar a una persona que vive en la casa sin pasar antes por la corte, y en muchos estados esa protección cubre también a quien no está en el contrato. Una visita de pocos días puede tener menos derechos. Hoy mismo llame al 211 para un lugar donde dormir, a la policía (línea que no es de emergencia) y a ayuda legal.</p>
-                    </a>
-                    <a href="falte-a-la-corte-de-desalojo" class="related-item">
-                        <h3>Falté a mi fecha de corte de desalojo. ¿Todavía puedo detenerlo?</h3>
-                        <p>Quizá, si actúa hoy. Cuando el inquilino no está, el juez casi siempre decide a favor del dueño. Eso se llama sentencia por incomparecencia (default judgment), y en muchas cortes puede pedirle al juez que la anule. Vaya a la secretaría de la corte y pida dos cosas: el formulario para anular la sentencia y el formulario para suspender el cierre.</p>
-                    </a>
-                    <a href="cierre-del-sheriff-sin-aviso-de-la-corte" class="related-item">
-                        <h3>¿Cómo me puede sacar el sheriff si nunca recibí aviso de la corte?</h3>
-                        <p>En casi todos los estados, el sheriff solo puede sacarlo con una orden de la corte, y esa orden llega después de que el dueño gana un caso de desalojo. Así que lo más probable es que haya un caso. Muchas veces los papeles se pegan en la puerta o se mandan por correo, y la gente no los ve. Hoy mismo pida copias en la corte y pregunte a ayuda legal cómo anular la sentencia y detener la orden.</p>
-                    </a>
-                    <a href="cuanto-tiempo-para-mudarse-despues-de-la-corte" class="related-item">
-                        <h3>¿Cuánto tiempo tengo para mudarme después de la corte de desalojo?</h3>
-                        <p>Depende de su estado y de lo que ordenó el juez. En algunos estados, el último paso es un aviso que solo le da 24 horas. Llame hoy a la secretaría de la corte y pregunte si ya hay una sentencia, si ya se emitió la orden de desalojo (writ) y en qué fecha tiene que salir. Saque primero sus identificaciones, papeles y medicinas.</p>
-                    </a>
-                    <a href="perdi-vivienda-y-pertenencias-en-la-carcel" class="related-item">
-                        <h3>Perdí mi apartamento y mis cosas mientras estaba en la cárcel. ¿Qué puedo hacer?</h3>
-                        <p>Puede que tenga un reclamo. En la mayoría de los estados, el dueño no puede terminar el arrendamiento, rentar la unidad a otra persona ni deshacerse de sus cosas sin seguir la ley estatal, lo que suele exigir un aviso y un caso en la corte, o ciertos pasos para bienes abandonados. Actúe rápido: anote lo que perdió y busque ayuda legal, porque los reclamos tienen plazos.</p>
-                    </a>
-                    <a href="me-sacaron-y-el-dueno-siguio-cobrando-el-cupon" class="related-item">
-                        <h3>El dueño me dejó fuera pero siguió cobrando los pagos de Sección 8. ¿Qué puedo hacer?</h3>
-                        <p>Avise por escrito a su autoridad de vivienda la fecha en que lo dejaron fuera. La ayuda de vivienda solo se puede pagar mientras usted vive en la unidad, así que la autoridad de vivienda puede parar los pagos y recuperar lo que el dueño no debió quedarse. Pregunte cómo usar su cupón para mudarse, busque ayuda legal por el cierre ilegal y reporte el posible fraude al Inspector General de HUD.</p>
-                    </a>
-                    <a href="autoridad-de-vivienda-y-ayuda-legal-no-responden" class="related-item">
-                        <h3>Me dejaron fuera, y ahora la autoridad de vivienda y la ayuda legal no me contestan. ¿Cómo conservo mi cupón?</h3>
-                        <p>No dependa de las llamadas. Envíe hoy a la autoridad de vivienda una solicitud por escrito para saber el estado de su cupón, confirmar que procesaron sus papeles de mudanza y pedir una extensión (como acomodación razonable si su condición de salud es una discapacidad). Si no le contestan en una semana, más o menos, vaya en persona, pida hablar con un supervisor y luego llame a HUD. En muchos estados, el dueño que deja fuera a un inquilino ilegalmente tiene que pagar daños y los honorarios del abogado, y eso puede hacer que un abogado privado acepte ayudarle.</p>
-                    </a>
-                    <a href="desalojo-en-historial-despues-de-mudarse" class="related-item">
-                        <h3>Nos mudamos en la fecha acordada, pero el desalojo sigue en nuestro historial. ¿Qué hago?</h3>
-                        <p>Puede que se pueda arreglar. Consiga el expediente de la corte y su acuerdo: si el acuerdo decía que el caso se desestimaría cuando ustedes se mudaran, puede pedir a la corte que lo desestime y, en muchos estados, que lo selle. Las compañías de informes de inquilinos deben reportar el caso correctamente, y usted puede disputar los errores según la Ley de Informe Justo de Crédito (FCRA).</p>
-                    </a>
-                </div>
-
-                <h2>Cómo encontrar vivienda y mudarse</h2>
-                <div class="related-list">
-                    <a href="encontrar-propietarios-que-aceptan-seccion-8" class="related-item">
-                        <h3>¿Dónde encuentro propietarios privados que acepten ayudas de vivienda?</h3>
-                        <p>Empiece por su autoridad de vivienda: las reglas federales la obligan a darle una lista de propietarios u otros recursos para buscar. Después busque apartamentos de crédito fiscal (LIHTC), que no pueden rechazarlo solo por tener un cupón, y averigüe si su estado o ciudad prohíbe la discriminación por fuente de ingreso.</p>
-                    </a>
-                    <a href="mal-credito-pero-siempre-pague-la-renta" class="related-item">
-                        <h3>¿Puedo rentar con mal crédito si siempre he pagado la renta a tiempo?</h3>
-                        <p>Muchas veces, sí. Normalmente no es su autoridad de vivienda la que revisa su crédito, pero los propietarios privados sí pueden hacerlo. Años de pagos puntuales de renta y servicios son una prueba fuerte de que usted paga, así que reúna ese historial y pida al propietario que lo tome en cuenta junto con su puntaje.</p>
-                    </a>
-                    <a href="propietario-no-firma-carta-de-buen-historial" class="related-item">
-                        <h3>¿Qué hago si mi propietario no firma una carta de buen historial?</h3>
-                        <p>En la mayoría de los lugares, el propietario no está obligado a escribir ni firmar una carta de referencia. Pero normalmente puede probar su historial de otras formas: un registro de pagos, recibos o estados de cuenta, una carta de su autoridad de vivienda o la referencia de otra persona. Pregunte a quien le pide la carta qué otras pruebas acepta.</p>
-                    </a>
-                    <a href="ayuda-con-primer-y-ultimo-mes-de-renta" class="related-item">
-                        <h3>¿Dónde consigo ayuda con el primer y último mes de renta para mudarme?</h3>
-                        <p>La ayuda para los gastos de mudanza es más difícil de encontrar que la ayuda con renta atrasada, pero existe. Si está sin hogar o a punto de estarlo, los programas de realojamiento rápido y de prevención pueden pagar el depósito y el último mes de renta. Si no, pruebe con el 211, organizaciones benéficas y su autoridad de vivienda si tiene cupón.</p>
-                    </a>
-                </div>
-
-                <h2>Sin hogar, seguridad y emergencias</h2>
-                <div class="related-list">
-                    <a href="vale-de-motel-para-esta-noche" class="related-item">
-                        <h3>Mi pareja me echó de la casa. ¿Cómo consigo un vale de motel esta noche?</h3>
-                        <p>Llame ahora al 211 y diga que no tiene dónde dormir esta noche. Pregunte por vales de motel, camas en refugios y centros para protegerse del frío. Si su pareja no le entrega sus cosas o usted le tiene miedo, llame también a la Línea Nacional contra la Violencia Doméstica al 1-800-799-7233 o envíe la palabra START por mensaje de texto al 88788. Si está en peligro, llame al 911.</p>
-                    </a>
-                    <a href="ya-me-desalojaron-que-hago" class="related-item">
-                        <h3>Ya me desalojaron. ¿Qué hago ahora?</h3>
-                        <p>Primero, protéjase del frío. Si se siente enfermo o se está congelando, llame al 911 o vaya a la sala de emergencias. Si no, llame ahora al 211 y pida una cama en un refugio, un centro para protegerse del frío y el punto de acceso de "entrada coordinada" (coordinated entry). Mañana, escriba a la oficina del sheriff y al dueño para pedir sus medicinas, su identificación y su ropa. En algunos lugares solo tiene unos días para recuperarlas.</p>
-                    </a>
-                    <a href="donde-quedarse-mientras-espera-seccion-8" class="related-item">
-                        <h3>¿Dónde puedo quedarme mientras espero la respuesta de la Sección 8?</h3>
-                        <p>Las listas de espera de la Sección 8 suelen tardar meses o años, así que necesita un plan para ahora. Llame al 211 para buscar refugio, pida una evaluación en el sistema de entrada coordinada de su zona para realojamiento rápido o vivienda de transición, y siga solicitando otras viviendas asequibles mientras espera.</p>
-                    </a>
-                    <a href="sin-hogar-en-refugio-sin-ingresos" class="related-item">
-                        <h3>¿Cómo consigo un hogar si vivo en un refugio con mi hijo y no tengo ingresos?</h3>
-                        <p>No tener ingresos no lo descalifica para la Sección 8 ni para la vivienda pública. Pida al administrador de casos del refugio que lo conecte con la entrada coordinada para realojamiento rápido, solicite en cada autoridad de vivienda con lista abierta diciendo que está sin hogar, y solicite beneficios que le den algún ingreso.</p>
-                    </a>
-                    <a href="viviendo-con-familiares-necesito-un-hogar-permanente" class="related-item">
-                        <h3>Salimos del refugio y vivimos con familiares. ¿Cómo conseguimos un hogar permanente?</h3>
-                        <p>Vivir con familiares no lo deja sin ayuda. Llame al 211 o a la entrada coordinada de su zona y pregunte por la ayuda de prevención, anótese en cada lista abierta de Sección 8 y de vivienda pública, solicite beneficios por discapacidad para su cónyuge e inscriba a su hijo en Early Head Start, que considera sin hogar a los niños que viven con otras personas.</p>
-                    </a>
-                    <a href="ayuda-renta-personas-mayores-albuquerque" class="related-item">
-                        <h3>¿Qué ayuda con la renta hay para una persona mayor con Seguro Social en Albuquerque?</h3>
-                        <p>La ayuda continua con la renta suele venir de un cupón de Sección 8, que puede usar en una casa, un dúplex o un apartamento en el barrio que usted elija, si el propietario lo acepta. El plazo de Sección 8 de la Autoridad de Vivienda de Albuquerque cerró el 15 de noviembre de 2026, así que inscríbase para saber cuándo vuelve a abrir y solicite ya en viviendas para mayores y con cupones basados en proyectos.</p>
-                    </a>
-                    <a href="transporte-mayores-discapacidad-riverton-wy" class="related-item">
-                        <h3>¿Hay transporte para personas mayores y con discapacidad en Riverton, Wyoming?</h3>
-                        <p>Sí. La Autoridad de Transporte de Wind River (WRTA) tiene autobuses y viajes a pedido de acera a acera en Riverton, y ha dicho que seguirá ofreciendo viajes gratis de ida y vuelta al Centro para Personas Mayores de Riverton. Si tiene Medicaid de Wyoming, también puede ayudarle con viajes a citas médicas.</p>
-                    </a>
-                </div>
-
-                <p style="margin-top:2rem;">¿Tiene una pregunta que no hemos contestado? <a href="../preguntar">Pregúntenos</a> o vea <a href="./">todas las preguntas de lectores</a>.</p>
+                <p class="qhub-end">¿No ve su pregunta? <a href="../preguntar">Pregúntenos</a>. Para preguntas generales, vea nuestras <a href="../respuestas-de-la-comunidad">respuestas de la comunidad</a> y las <a href="../preguntas-frecuentes">preguntas frecuentes</a>.</p>
+                <p>Reescribimos cada pregunta para que nadie pueda ser identificado.</p>
             </div>
         </div>
+        <script>
+        (function () {
+            var T = {"one": "1 pregunta encontrada", "many": "{n} preguntas encontradas", "close": "Ninguna pregunta tiene todas esas palabras. Estas son las más parecidas:", "none": "No encontramos ninguna pregunta. Pruebe con una o dos palabras, o envíenos su pregunta."};
+            var WORDS = ["próxima hora qué puede esperar decir pareja está echando cómo sacar sus cosas mañana cuidado con los vales falsos echó casa consigo vale motel esta noche conseguir echa una otra vez deja mis para necesita llame primero 211 quién más llamar hacer ahora diga que tiene dónde dormir pregunte por camas refugios centros protegerse del frío entrega usted miedo también línea nacional contra violencia doméstica 800 799 7233 envíe palabra start mensaje texto 88788 peligro 911 sin hogar seguridad emergencias", "esta noche cómo recuperar sus cosas qué enviar perdió todo puede reabrir caso dinero comida después perder trabajo negaron ayuda con renta por tener ingresos una persona mayor tiene discapacidad desalojaron hago ahora hacer sheriff sacó vivienda estoy calle frío mis quedaron adentro las tiraron perdí 211 tenían nada para protegerse del dónde pedir primero protéjase siente enfermo está congelando llame 911 vaya sala emergencias pida cama refugio centro punto acceso entrada coordinada coordinated entry mañana escriba oficina dueño medicinas identificación ropa algunos lugares solo unos días recuperarlas sin hogar seguridad", "por qué necesita plan para ahora hacer esta noche semana solicite más que sección decir cuando llame los refugios están llenos dónde puedo quedarme mientras espero respuesta quedarse espera esperando necesito lugar donde hasta saber recibir puede tardar meses años 211 entrada coordinada realojamiento rápido otras viviendas las listas suelen así buscar refugio pida una evaluación sistema zona vivienda transición siga solicitando asequibles sin hogar seguridad emergencias", "que dicen las reglas qué hacer ahora decir listas están cerradas cómo consigo hogar vivo refugio con hijo tengo ingresos sin tener vivienda pequeño estamos viviendo solo unos pocos ahorros temporal necesito verdad para nosotros puedo vive descalifica ayudan entrada coordinada preferencias los beneficios sección pública pida administrador casos del conecte realojamiento rápido solicite cada autoridad lista abierta diciendo está den algún ingreso seguridad emergencias", "qué situación está hacer esta semana decir cuando llame cuide lugar donde ahora salimos del refugio vivimos con familiares cómo conseguimos hogar permanente vive necesita viviendo por familia cónyuge nuestro hijo pequeño puede trabajar una discapacidad quiero que terminemos calle encontramos tras salir niño ayuda prevención preferencias ssi early head start vivir deja sin 211 entrada coordinada zona pregunte anótese cada lista abierta sección vivienda pública solicite beneficios para inscriba considera los niños viven otras personas seguridad emergencias", "plazo sección cerró noviembre 2026 por qué cupón responde que usted pide otras formas conseguir ayuda con renta escribir mientras lista está cerrada hay para una persona mayor seguro social albuquerque mayores soy vive del problemas salud puedo trabajar programas pueden ayudar sean apartamentos zonas peligrosas solo necesito aha cómo funciona opciones continua suele venir puede usar casa dúplex apartamento barrio elija propietario acepta autoridad vivienda así inscríbase saber cuándo vuelve abrir solicite viviendas cupones basados proyectos sin hogar seguridad emergencias", "autoridad transporte wind river wrta centro para personas mayores riverton ayuda medicaid wyoming viajar con discapacidad qué hacer ahora decir hay autobuses viajes pedido tiene acera dicho que seguirá ofreciendo gratis ida vuelta también puede ayudarle citas médicas sin hogar seguridad emergencias", "que dice regla qué hacer ahora escribir dicen sobre propietario falso autoridad vivienda quiere extender cupón como adaptación por discapacidad puedo negaron extensión negada vence pronto dará más extensiones aunque pedí tiempo razonable mis discapacidades cómo consigo debo pedir una audiencia informal además mandaron con supuesto cobró apartar casa resultó era dueño razón necesita debe pedirlo general todavía puede conseguir para encontrar hud sea razonablemente necesario cfr 982 303 política normal pídalo escrito antes venza aun así presente queja justa conservar usar", "las dos reglas que debe citar cómo subiendo reclamo puede pedir una audiencia qué enviar mientras reclama autoridad vivienda sigue hud sobre cupón siguen con soy persona mayor discapacidad encuentro dueño acepte vence pronto dice hay más extensiones detener plazo revisa los papeles eso dicen hago para cumplan quiere pausar extender quién acudir carta haga pongan por escrito luego acuda sus superiores regla del detenerse revisan solicitud aprobación arrendamiento necesita tiempo deben darle extensión general cuando niegan común pero adaptación oficina justa conservar usar", "por qué puede decir pendiente luego vencido que dice regla cómo encontrar trabajador caso elevador escribir dicen cupón decía encuentro hago con descompuesto pasó página web autoridad vivienda estaba como una hora después tengo discapacidad vivo piso alto edificio donde los elevadores muchas veces funcionan puedo bajar las escaleras además quién averiguo plazo estuviera pausa pedir más tiempo reportar pida escrito estado real estaban revisando solicitud para aprobar unidad del debe detenerse hasta den respuesta cfr 982 303 también acomodación razonable nombre suele aparecer sus cartas portal línea pueden dar oficina principal conservar usar", "qué preguntar hoy puede vencer cupón después mudarse debe renta completa enviar tiene dueño dice que venció quiere hago dicen nada autoridad vivienda dejó pagar debo tengo una discapacidad nadie mandó aviso explicó verdad cobra llame derecho audiencia decide estado cuando rentó con ayuda debería acabarse así más terminar por algo usted hizo hacer primero escrito oportunidad mientras contrato entre ella siga vigente parte toca cómo conservar usar", "primero seguridad vawa cubre padre una madre otro familiar llevar cupón otra ciudad estado pida más tiempo qué enviar mantenga fuera búsqueda pague nadie internet para que busque vivienda cómo dejo abusivo sin perder dejar salvar tengo discapacidad sección está por vencer con quien vivo amenaza entromete cuando llaman los dueños salgo aquí llevo lugar quién llamar esta noche carta ahora mismo peligro llame 911 encontrar seguro hacer plan línea nacional contra violencia doméstica 800 799 7233 envíe start 88788 desde teléfono pueda revisar luego antes venza escriba autoridad permiso trasladar confidencialidad conservar usar", "que dice regla qué hacer ahora escribir dicen cupón venció mientras esperaba una inspección nunca hizo puedo recuperarlo esperando esperé años lista encontré unidad pasó así dieron extensión administradora hacía las reparaciones nueva programó pero trabajadora social tengo volver espera cómo perder por algo dependía plazo debe detenerse autoridad vivienda revisa pedir recalculen fecha posible todavía quede tiempo reglas hud del desde día entrega solicitud aprobación arrendamiento hasta avisa escrito aprueba niega cfr 982 303 contaron esa pausa pida vencimiento devuelvan conservar usar", "que dice regla qué hacer ahora escribir dicen próxima vez empiece temprano cupón venció mientras esperaba mis documentos identidad puedo recuperarlo esperando por porque pude sacar una nueva identificación tiempo solo conseguir acta nacimiento del estado donde nací tardó mes hay alguna forma recuperar sección así puede pedir reactiven enviar con solicitud tal ninguna federal obliga autoridad vivienda reactivar vencido pero muchas reabren vuelven emitir usted demuestra retraso fue culpa pídalo escrito cuanto antes incluya pruebas las fechas discapacidad influyó pida extra como adaptación razonable cómo conservar usar", "que dice regla qué hacer ahora escribir dicen puedo portar cupón las autoridades vivienda adonde quiero mudarme están absorbiendo cuando sin absorción tengo sección estado frío algún lugar más cálido sur porque afecta discapacidad llamé allá aceptan pero este año cupones quedar donde estoy hay otras opciones una autoridad absorbe puede recibirle facturando actual cómo funciona portabilidad cuándo pueden negar mudanza por general está atrapado todos modos cobrándole sigue pagando cfr 982 355 solo negarse verdad tiene fondos para informarlo hud conservar usar", "con quién comunicarse que dicen las reglas qué hacer ahora escribir seleccionaron para cupón pero perdí mis documentos una mudanza comunico perdió sus perdidos vivienda este verano luego mudé otro estado hijos perdimos todos nuestros unos familiares están tratando conseguirme los papeles puedo pedir más tiempo apelar tengo comunicarme eligieron mudó hablar cómo reponer después comuníquese por escrito antes posible autoridad seleccionó explique pérdida pregunte les falta pida entregarlo mudarse puede cambiar dónde usar así eso firmar contrato conservar", "que dice regla confirme qué tipo ayuda tiene hacer ahora escribir dicen puedo cambiar cupón basado proyecto por regular sección uno vivo apartamento con cambiarlo pueda llevarme otro lugar después año general puede pedir mude usted cómo funciona ese derecho asistencia basada pida autoridad vivienda inquilino antes avisarle propietario hay disponible enseguida debe darle prioridad para siguiente cfr 983 261 conservar usar", "primero dos preguntas cliente lleva por menos año con ayuda pbv trauma fue violencia doméstica noviazgo agresión sexual acecho otro tipo pasos prácticos para usted qué escribir dicen que tiene cupón basado proyecto quiere mudarse después unidad cómo ayudo tras soy trabajador caso contrato arrendamiento está renovarse pasó algo traumático cambiarse otra una familia puede derecho traslados vawa acomodación depende cuánto tiempo basada pedir autoridad vivienda mude antes dar aviso cfr 983 261 permite seguridad sin habitual traslado emergencia 2005 pida dentro propiedad pídalo como razonable hay discapacidad conservar usar", "cupones basados proyecto pbv propósito especial qué hacer ahora escribir dicen que cómo funcionan los por especiales cupón basado queda con apartamento usted dónde pedirlo cuánto paga cuándo puede mudarse son está ligado general cerca del ingreso ajustado después año normalmente pedir mude sección reservados para ciertos grupos como veteranos sin hogar familias jóvenes relacionados sistema cuidado temporal adultos discapacidades casi todos llegan medio referencia una agencia aliada conservar usar", "que dice regla los invitados sus opciones qué escribir dicen puede alguien vivir conmigo pagar renta sin estar cupón con sección compañero fuera del vive pero quiere agreguen solo parte servicios eso está permitido usted una pareja por general sobre según las reglas todas personas viven unidad deben aprobadas autoridad vivienda como hogar cfr 982 551 cobrarle aprobado considerarse subarrendar esa persona ser agregada quedarse invitado poco tiempo otro lugar cómo conservar usar", "que dice regla qué hacer ahora escribir aceptan correo electrónico pasó plazo puedo enviar apelación vivienda por tiene ser postal vale depende autoridad cómo saber cumplir probar envió tiempo carta rechazo terminación debe decir hasta cuándo puede pedir una revisión audiencia úselo además envíe copia certificado entréguela persona para poder fecha solicitudes listas espera rechazos", "que dice regla qué hacer ahora escribir dicen estaba muy enfermo para responder una carta vivienda situación estoy respondió sección por estar sin hace tiempo solicité llegó creo diciendo aprobaron pero pude recuerdo bien decía cuándo averigüe estado pida reintegren lista como acomodación razonable posible todavía tenga opciones escriba autoridad pregunte está solicitud sacaron espera porque discapacidad enfermedad grave impidió puede pedir las listas debe reintegrarlo solicitudes rechazos", "confirme que mensaje real qué decir cuando llame confírmelo por escrito mismo día puede esperar fecha límite pasó era una estafa autoridad vivienda mandó texto sobre carta nunca llegó cómo contesto preguntando recibí ninguna contestar digo preguntan abra enlaces hoy número oficial pregunte decía aparece sitio web viene ser con llamada sale dudas diga trataba cuál pida otra copia ningún enlace mande información personal solicitudes listas espera rechazos", "que dice regla razones comunes rechazo qué hacer ahora escribir dicen negaron solicitud vivienda pero dijeron por puedo sin decirle negada razón dijo califico para nada cuál autoridad debe escrito cómo pedir una revisión carta modelo usted tiene derecho saberlo darle aviso con breve explicación del informal sección audiencia pública pida expediente solicite antes fecha límite solicitudes listas espera rechazos", "primero pida revisión qué dicen las reglas hud sobre órdenes arresto decir cómo resolver orden sin arriesgarse sale favor negaron sección por una vieja faltar corte puedo hacer negada otro estado cita hace años pueden eso ahora informal antes fecha límite registro llame abogado escrito carta rechazo para los cupones incluyen pendiente entre razones que obligan negarle ayuda condena después defensor público penalista del condado emitió policía solicitudes listas espera rechazos", "que dicen las reglas federales cómo encaja vawa ayuda para sobrevivientes trata qué hacer ahora escribir soy sobreviviente dijeron elegible sección por sin personas estado hogar vivo una casa segura estudio pero cuando reuní con posible hay sobre quién puede recibir cupón necesita trabajo ingresos estar descalifica pida autoridad vivienda razón exacta escrito solicite revisión informal protecciones pueden aplicar también vivió agresión sexual acecho violencia doméstica los defensores ayudarle encontrar solicitudes listas espera rechazos", "cupón que debe pedir quién pedirle qué escribir cambian sus antecedentes las recámaras una aprobación anterior necesito vivienda para cps devuelva mis hijos ayuda puedo necesita recuperar caso protección menores llevó recuperarlos tengo delito menor reciente trabajador falta impide vuelvan casa pida referencia fup pedirla por escrito agencia refiera del programa unificación familiar sección familias cuya razón principal pueden volver recibirlo descarta automáticamente solicitudes listas espera rechazos", "primero seguridad que dicen las reglas sobre lista espera qué hacer ahora escribir estoy huyendo violencia doméstica sacaron sección puedo huye del abuso perdió lugar fuera una situación trato salir necesito ayuda llevo unos años pero autoridad vivienda sacó porque cerró para número habitaciones tengo hijo conmigo pueden ayudarnos llame 800 799 7233 envíe start 88788 luego pida volver revisión preferencias sobrevivientes está peligro 911 plan refugio línea nacional contra por escrito quitaron con fecha original pregunte solicitudes listas rechazos", "qué cambia cuando agrega estudia tiempo completo perderá lugar lista hacer ahora escribir realidad vivir allí tiene apartamento puedo agregar hijo adulto una solicitud vivienda que envié solicité con organización sin fines lucro para personas bajos ingresos trabaja casi siempre puede antes recibir cómo cuentan sus firmar nota enviar oficina todavía han dado avise por escrito quien administra más probable cuenten los quizá necesiten grande tendrá pasar las mismas revisiones mismos formularios pregunte primero agregarlo espera solicitudes listas rechazos", "cómo probar sus ingresos ahorros averigüe quién controla los cheques pagar renta sin cuenta salir del hogar ancianos qué escribir solicitud puede amigo ayudarle solicitar calificar para vivienda asequible alguien que vive tiene banco pedir beneficios van directo maneja dinero todavía necesita sección pública las reglas hud fijan cosas como estatus migratorio tener requisito necesitar pruebas recibe ahorrado una forma plan saber manejará cuando salga solicitudes listas espera rechazos", "que dice regla ejemplos con los montos 2027 qué corresponden importa estado hacer ahora escribir recibo deducción por discapacidad también dependiente tengo una 400 familiar recibimos estándar automática 480 vivo existe cómo suman dependientes hogar recibe sola vez familia edad avanzada 575 año las reglas anteriores más aparte 525 solo cada miembro cuente como son federales así cambia renta ingresos cobros", "que dicen las reglas seguirá siendo elegible qué hacer ahora escribir recibir pagos fideicomiso afectará vivienda subsidiada afecta vivo maine con ingreso fijo pequeño trabajo medio tiempo familiar creó irrevocable estoy pensando pedir mensuales durante par años renta probablemente subiría pero podría seguir para apartamento hotma hud capital usted controla cuenta como ganancias pregunte antes puede ser depende cómo cuenten los actualizadas del cuentan mientras ganó por escrito proveedor contaría recibirlos ingresos cobros", "primero averigüe qué programa está derecho ver cálculo cuándo tienen que contar una baja ingresos hacer ahora escribir todavía responden mis bajaron pero subieron renta recertificación puedo bajó ingreso menos más avisé dueño como dos meses seguidos tomaron cuenta quieren mostrarme cómo calcularon sus pedir revisión interina reclamar vivienda hud pida por escrito adjunte talones pago depende tiene quién pide hace probable viva edificio crédito fiscal cobros", "que dicen las reglas dueño dice dinero usó para préstamo hud qué hacer ahora escribir fijaron renta muy alta recertificación tiene devolverme cobraron más recertificar cobrada calcularon demasiado pagué cantidad durante dos meses antes corrigieran quiere acreditar pago cuenta legal fijó luego corrigió por general deben diferencia sección sobre reembolsos una carta modelo cuando error corrige desde fecha empezó normalmente pagó como reembolso crédito debe devolver cualquier usted encima parte los edificios con ayuda reembolsar pagos causados propio pídalo escrito acuda autoridad vivienda niega ingresos cobros", "que dice regla por qué pasa esto hacer ahora escribir dicen dueño cobra cargo atraso cada mes pero pago tiempo está permitido cargos sección sin pagar tarde vivienda todos los meses aunque eso solo puede cobrar contrato permite parte llegó cómo revisar estado cuenta frenar cobros indebidos usted paga incluye propia renta verdad cantidad razonable según ley pueden porque autoridad pagó ingresos", "cómo funciona cobro con medidor compartido que dicen las reglas sección qué hacer ahora escribir puede dueño cobrarme los servicios todo edificio tiene solo desde dejaron estar incluidos renta pago más parte explica calcula cantidades casi uso nada porque vivo ingreso fijo muy justo pueden todos estamos algunos estados dejan repartir cuenta una fórmula pasarle requiere aprobación depende ley estado contrato permiten reparta entre inquilinos menudo llamada facturación por proporción otros limitan prohíben cambio pasa usted pasar autoridad vivienda debe recibir asignación públicos paga ingresos cobros", "qué tbra hacer ahora escribir dicen que asistencia renta terminó antes tiempo estoy por perder apartamento puedo alquiler basada inquilino esperaba administrador casos intentó ayudarme recuperarla tengo contrato firmado todo año pude conseguir trabajo punto quiero volver quedarme sin hogar ayuda corto plazo del programa home hud suya cómo pedir una revisión hablar con propietario buscar pida escrito razón solicitar ocúpese inmediato casi siempre pagada administrada ciudad condado estado agencia aliada cfr 209 así las políticas escritas deciden cuándo puede terminar ingresos cobros", "que dice regla qué hacer ahora quién reportar dueño escribir retenga renta por cuenta dicen techo tiene goteras desde hace años hay moho puedo repara más tres pedido las reparaciones una otra vez mucho olor fuerte humedad está enfermando con hacen insegura vivienda cómo usar inspección códigos sección para lograr sin dejar pagar puede exigir sea segura pida reparación escrito oficina ciudad autoridad pagarle hasta haga trabajo deje consulte antes ayuda legal condiciones inseguras", "primero salud tiene cupón qué hacer ahora escribir sus derechos como inquilino con discapacidad dos cosas más dijeron que vivienda pasó inspección pero insegura puedo tengo una renté porque había pasado los pisos están pudriendo hay calefacción olor fuerte deja respirar bien podridos huele mal quién puede revisarla pedir pida nueva copia anterior hoy autoridad informe especial llame oficina códigos ciudad condado departamento falta piso hundir son peligros cuesta salga busque atención médica reparaciones condiciones inseguras", "que dice regla qué hacer ahora escribir dicen dueño arregla refrigerador horno lavaplatos puedo repara electrodomésticos rotos tengo tres reparaciones pendientes van empeorando descompuso hace año reemplazo funciona tampoco funcionó devolvieron viejo sigue roto nadie venido revisarlo puso estufa deben funcionar exige inspección sección pasa con cómo lograr reparación por general tiene arreglarlos los una funcionen son requisitos para vivienda pase así repórtelos escrito pida autoridad está lista hud pero contrato ley estado pueden obligar repararlo condiciones inseguras", "que dice regla sobre calefacción las luces afuera qué hacer ahora actúen grupo escribir dicen dueño prende arregla podemos sin apartamento gerente oficina renta niegan darnos dentro los apartamentos tampoco arreglan propiedad tener una reparación emergencia cómo califica hud exteriores rotas quién llamar quejarse repórtelo hoy por escrito quien supervisa vivienda llame códigos ciudad según normas inspección más nuevas nspire funciona entre octubre marzo como peligro para vida debe arreglar horas son problema seguridad días reparaciones condiciones inseguras", "cómo lograr que arreglen las cerraduras una carta puede copiar por qué renta pasar del sus ingresos bajar entrada edificio para mayores están rotas sigue subiendo puedo hacer sube cada año soy persona mayor vivo seguro social rento crédito fiscal pago más mis suben llevan semanas aunque avisé escrito dónde reportarlo vuelva reportar administración dueño después avise oficina local códigos agencia estatal financiamiento vivienda supervisa los edificios otro asunto estos límite depende ingreso área suyo así pagar ser legal reparaciones condiciones inseguras", "que dice regla por qué trabajadora casos puede estar preocupada hacer ahora escribir dicen dejaron fuera después reportar moho ratones peligra cupón hago cierre casa reporté daños agua mandaron una unidad sin caliente creo están usando mis reportes reparación para sacar dinero enfermado amenaza con quitarme ayuda legal departamento salud inspector construcción han ayudado quién puedo acudir sacarlo reparaciones ilegal mayoría los estados cómo proteger sección pedir audiencia fraude hud dueño dejarlo orden corte castigarlo ponga todo escrito autoridad vivienda pida inspección antes cualquier decisión sobre posible oficina del general 800 347 3735 cierres desalojos antecedentes", "primero averigüe qué tiene una agencia cobranza contacta plazos sellar caso hacer ahora escribirle cobrador hago con desalojo antiguo deuda que propietario dice tengo pendiente antigua historial hace unos años perdí trabajo fui por cuenta acabo enterarme debo miles dólares hay alguna ayuda para esto inesperada revise dispute dentro días conozca plazo estado pregunte sellarlo pasos puede dar sentencia del tribunal disputar escrito aplicarse prescripción algunos estados permiten desalojos antiguos legal gratuita orientarle todo cierres antecedentes", "que dice ley qué hacer hoy mañana cuando vaya por sus cosas escribir dicen sacaron con hijo cambiaron cerradura porque estoy contrato legal pueden sacar sacado sin del apartamento aviso mis están adentro solo dejan entrar sacarlas tengo dónde quedarme casi todos los estados cambiar sacarlo orden corte aunque esté cómo nunca nadie puede una persona vive casa pasar antes muchos esa protección cubre también quien está visita pocos días tener menos derechos mismo llame 211 para lugar donde dormir policía línea emergencia ayuda cierres desalojos antecedentes", "qué hacer hoy los plazos son cortos decir secretaría corte tiene cupón vive vivienda con ayuda juez dice que negaron petición apelación falté fecha desalojo todavía puedo detenerlo faltó haga esto confundí audiencia ahora están desalojando algo probablemente decidió sin usted cómo pedir anulen sentencia frenar cierre pruebas llevar quizá actúa cuando inquilino está casi siempre decide favor del dueño eso llama por incomparecencia default judgment muchas cortes puede pedirle anule vaya pida dos cosas formulario para anular suspender cierres desalojos antecedentes", "por qué viene sheriff hacer hoy hubo orden corte decirle secretario necesita dónde quedarse esta noche cómo puede sacar nunca recibí aviso desalojo del sin venir sacarme casa nada que dijera estaban desalojando casi seguro hay caso una encontrar pedir anulen sentencia frenar todos los estados solo sacarlo con esa llega después dueño gana así más probable haya muchas veces papeles pegan puerta mandan correo gente mismo pida copias pregunte ayuda legal anular detener cierres desalojos antecedentes", "cómo corre tiempo qué pasa seis estados hacer hoy decir secretaría corte tiene adónde cuánto tengo para mudarme después desalojo hay salir tras fui sacar mis cosas del apartamento puede tener días semanas según estado orden juez saber fecha pedir más salvar sus depende que ordenó algunos último paso aviso solo horas llame pregunte una sentencia emitió writ saque primero identificaciones papeles medicinas cierres desalojos antecedentes", "que dice regla qué hacer ahora los plazos importan escribir dicen perdí apartamento mis cosas mientras estaba cárcel puedo perdió vivienda sus pérdida estuve cerca mes todo tenía adentro nunca recibí aviso desalojo nadie sabe dónde están vive otra persona allí por general dueño puede terminar contrato tirar sin seguir ley estatal reglas bienes abandonados tenga reclamo mayoría estados arrendamiento rentar unidad deshacerse suele exigir caso corte ciertos pasos para actúe rápido anote busque ayuda legal porque reclamos tienen cierres desalojos antecedentes", "que dice regla qué hacer ahora escribir dicen dueño dejó fuera pero siguió cobrando los pagos sección puedo tengo dio dos meses para mudarme porque quería vender antes tiempo autoridad vivienda aunque había llenado mis papeles mudanza llevo sin hogar usted tiene desalojo pasar por corte cómo reportarlo parar conservar cupón avise escrito fecha dejaron ayuda solo puede pagar mientras vive unidad así recuperar debió quedarse pregunte usar mudarse busque legal cierre ilegal reporte posible fraude inspector general hud cierres desalojos antecedentes", "proteja cupón póngalo por escrito hoy qué escribir contestan una semana más menos cierre ilegal puede que deban dinero sus pertenencias cómo lograr ayuda legal conteste lugar seguro para dormir salud dejaron fuera ahora autoridad vivienda conservo responde nadie contesta después dueño dejó reporté entregué mis papeles mudanza pero creo nunca los procesaron teléfono devuelve las llamadas dijeron voy perder encuentro llamado clínica pudo tomar caso llevo meses viviendo carro enfermé gravemente todavía tiene cosas puedo hacer está riesgo proteger insistir recuperar encontrar abogado dependa envíe solicitud saber estado confirmar pedir extensión como acomodación razonable condición discapacidad vaya persona pida hablar con supervisor luego llame hud muchos estados deja inquilino ilegalmente pagar daños honorarios del eso privado acepte ayudarle cierres desalojos antecedentes", "por qué sigue apareciendo hacer ahora dispute información incorrecta escribir cuando solicite una vivienda nueva dicen que nos mudamos fecha acordada pero desalojo nuestro historial hago después mudarse durante caso abogado del dueño preguntó cuándo podíamos irnos acordamos mudó cómo pedir desestime selle disputar los informes inquilinos puede pueda arreglar consiga expediente corte acuerdo decía desestimaría ustedes mudaran muchos estados las compañías deben reportar correctamente usted errores según ley informe justo crédito fcra cierres desalojos antecedentes", "que dicen las reglas qué hacer ahora decir cuando llame propietario dice por cupón dónde encuentro propietarios privados acepten ayudas vivienda aceptan sección cupones puedo encontrar como cómo lista autoridad apartamentos crédito fiscal leyes fuente ingreso empiece federales obligan darle una otros recursos para buscar después busque lihtc pueden rechazarlo solo tener averigüe estado ciudad prohíbe discriminación mudarse", "quién revisa crédito qué hacer ahora escribir aun así dicen que puedo rentar con mal siempre pagado renta tiempo pero pagó buen historial pasa tengo llevo años pagando los servicios sección cómo probar sus pagos rechazan por reporte muchas veces normalmente autoridad vivienda propietarios privados pueden hacerlo puntuales son una prueba fuerte usted paga reúna ese pida propietario tome cuenta junto puntaje encontrar mudarse", "que dicen las reglas qué hacer ahora escribirle propietario aun así dice hago firma una carta buen historial referencia quiere firmar diga soy inquilino corriente puedo casi nunca está obligado estas son otras formas probar renta escribir mayoría los lugares pero normalmente puede registro pagos recibos estados cuenta autoridad vivienda otra persona pregunte quien pide pruebas acepta cómo encontrar mudarse", "quién paga los gastos mudanza qué hacer ahora está sin hogar encontró lugar muebles cosas para casa decir encuentra ayuda dónde consigo con primer último mes renta mudarme mudarse necesito pagar poder conseguir depósito realojamiento rápido programas prevención autoridad vivienda 211 más difícil encontrar que atrasada pero existe punto estarlo pueden pruebe organizaciones benéficas tiene cupón cómo"];
+            // Everyday words people type, and the words the questions use instead.
+            var SAME = { kick: ['evict', 'lock', 'motel'], thrown: ['evict', 'lock', 'belonging'], bug: ['pest', 'roach', 'mice'], ech: ['echo', 'desaloj', 'cierre', 'motel'], corr: ['echo', 'desaloj', 'cierre', 'motel'], mult: ['cargo'] };
+            var SKIP = ' the and for can how what why who are was were does did has have had not you your his her our they them with from this that when where will about into get got una uno los las del por para que con como mis sus esta este esto son fue hay tengo puedo ';
+            var es = document.documentElement.lang === 'es';
+            var box = document.getElementById('qhub-search'), input = document.getElementById('qhub-q');
+            var status = document.getElementById('qhub-status'), browse = document.getElementById('qhub-browse');
+            var urgent = document.getElementById('qhub-urgent'), listBox = document.getElementById('qhub-list'), wasOn = false;
+            var sections = [].slice.call(document.querySelectorAll('#qhub-list section'));
+            var items = [].slice.call(document.querySelectorAll('#qhub-list li'));
+            function plain(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+            function stem(w) {
+                var r = w.replace(es ? /(ieron|aron|ando|iendo|aciones|acion|ados|adas|ado|ada|ar|er|ir|es|os|as|s|o|a|e)$/ : /(ings|ing|ions|ion|ed|es|s|e)$/, '');
+                return r.length > 2 ? r : w;
+            }
+            var index = WORDS.map(function (w) { return ' ' + plain(w); });
+            function terms(q) {
+                return (plain(q).match(/[a-z0-9]+/g) || []).filter(function (w) { return w.length > 2 && SKIP.indexOf(' ' + w + ' ') < 0; }).map(stem);
+            }
+            function score(text, list) {
+                return list.filter(function (w) {
+                    return (SAME[w] || [w]).some(function (x) { return text.indexOf(' ' + x) >= 0; });
+                }).length;
+            }
+            var timer;
+            function run() {
+                var list = terms(input.value), on = list.length > 0;
+                var scores = index.map(function (t) { return score(t, list); });
+                var best = Math.max.apply(null, scores), n = 0;
+                items.forEach(function (li, i) {
+                    var show = !on || (best > 0 && scores[i] === best);
+                    li.hidden = !show;
+                    if (show) n++;
+                });
+                sections.forEach(function (s) { s.hidden = !s.querySelector('li:not([hidden])'); });
+                browse.hidden = on;
+                if (on !== wasOn) {
+                    // While searching, results sit right under the box and the 211 box moves below them.
+                    (on ? listBox : box).after(urgent);
+                    if (on && box.getBoundingClientRect().top > 140) box.scrollIntoView({ block: 'start' });
+                    wasOn = on;
+                }
+                status.textContent = !on ? '' : !best ? T.none : best < list.length ? T.close : n === 1 ? T.one : T.many.replace('{n}', n);
+                clearTimeout(timer);
+                // Counts only. What someone typed is never sent.
+                if (on) timer = setTimeout(function () {
+                    if (typeof gtag === 'function') gtag('event', 'question_search', { results_count: n, language: es ? 'es' : 'en' });
+                }, 1500);
+            }
+            input.addEventListener('input', run);
+            box.hidden = false;
+            if (input.value) run(); // the browser put the search back after "Back"
+            window.addEventListener('pageshow', function () { if (input.value) run(); });
+        })();
+        </script>
     </main>
 
     <script src="../../../js/components.js?v=39" defer></script>

@@ -1,7 +1,7 @@
 {#- Reader-question page and hub template (bilingual EN/ES). Rendered by
     scripts/generate_questions.py from data/questions/<slug>.json. page_kind is
     "question" (one answer page) or "hub" (the topic-grouped list of all of them).
-    Context: page_kind, lang, t, q (question pages), groups (hub), title, description,
+    Context: page_kind, lang, t, q (question pages), groups, most_read, hub_js, hub_words (hub), title, description,
     canonical_path, alt_en_url, alt_es_url, rel_prefix, home_href, resources_href,
     hub_href, ask_href, breadcrumb_json, article_json -#}
 <!DOCTYPE html>
@@ -42,6 +42,31 @@
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"></noscript>
     <script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
     <link rel="stylesheet" href="{{ rel_prefix }}css/style.css?v=34">
+    {%- if page_kind == 'hub' %}
+    <style>
+        .qhub { max-width: 720px; padding: 28px 0 48px; overflow-wrap: break-word; }
+        .qhub p { color: var(--color-text-light); line-height: 1.7; margin-bottom: 16px; }
+        .qhub a { color: var(--color-primary); text-decoration: underline; }
+        .qhub h2 { font-size: 1.35rem; margin: 36px 0 6px; scroll-margin-top: 100px; }
+        .qhub [hidden] { display: none; }
+        .qhub-search label, .qhub .qhub-label { display: block; font-weight: 600; color: var(--color-text); margin-bottom: 8px; }
+        .qhub-search input { width: 100%; min-height: 48px; padding: 10px 14px; font: inherit; color: var(--color-text); background: var(--color-bg-soft); border: 1px solid var(--color-text-light); border-radius: var(--radius); }
+        .qhub-search input:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+        .qhub #qhub-status { margin: 8px 0 0; font-size: 0.95rem; }
+        .qhub-search { scroll-margin-top: 100px; }
+        .qhub #qhub-status:empty { display: none; }
+        .qhub-urgent { background: var(--color-bg-soft); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 14px 18px; margin: 20px 0 24px; }
+        .qhub-urgent p { margin: 0; font-size: 0.95rem; }
+        .qhub-topics { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+        .qhub-topics a { display: flex; align-items: center; min-height: 44px; padding: 6px 14px; border: 1px solid var(--color-border); border-radius: var(--radius); font-size: 0.92rem; text-decoration: none; }
+        .qhub-topics a:hover { border-color: var(--color-primary); }
+        .qhub-list { list-style: none; margin: 0; padding: 0; }
+        .qhub-list li { border-bottom: 1px solid var(--color-border); }
+        .qhub-list a { display: block; padding: 12px 0; line-height: 1.45; text-decoration: none; }
+        .qhub-list a:hover, .qhub-list a:focus-visible { text-decoration: underline; }
+        .qhub .qhub-end { margin-top: 36px; }
+    </style>
+    {%- endif %}
     <script type="application/ld+json">
 {{ breadcrumb_json }}
     </script>
@@ -161,28 +186,108 @@
                 <p class="page-meta">{{ t.hub_meta }}</p>
             </div>
         </header>
+        {#- Not .post-content: components.js adds a read time and an "In this guide" box to those. #}
         <div class="container">
-            <div class="post-content">
+            <div class="qhub">
                 <p>{{ t.hub_intro_html }}</p>
-                <div class="callout">
+                <div class="qhub-search" id="qhub-search" hidden>
+                    <label for="qhub-q">{{ t.hub_search_label }}</label>
+                    <input type="search" id="qhub-q" autocomplete="off" placeholder="{{ t.hub_search_placeholder }}" aria-controls="qhub-list">
+                    <p id="qhub-status" role="status"></p>
+                </div>
+                <div class="qhub-urgent" id="qhub-urgent">
                     <p>{{ t.hub_urgent_html }}</p>
                 </div>
-                {%- for g in groups %}
-
-                <h2>{{ g.label }}</h2>
-                <div class="related-list">
-                    {%- for item in g.entries %}
-                    <a href="{{ item.href }}" class="related-item">
-                        <h3>{{ item.h1 }}</h3>
-                        <p>{{ item.short_answer }}</p>
-                    </a>
+                <div id="qhub-browse">
+                    <nav aria-labelledby="qhub-topics">
+                        <p class="qhub-label" id="qhub-topics">{{ t.hub_topics_label }}</p>
+                        <ul class="qhub-topics">
+                            {%- for g in groups %}
+                            <li><a href="#{{ g.key }}">{{ g.label }} ({{ g.entries|length }})</a></li>
+                            {%- endfor %}
+                        </ul>
+                    </nav>
+                    <h2>{{ t.hub_most_read }}</h2>
+                    <ul class="qhub-list">
+                        {%- for item in most_read %}
+                        <li><a href="{{ item.href }}">{{ item.h1 }}</a></li>
+                        {%- endfor %}
+                    </ul>
+                </div>
+                <div id="qhub-list">
+                    {%- for g in groups %}
+                    <section aria-labelledby="{{ g.key }}">
+                        <h2 id="{{ g.key }}">{{ g.label }}</h2>
+                        <ul class="qhub-list">
+                            {%- for item in g.entries %}
+                            <li><a href="{{ item.href }}">{{ item.h1 }}</a></li>
+                            {%- endfor %}
+                        </ul>
+                    </section>
                     {%- endfor %}
                 </div>
-                {%- endfor %}
-
-                <p style="margin-top:2rem;">{{ t.ask_cta_html }}</p>
+                <p class="qhub-end">{{ t.hub_ask_html }}</p>
+                <p>{{ t.hub_privacy }}</p>
             </div>
         </div>
+        <script>
+        (function () {
+            var T = {{ hub_js }};
+            var WORDS = {{ hub_words }};
+            // Everyday words people type, and the words the questions use instead.
+            var SAME = { kick: ['evict', 'lock', 'motel'], thrown: ['evict', 'lock', 'belonging'], bug: ['pest', 'roach', 'mice'], ech: ['echo', 'desaloj', 'cierre', 'motel'], corr: ['echo', 'desaloj', 'cierre', 'motel'], mult: ['cargo'] };
+            var SKIP = ' the and for can how what why who are was were does did has have had not you your his her our they them with from this that when where will about into get got una uno los las del por para que con como mis sus esta este esto son fue hay tengo puedo ';
+            var es = document.documentElement.lang === 'es';
+            var box = document.getElementById('qhub-search'), input = document.getElementById('qhub-q');
+            var status = document.getElementById('qhub-status'), browse = document.getElementById('qhub-browse');
+            var urgent = document.getElementById('qhub-urgent'), listBox = document.getElementById('qhub-list'), wasOn = false;
+            var sections = [].slice.call(document.querySelectorAll('#qhub-list section'));
+            var items = [].slice.call(document.querySelectorAll('#qhub-list li'));
+            function plain(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+            function stem(w) {
+                var r = w.replace(es ? /(ieron|aron|ando|iendo|aciones|acion|ados|adas|ado|ada|ar|er|ir|es|os|as|s|o|a|e)$/ : /(ings|ing|ions|ion|ed|es|s|e)$/, '');
+                return r.length > 2 ? r : w;
+            }
+            var index = WORDS.map(function (w) { return ' ' + plain(w); });
+            function terms(q) {
+                return (plain(q).match(/[a-z0-9]+/g) || []).filter(function (w) { return w.length > 2 && SKIP.indexOf(' ' + w + ' ') < 0; }).map(stem);
+            }
+            function score(text, list) {
+                return list.filter(function (w) {
+                    return (SAME[w] || [w]).some(function (x) { return text.indexOf(' ' + x) >= 0; });
+                }).length;
+            }
+            var timer;
+            function run() {
+                var list = terms(input.value), on = list.length > 0;
+                var scores = index.map(function (t) { return score(t, list); });
+                var best = Math.max.apply(null, scores), n = 0;
+                items.forEach(function (li, i) {
+                    var show = !on || (best > 0 && scores[i] === best);
+                    li.hidden = !show;
+                    if (show) n++;
+                });
+                sections.forEach(function (s) { s.hidden = !s.querySelector('li:not([hidden])'); });
+                browse.hidden = on;
+                if (on !== wasOn) {
+                    // While searching, results sit right under the box and the 211 box moves below them.
+                    (on ? listBox : box).after(urgent);
+                    if (on && box.getBoundingClientRect().top > 140) box.scrollIntoView({ block: 'start' });
+                    wasOn = on;
+                }
+                status.textContent = !on ? '' : !best ? T.none : best < list.length ? T.close : n === 1 ? T.one : T.many.replace('{n}', n);
+                clearTimeout(timer);
+                // Counts only. What someone typed is never sent.
+                if (on) timer = setTimeout(function () {
+                    if (typeof gtag === 'function') gtag('event', 'question_search', { results_count: n, language: es ? 'es' : 'en' });
+                }, 1500);
+            }
+            input.addEventListener('input', run);
+            box.hidden = false;
+            if (input.value) run(); // the browser put the search back after "Back"
+            window.addEventListener('pageshow', function () { if (input.value) run(); });
+        })();
+        </script>
         {%- endif %}
     </main>
 
