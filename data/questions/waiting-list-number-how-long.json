@@ -1,0 +1,105 @@
+{
+  "slug": "waiting-list-number-how-long",
+  "es_slug": "numero-en-lista-de-espera-cuanto-tiempo",
+  "topic": "applying",
+  "order": 5,
+  "related": [
+    "place-to-stay-while-waiting-for-section-8",
+    "missed-housing-letter-while-sick",
+    "project-based-and-special-purpose-vouchers"
+  ],
+  "en": {
+    "question": "I applied for a housing waiting list more than a year ago. I have a position number at two buildings, and one of them is over 1,000. I also have a priority for my disability. Is there a good chance I'll hear something this year?",
+    "title": "What Does My Waiting List Number Mean?",
+    "description": "A waiting list number is your place in line, not a date. How to estimate your wait, what a disability preference does, and how to keep your spot.",
+    "h1": "I have a number on a housing waiting list. Will I hear something this year?",
+    "crumb": "Waiting list number",
+    "asked": "January 2027",
+    "updated": "January 2, 2027",
+    "short_answer": "Compare your number with how many apartments or vouchers open up each year. If you're on the list for one building, a number in the hundreds or thousands usually means you won't hear this year, because a full building only has an opening when someone moves out. A disability preference can move you ahead of people without one, but it doesn't set a date. Stay on the list and apply to others too.",
+    "body_html": "<h2>What the number tells you</h2>\n<p>Your number is your place in line on that one list. It isn't a date, and it can go up or down. Two things matter most:</p>\n<ul>\n<li><strong>What the list is for.</strong> A regular Section 8 voucher list covers a whole city or county. A project-based list may cover a single building, and a housing authority can keep a separate list for each one (24 CFR 983.251(c)).</li>\n<li><strong>How many openings there are each year.</strong> A new building fills many apartments at once. After that, a place opens only when someone leaves.</li>\n</ul>\n<h2>How to estimate your wait</h2>\n<p>Ask the housing authority these questions:</p>\n<blockquote><p>\"What is my current position for [building or program]? How many people did you take from that list in the last 12 months? What number are you on now? Does my position already count my preferences?\"</p></blockquote>\n<p>Then divide. Say you're number 200 and a building has about 10 openings a year. That would be around 20 years if nobody ahead of you dropped off. Some people will, so the real wait could be shorter, but it still isn't this year. If you're number 15, it could be.</p>\n<h2>What a disability preference does</h2>\n<ul>\n<li><strong>It can move you up.</strong> Housing authorities may put families that include a person with a disability ahead of others (24 CFR 982.207(b)(3)). Not all of them do. See <a href=\"C:/Program Files/Git/resources/guides/section-8-waiting-list-preferences\">how waiting list preferences work</a>.</li>\n<li><strong>You still wait with others who have it.</strong> People with the same preference are ordered by application date or by a random drawing (24 CFR 982.207(c)).</li>\n<li><strong>It may already be in your number.</strong> Ask. If it is, don't count on moving up again because of it.</li>\n<li><strong>Be ready to prove it.</strong> A current SSI or SSDI award letter is common proof. Ask what yours accepts.</li>\n<li><strong>Say so if you need an accessible apartment.</strong> In a project-based building, families who need an apartment's accessibility features must be chosen first for it (24 CFR 983.251(c)).</li>\n</ul>\n<h2>Keep your place</h2>\n<ol>\n<li>Log in or call every few months. Save a screenshot or write down the date, your number and who you spoke to.</li>\n<li>Report a new address, phone or email right away, to every list you're on.</li>\n<li>Answer every letter and email by its deadline. Housing authorities can remove people who don't respond (24 CFR 982.204(c)(1)).</li>\n<li>If you miss one because of your disability, say so in writing. The housing authority must put you back in your former place (24 CFR 982.204(c)(2)).</li>\n</ol>\n<h2>Don't wait on one list</h2>\n<ul>\n<li>Apply to other housing authorities and other buildings. You can be on several lists at once.</li>\n<li>If you're under 62 and have a disability, ask about <a href=\"/resources/questions/project-based-and-special-purpose-vouchers\">Mainstream vouchers</a>.</li>\n<li>Turning down an apartment in one project-based building doesn't change your place on the regular voucher list (24 CFR 983.251(e)). It can take you off that building's list, so ask before you say no.</li>\n<li>If you have nowhere to stay now, call or text 211. A waiting list can't help with tonight.</li>\n</ul>",
+    "official": {
+      "url": "https://www.hud.gov/contactus/public-housing-contacts",
+      "label": "HUD's list of housing authorities",
+      "note": "Find the office that runs your list and ask for your current position."
+    },
+    "links": [
+      {
+        "href": "/resources/guides/waiting-list-strategies",
+        "label": "Waiting List Strategies",
+        "note": "How to apply to more than one list and use preferences."
+      },
+      {
+        "href": "/resources/questions/place-to-stay-while-waiting-for-section-8",
+        "label": "Where to Stay While You Wait",
+        "note": "Options if you need housing before your name comes up."
+      },
+      {
+        "href": "/blog/posts/surviving-the-waiting-list",
+        "label": "How to Survive the Section 8 Waiting List",
+        "note": "Keeping your spot and getting your papers ready."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.204",
+        "label": "24 CFR 982.204: How waiting lists are kept, and reinstatement after a disability (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.207",
+        "label": "24 CFR 982.207: Local preferences, and order by date or random drawing (eCFR)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-983.251",
+        "label": "24 CFR 983.251: Waiting lists for project-based voucher buildings (eCFR)"
+      }
+    ]
+  },
+  "es": {
+    "question": "Solicité entrar a una lista de espera de vivienda hace más de un año. Tengo un número de posición en dos edificios, y uno pasa de 1,000. También tengo prioridad por mi discapacidad. ¿Hay buena posibilidad de que me avisen algo este año?",
+    "title": "¿Qué significa mi número en la lista de espera?",
+    "description": "El número es su lugar en la fila, no una fecha. Cómo calcular la espera, qué hace la preferencia por discapacidad y cómo no perder su lugar.",
+    "h1": "Tengo un número en una lista de espera de vivienda. ¿Me avisarán algo este año?",
+    "crumb": "Número en la lista de espera",
+    "asked": "enero de 2027",
+    "updated": "2 de enero de 2027",
+    "short_answer": "Compare su número con cuántos apartamentos o cupones se abren cada año. Si está en la lista de un solo edificio, un número en los cientos o miles casi siempre significa que no le avisarán este año, porque en un edificio lleno solo hay lugar cuando alguien se muda. La preferencia por discapacidad puede ponerle delante de quienes no la tienen, pero no fija una fecha. Siga en la lista y solicite en otras también.",
+    "body_html": "<h2>Qué le dice el número</h2>\n<p>Su número es su lugar en la fila de esa lista. No es una fecha, y puede subir o bajar. Dos cosas importan más:</p>\n<ul>\n<li><strong>Para qué es la lista.</strong> La lista del cupón regular de la Sección 8 cubre toda una ciudad o condado. Una lista de cupones por proyecto puede ser para un solo edificio, y la autoridad de vivienda puede tener una lista aparte para cada uno (24 CFR 983.251(c)).</li>\n<li><strong>Cuántos lugares se abren al año.</strong> Un edificio nuevo llena muchos apartamentos de una vez. Después, solo se abre un lugar cuando alguien se va.</li>\n</ul>\n<h2>Cómo calcular la espera</h2>\n<p>Haga estas preguntas a la autoridad de vivienda:</p>\n<blockquote><p>\"¿Cuál es mi posición actual para [edificio o programa]? ¿A cuántas personas llamaron de esa lista en los últimos 12 meses? ¿En qué número van? ¿Mi posición ya toma en cuenta mis preferencias?\"</p></blockquote>\n<p>Luego divida. Digamos que usted es el número 200 y en el edificio se abren unos 10 lugares al año. Serían unos 20 años si nadie delante de usted saliera de la lista. Algunas personas saldrán, así que la espera real puede ser más corta, pero no será este año. Si usted es el número 15, sí podría ser.</p>\n<h2>Qué hace la preferencia por discapacidad</h2>\n<ul>\n<li><strong>Puede subirle en la lista.</strong> La autoridad de vivienda puede poner primero a las familias que incluyen a una persona con discapacidad (24 CFR 982.207(b)(3)). No todas lo hacen. Vea <a href=\"/es/recursos/guias/preferencias-lista-espera-seccion-8\">cómo funcionan las preferencias</a>.</li>\n<li><strong>Todavía espera con otros que la tienen.</strong> Entre personas con la misma preferencia, el orden es por fecha de solicitud o por sorteo (24 CFR 982.207(c)).</li>\n<li><strong>Tal vez ya está incluida en su número.</strong> Pregunte. Si ya está incluida, no cuente con volver a subir por eso.</li>\n<li><strong>Tenga lista la prueba.</strong> Una carta reciente de beneficios de SSI o SSDI es una prueba común. Pregunte qué aceptan.</li>\n<li><strong>Diga si necesita un apartamento accesible.</strong> En un edificio con cupones por proyecto, las familias que necesitan las adaptaciones de un apartamento deben ser elegidas primero para ese apartamento (24 CFR 983.251(c)).</li>\n</ul>\n<h2>No pierda su lugar</h2>\n<ol>\n<li>Entre al portal o llame cada pocos meses. Guarde una captura de pantalla o anote la fecha, su número y con quién habló.</li>\n<li>Avise enseguida si cambia de dirección, teléfono o correo electrónico, en cada lista donde esté.</li>\n<li>Conteste cada carta y correo antes de la fecha límite. La autoridad de vivienda puede sacar de la lista a quien no responde (24 CFR 982.204(c)(1)).</li>\n<li>Si no contestó por causa de su discapacidad, dígalo por escrito. La autoridad de vivienda debe devolverle a su lugar anterior (24 CFR 982.204(c)(2)).</li>\n</ol>\n<h2>No espere en una sola lista</h2>\n<ul>\n<li>Solicite en otras autoridades de vivienda y en otros edificios. Puede estar en varias listas a la vez.</li>\n<li>Si tiene menos de 62 años y una discapacidad, pregunte por los <a href=\"/es/recursos/preguntas/cupones-por-proyecto-y-de-proposito-especial\">cupones Mainstream</a>.</li>\n<li>Rechazar un apartamento en un edificio con cupones por proyecto no cambia su lugar en la lista del cupón regular (24 CFR 983.251(e)). Sí puede sacarle de la lista de ese edificio, así que pregunte antes de decir que no.</li>\n<li>Si no tiene dónde quedarse ahora, llame o mande un texto al 211. Una lista de espera no resuelve esta noche.</li>\n</ul>",
+    "official": {
+      "url": "https://www.hud.gov/contactus/public-housing-contacts",
+      "label": "Lista de autoridades de vivienda de HUD (en inglés)",
+      "note": "Busque la oficina que lleva su lista y pregunte su posición actual."
+    },
+    "links": [
+      {
+        "href": "/es/recursos/guias/estrategias-lista-espera",
+        "label": "Estrategias para la lista de espera",
+        "note": "Cómo solicitar en más de una lista y usar las preferencias."
+      },
+      {
+        "href": "/es/recursos/preguntas/donde-quedarse-mientras-espera-seccion-8",
+        "label": "Dónde quedarse mientras espera",
+        "note": "Opciones si necesita vivienda antes de que llegue su turno."
+      },
+      {
+        "href": "/es/blog/posts/sobrevivir-la-lista-de-espera",
+        "label": "Cómo sobrevivir la lista de espera de la Sección 8",
+        "note": "Cómo conservar su lugar y preparar sus papeles."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.204",
+        "label": "24 CFR 982.204: Cómo se lleva la lista de espera y cuándo se reincorpora a alguien por discapacidad (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-982.207",
+        "label": "24 CFR 982.207: Preferencias locales y orden por fecha o por sorteo (eCFR, en inglés)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-24/section-983.251",
+        "label": "24 CFR 983.251: Listas de espera de edificios con cupones por proyecto (eCFR, en inglés)"
+      }
+    ]
+  }
+}
