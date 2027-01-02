@@ -1731,7 +1731,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/resources/housing-authorities/las-vegas-snrha</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4754,7 +4754,7 @@
   </url>
   <url>
     <loc>https://waythroughproject.com/es/recursos/autoridades-de-vivienda/las-vegas-snrha</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4986,7 +4986,7 @@
   <url><loc>https://waythroughproject.com/blog/posts/winter-utility-shutoff-protections</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url>
     <loc>https://waythroughproject.com/resources/questions/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5327,8 +5327,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://waythroughproject.com/resources/questions/waiting-list-number-how-long</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://waythroughproject.com/es/recursos/preguntas/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5665,6 +5671,12 @@
   <url>
     <loc>https://waythroughproject.com/es/recursos/preguntas/negaron-seccion-8-por-orden-de-arresto-antigua</loc>
     <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://waythroughproject.com/es/recursos/preguntas/numero-en-lista-de-espera-cuanto-tiempo</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
